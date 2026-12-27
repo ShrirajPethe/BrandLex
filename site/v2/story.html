@@ -29,7 +29,7 @@ main{max-width:1060px;margin:0 auto;padding:0 24px 140px}main>section{padding-to
 @media (max-width:720px){#themes span{display:none}#themes button{width:40px;height:40px}.line{bottom:12vh}}
 @media (prefers-reduced-motion:reduce){.line{will-change:auto}}
 </style></head><body>
-<nav><b>BrandLex</b><a href="#answer">Answer</a><a href="#findings">Findings</a><a href="#rules">Rules</a><a href="#examples">Examples</a><a href="#reports">Reports</a><a href="#candidates">Names</a><a href="#sources">Sources</a><a href="atlas.html">Atlas view</a><a href="../../HOW_WE_GOT_HERE.html">How we got here</a><a href="../../TUTORIAL.html">Tutorial</a><a href="../../home.html">All pages</a></nav>
+<nav><b>BrandLex</b><a href="#answer">Answer</a><a href="#how">How we got here</a><a href="#findings">Findings</a><a href="#rules">Rules</a><a href="#examples">Examples</a><a href="#reports">Reports</a><a href="#candidates">Names</a><a href="#sources">Sources</a><a href="atlas.html">Atlas view</a><a href="../../TUTORIAL.html">Tutorial</a><a href="../../home.html">All pages</a></nav>
 <div id="themes" role="group" aria-label="Colour combination"><span></span><button type="button" data-t="midnight" title="Midnight" aria-label="Midnight colours"><i style="background:linear-gradient(135deg,#0b1020 50%,#ffb23e 50%)"></i></button><button type="button" data-t="paper" title="Paper" aria-label="Paper colours"><i style="background:linear-gradient(135deg,#ffffff 50%,#b93c0a 50%)"></i></button><button type="button" data-t="forest" title="Forest" aria-label="Forest colours"><i style="background:linear-gradient(135deg,#0c1a14 50%,#ecc15f 50%)"></i></button><button type="button" data-t="lagoon" title="Lagoon" aria-label="Lagoon colours"><i style="background:linear-gradient(135deg,#06181f 50%,#5eead4 50%)"></i></button><button type="button" data-t="plum" title="Plum" aria-label="Plum colours"><i style="background:linear-gradient(135deg,#1a0f24 50%,#ff8fa3 50%)"></i></button><button type="button" data-t="clay" title="Clay" aria-label="Clay colours"><i style="background:linear-gradient(135deg,#2a130e 50%,#ffc078 50%)"></i></button><button type="button" data-t="marigold" title="Marigold" aria-label="Marigold colours"><i style="background:linear-gradient(135deg,#ff9933 50%,#0b6b2b 50%)"></i></button></div>
 <div id="film"><div id="stage"><canvas aria-hidden="true"></canvas>
   <div class="line"><h1>When does a word become a brand?</h1><p>Scroll. The words on screen are the material: listed brand names in bold, everyday words in a quieter colour.</p></div>
@@ -42,6 +42,7 @@ main{max-width:1060px;margin:0 auto;padding:0 24px 140px}main>section{padding-to
 </div></div>
 <main>
   <section id="answer"><h2>The answer so far</h2><div data-r="charts"></div><div data-r="answer"></div></section>
+  <section id="how"><h2>How we got here</h2><div data-r="how"></div></section>
   <section id="findings"><h2>Findings and analysis</h2><p class="caution">Fourteen studies with objective, method, results, limits and follow-up.</p><div data-r="findings"></div><div data-r="synthesis"></div></section>
   <section id="rules"><h2>Every rule</h2><div data-r="rules"></div><div data-r="tests"></div></section>
   <section id="examples"><h2>Examples</h2><h3>Given in the two reports</h3><div data-r="given"></div><h3>Index of every example name</h3><div data-r="names"></div></section>
@@ -49,7 +50,7 @@ main{max-width:1060px;margin:0 auto;padding:0 24px 140px}main>section{padding-to
   <section id="candidates"><h2>Candidate names</h2><div data-r="candidates"></div></section>
   <section id="sources"><h2>Sources</h2><div data-r="sources"></div></section>
 </main>
-<script src="data.js"></script><script src="charts.js"></script><script src="shared.js"></script>
+<script src="data.js"></script><script src="charts.js"></script><script src="shared.js"></script><script src="how.js"></script>
 <script>
 const D=BL,R=BLR,$$=s=>[...document.querySelectorAll(s)];
 $$('[data-r]').forEach(e=>e.innerHTML=R[e.dataset.r]());

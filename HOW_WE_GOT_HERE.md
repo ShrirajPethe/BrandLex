@@ -1,5 +1,7 @@
 # How we got here
 
+Read it in the showcase: [scroll story style](site/v2/story.html#how) or [atlas style](site/v2/atlas.html#how).
+
 The path from a question to the results, step by step, with the program behind each step. Written from the project's own notes and programs. The work was frozen as v1.0 on 2026-12-25.
 
 **The data is not all here.** Source datasets and several large tables are left out because of their terms or because they name private people ([DATA_AND_LICENCES.md](DATA_AND_LICENCES.md)). You can read every program and most result tables, but you cannot rerun the whole study from this repository.

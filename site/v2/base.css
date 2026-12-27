@@ -57,3 +57,15 @@ tr.hit td,.hit>summary,.rule.hit{background:var(--soft)}
 .viz-tip{position:fixed;z-index:20;pointer-events:none;max-width:min(320px,90vw);padding:8px 11px;border:1px solid var(--line);border-radius:8px;background:var(--field);color:var(--ink);font:13px/1.5 var(--display);box-shadow:0 8px 24px #0004}
 .viz-tip>b,.viz-tip>span{display:block}.viz-tip i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}
 .orig summary{color:var(--muted);font-size:13px;cursor:pointer}
+
+/* how we got here: a numbered path down an accent line */
+.how{list-style:none;padding:0;margin:28px 0;counter-reset:how}
+.how>li{counter-increment:how;position:relative;padding:0 0 30px 58px;min-width:0}
+.how>li::before{content:counter(how);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--on-accent);font:700 16px/1 var(--display)}
+.how>li::after{content:"";position:absolute;left:17px;top:42px;bottom:6px;width:2px;background:var(--line)}
+.how>li:last-child::after{display:none}
+.how h3{margin:2px 0 8px;font-size:21px}.how p,.how-limits li{max-width:74ch}.how p{margin:8px 0}
+.how-tag{float:right;font-size:12.5px;border:1px solid var(--line);border-radius:99px;padding:1px 10px;color:var(--muted)}
+.how-file{display:inline-block;margin:2px 6px 2px 0;padding:1px 8px;border:1px solid var(--line);border-radius:6px;background:var(--soft);font:12.5px/1.6 ui-monospace,Consolas,monospace;text-decoration:none;overflow-wrap:anywhere}
+.how-file:hover{border-color:var(--accent)}
+@media (max-width:640px){.how>li{padding-left:0}.how>li::before{position:static;margin-bottom:8px}.how>li::after{display:none}.how-tag{float:none;margin-left:10px;vertical-align:top}}

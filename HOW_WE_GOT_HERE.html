@@ -175,13 +175,15 @@
 <body>
 <p><a href="index.html">BrandLex home</a></p>
 <h1 id="how-we-got-here">How we got here</h1>
+<p>Read it in the showcase: <a href="site/v2/story.html#how">scroll
+story style</a> or <a href="site/v2/atlas.html#how">atlas style</a>.</p>
 <p>The path from a question to the results, step by step, with the
 program behind each step. Written from the project's own notes and
 programs. The work was frozen as v1.0 on 2026-12-25.</p>
 <p><strong>The data is not all here.</strong> Source datasets and
 several large tables are left out because of their terms or because they
 name private people (<a
-href="DATA_AND_LICENCES.html">DATA_AND_LICENCES.md</a>). You can read
+href="DATA_AND_LICENCES.md">DATA_AND_LICENCES.md</a>). You can read
 every program and most result tables, but you cannot rerun the whole
 study from this repository.</p>
 <h2 id="the-question">The question</h2>
@@ -190,14 +192,14 @@ repeatable way of ranking new names?</p>
 <p>Five different things were kept apart from the start: looking like
 names companies chose, being liked by people, being legally usable,
 having a free domain, and selling well. The study measures the first.
-See <a href="research/CONSOLIDATED_RESEARCH.html">the consolidated
+See <a href="research/CONSOLIDATED_RESEARCH.md">the consolidated
 research notes</a>.</p>
 <h2 id="1-starting-material">1. Starting material</h2>
 <ul>
 <li>Supplied research notes on naming, kept as received in
 <code>research/originals/</code>.</li>
 <li>An earlier scoring kit, <a
-href="legacy/brandkit/README.html"><code>legacy/brandkit/</code></a>: real
+href="legacy/brandkit/README.md"><code>legacy/brandkit/</code></a>: real
 names compared with ordinary English words, two models, and a first
 scored dictionary. <code>run_all.py</code> runs its three steps.</li>
 <li><code>scripts/shortlist.py</code> turned the kit's scored lists into
@@ -246,7 +248,7 @@ are a second, seeded generator and ranker; their run is in
 </table>
 <p>All are in <code>scripts/</code>. Sizes, licences and what failed to
 download are in <a
-href="outputs/DATA_SOURCES.html">outputs/DATA_SOURCES.md</a>.</p>
+href="outputs/DATA_SOURCES.md">outputs/DATA_SOURCES.md</a>.</p>
 <h2 id="3-merging-and-cleaning">3. Merging and cleaning</h2>
 <p><code>scripts/build_brand_corpus.py</code> merges the sources into
 one corpus without altering the originals. Each row keeps its source.
@@ -453,6 +455,6 @@ English.</li>
 check were rerun; S1 to S11 and S13 were not.</li>
 </ul>
 <p>The longer record, with open items, is in <a
-href="STATUS.html">STATUS.md</a>.</p>
+href="STATUS.md">STATUS.md</a>.</p>
 </body>
 </html>
