@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>BrandLex: README</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <style>body{max-width:60rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1c1d21;background:#f7f6f2}a{color:#000080}table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #dddbd3;padding:.35rem .6rem;text-align:left;vertical-align:top}pre,code{background:#efede6}pre{padding:.7rem;overflow-x:auto}img{max-width:100%}header{display:none}</style>
+</head>
+<body>
+<p><a href="../../index.html">BrandLex home</a></p>
+<h1 id="brandkit-find-brandable-names-with-real-data">brandkit: find
+brandable names with real data</h1>
+<p>brandkit scores and generates brand names. It combines published
+naming research with models trained on about 10,000 real brand and
+company names, compared against about 22,000 ordinary English words.
+Everything is built from public data and nothing in the training data is
+synthetic.</p>
+<h2 id="quick-start">Quick start</h2>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install <span class="at">-r</span> requirements.txt</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> run_all.py                      <span class="co"># download data + build everything (~3 min after downloads)</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> generate.py <span class="at">--seeds</span> tea leaf <span class="at">--feel</span> light <span class="at">--top</span> 40      <span class="co"># candidates for a brief</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> score.py lumora kodak zentrix apple                      <span class="co"># score names you already have</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> check_domains.py out/candidates.csv <span class="at">--top</span> 30 <span class="at">--tlds</span> com in ai   <span class="co"># .com/.in/.ai lookup (run on your own machine)</span></span></code></pre></div>
+<p><code>generate.py</code> options:</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--seeds w1 w2 ...</code></td>
+<td>Words about what you are naming. These drive compounds, blends,
+stems and WordNet neighbours.</td>
+</tr>
+<tr>
+<td><code>--feel light / neutral / strong</code></td>
+<td>Sound-symbolism target. Light means front vowels and fricatives
+(small, fast). Strong means back vowels and stops (big, solid).</td>
+</tr>
+<tr>
+<td><code>--shape sharp / neutral / round</code></td>
+<td>The bouba/kiki shape of the sound.</td>
+</tr>
+<tr>
+<td><code>--max-letters 10</code></td>
+<td>Hard length cap.</td>
+</tr>
+<tr>
+<td><code>--weights brand_fit=0.4 meaning=0.2</code></td>
+<td>Re-weights the score (see below).</td>
+</tr>
+<tr>
+<td><code>--out out/x.csv</code></td>
+<td>Full output, with every component, flag and phoneme.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-gets-built">What gets built</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>out/brandable_words.csv</code></td>
+<td>Every ordinary English word (Zipf 2.5-5.5, 3-10 letters) scored as a
+brand name, with semantic category and flags. This is the brandable
+dictionary of real words.</td>
+</tr>
+<tr>
+<td><code>out/brandable_coined.csv</code></td>
+<td>New coined and affixed names, scored. Coined ones come from a
+character model of real coined brands; affixed ones are a word stem plus
+an ending that real names over-use.</td>
+</tr>
+<tr>
+<td><code>results/*.csv</code></td>
+<td>Every analysis table: brand vs word features, the claims check,
+which dictionary words become names, letter and ending lifts, YC
+outcomes, renames.</td>
+</tr>
+<tr>
+<td><code>results/validation.json</code></td>
+<td>How well each score component separates real names from controls
+(AUC).</td>
+</tr>
+<tr>
+<td><code>models/model_a.json</code>,
+<code>models/model_b.json</code></td>
+<td>The two learned models, as plain coefficients, scaler and ending
+table.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="pipeline">Pipeline</h2>
+<ol type="1">
+<li><code>fetch_data.py</code> downloads 24 public files (list inside
+the script).</li>
+<li><code>step1_corpus.py</code> builds the lexicon (WordNet common
+words + wordfreq + CMUdict + word ratings). It then normalises about
+16,000 company and brand names to their core name and classifies each
+one: dictionary, compound, coined, person name, initialism or
+multiword.</li>
+<li><code>step2_analyze.py</code> computes about 30 spelling and sound
+features for every name and word. It then:
+<ul>
+<li>compares brands with words (effect sizes with bootstrap CIs)</li>
+<li>tests the published claims</li>
+<li>models which dictionary words become names</li>
+<li>trains Model A and Model B</li>
+<li>looks at YC survival and renames</li>
+</ul></li>
+<li><code>step3_dictionary.py</code> validates the scorer out of fold,
+then builds the two brandable-dictionary files.</li>
+</ol>
+<h2 id="how-the-score-works">How the score works</h2>
+<p>Knock-outs set the score to 0:</p>
+<ul>
+<li>The name is an offensive word in one of 7 languages.</li>
+<li>The name contains a strong English profanity (substrings like 'rape'
+in 'grape' are deliberately not knocked out).</li>
+<li>The name is an existing coined brand.</li>
+<li>The name has an unpronounceable letter or sound sequence.</li>
+<li>The name is longer than 14 letters.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Default weight</th>
+<th>What it measures</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>brand_fit</td>
+<td>0.30</td>
+<td>Learned likelihood that the string looks like a real brand name.
+Model A covers coined/compound names; Model B covers dictionary
+words.</td>
+<td>Trained on real names; cross-validated AUC is in
+<code>models/*.json</code></td>
+</tr>
+<tr>
+<td>pronounce</td>
+<td>0.20</td>
+<td>English sound-sequence probability, illegal clusters, unseen letter
+trigrams, odd word edges</td>
+<td>Processing-fluency research (Alter &amp; Oppenheimer 2006);
+Vitevitch &amp; Luce phonotactics</td>
+</tr>
+<tr>
+<td>spell</td>
+<td>0.15</td>
+<td>The "radio test": spelling-ambiguity markers, and homophones of
+common words (Lyft→lift)</td>
+<td>Brand-name memory research (Lerman; Lowrey et al. 2003)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>0.15</td>
+<td>4-7 letters and 2 syllables are best</td>
+<td>Real brands are shorter than words; shorter domains are worth more
+(Lindenthal 2014)</td>
+</tr>
+<tr>
+<td>distinct</td>
+<td>0.15</td>
+<td>Distance from existing brands, OLD20 from English words, crowding of
+very common words</td>
+<td>Trademark likelihood-of-confusion logic; OLD20 (Yarkoni et al.
+2008)</td>
+</tr>
+<tr>
+<td>devices</td>
+<td>0.05</td>
+<td>Vowel ending, sound repetition, stress after the first syllable</td>
+<td>Pogacar et al. 2021; Argo et al. 2010</td>
+</tr>
+<tr>
+<td>fit</td>
+<td>0.10 (only with --feel/--shape)</td>
+<td>Sound-symbolism match to the brief</td>
+<td>Klink 2000; Lowrey &amp; Shrum 2007</td>
+</tr>
+<tr>
+<td>meaning</td>
+<td>0.10 (only with --seeds)</td>
+<td>Whether the name was derived from the brief's seeds</td>
+<td>Kohli et al. 2005</td>
+</tr>
+</tbody>
+</table>
+<p>Only brand_fit is learned. The other weights are research-based
+priors you can change. The validation shows that the rule components do
+<strong>not</strong> separate real names from English-like nonsense.
+Real names break the rules often. They are quality filters, not
+predictors.</p>
+<h2 id="extending-it-with-more-data">Extending it with more data</h2>
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>What it adds</th>
+<th>Access</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>USPTO Trademark Case Files (12.7M filings, 1870-2024)</td>
+<td><code>supp_reg_in</code> (Supplemental Register) and
+<code>acq_dist_in</code> (Section 2(f)) flag marks the USPTO saw as
+descriptive. That gives a legal label for "dictionary-descriptive vs
+distinctive".</td>
+<td>uspto.gov, Economic Research datasets (bulk, free)</td>
+</tr>
+<tr>
+<td>Tranco top-sites list</td>
+<td>Domains of the most-visited sites, as a "successful web name"
+positive class</td>
+<td>tranco-list.eu</td>
+</tr>
+<tr>
+<td>ICANN CZDS .com zone file</td>
+<td>Every registered .com, as a baseline of names people chose</td>
+<td>czds.icann.org (free, approval needed)</td>
+</tr>
+<tr>
+<td>Domain sale prices (NameBio, DNJournal)</td>
+<td>A market price for a name, the closest thing to a "brandability"
+outcome</td>
+<td>namebio.com (licence terms apply)</td>
+</tr>
+<tr>
+<td>UK Companies House basic data / India MCA company master</td>
+<td>Millions of registered company names with dissolution dates, for
+survival models</td>
+<td>download.companieshouse.gov.uk / data.gov.in</td>
+</tr>
+<tr>
+<td>English Lexicon Project; Glasgow Norms</td>
+<td>Lexical-decision speed (fluency); size and gender ratings
+(sound-symbolism labels)</td>
+<td>elexicon.wustl.edu; Scott et al. 2019</td>
+</tr>
+<tr>
+<td>Your own rating study</td>
+<td>The only causal test: show candidates to 100+ target users and
+measure recall, liking and spelling-from-audio</td>
+<td>Prolific or similar</td>
+</tr>
+</tbody>
+</table>
+<h2 id="known-limits">Known limits</h2>
+<ul>
+<li>The brand corpora lean to tech and US-listed companies (Simple
+Icons, YC, US exchanges).</li>
+<li>About 68% of brand pronunciations come from the g2p model, not human
+transcriptions.</li>
+<li>The name-type classifier is rule-based. Surnames that are also words
+(Ford) count as dictionary words.</li>
+<li>YC outcome links are correlational, and most are null. Names change
+after pivots, and survivors rename more.</li>
+<li>No trademark search is done. <code>distinct</code> only compares
+against about 10,000 known names. Clear a shortlist with your trademark
+office or an attorney.</li>
+<li><code>check_domains.py</code> was not run in the build environment.
+A missing RDAP record means "likely available", so confirm at a
+registrar.</li>
+</ul>
+<p>Check each source's licence before redistributing the downloaded
+data.</p>
+</body>
+</html>

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>BrandLex: HOW WE GOT HERE</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>body{max-width:60rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1c1d21;background:#f7f6f2}a{color:#000080}table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #dddbd3;padding:.35rem .6rem;text-align:left;vertical-align:top}pre,code{background:#efede6}pre{padding:.7rem;overflow-x:auto}img{max-width:100%}header{display:none}</style>
+</head>
+<body>
+<p><a href="index.html">BrandLex home</a></p>
+<h1 id="how-we-got-here">How we got here</h1>
+<p>The path from a question to the results, step by step, with the
+program behind each step. Written from the project's own notes and
+programs. The work was frozen as v1.0 on 2026-12-25.</p>
+<p><strong>The data is not all here.</strong> Source datasets and
+several large tables are left out because of their terms or because they
+name private people (<a
+href="DATA_AND_LICENCES.html">DATA_AND_LICENCES.md</a>). You can read
+every program and most result tables, but you cannot rerun the whole
+study from this repository.</p>
+<h2 id="the-question">The question</h2>
+<p>What makes a word work as a brand name, and can we turn that into a
+repeatable way of ranking new names?</p>
+<p>Five different things were kept apart from the start: looking like
+names companies chose, being liked by people, being legally usable,
+having a free domain, and selling well. The study measures the first.
+See <a href="research/CONSOLIDATED_RESEARCH.html">the consolidated
+research notes</a>.</p>
+<h2 id="1-starting-material">1. Starting material</h2>
+<ul>
+<li>Supplied research notes on naming, kept as received in
+<code>research/originals/</code>.</li>
+<li>An earlier scoring kit, <a
+href="legacy/brandkit/README.html"><code>legacy/brandkit/</code></a>: real
+names compared with ordinary English words, two models, and a first
+scored dictionary. <code>run_all.py</code> runs its three steps.</li>
+<li><code>scripts/shortlist.py</code> turned the kit's scored lists into
+the first candidate pool (19,857 names) and a shortlist of 1,000.</li>
+<li><code>scripts/generate.py</code> and <code>scripts/rank.py</code>
+are a second, seeded generator and ranker; their run is in
+<code>outputs/run/</code>.</li>
+</ul>
+<h2 id="2-collecting-names-and-words">2. Collecting names and words</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Programs</th>
+<th>Sources</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Company and brand names by country, stock indices</td>
+<td><code>wiki_brand_lists.py</code>,
+<code>wiki_rank_notability.py</code>, <code>country_indices.py</code>,
+<code>wikidata_brands.py</code></td>
+<td>Wikipedia, Wikidata</td>
+</tr>
+<tr>
+<td>Trademark register names</td>
+<td><code>uspto_top_marks.py</code>,
+<code>canada_top_marks.py</code></td>
+<td>USPTO, Canada register</td>
+</tr>
+<tr>
+<td>Headquarters and owner locations</td>
+<td><code>wikidata_hq.py</code>, <code>wikidata_loc2.py</code>,
+<code>uspto_south_asia_owners.py</code></td>
+<td>Wikidata, USPTO</td>
+</tr>
+<tr>
+<td>Word lists in many languages, accents</td>
+<td><code>world_lexicon.py</code>, <code>latin_lexicon.py</code>,
+<code>arabic_cjk_lexicon.py</code>, <code>accent_dict.py</code>,
+<code>etym_extract.py</code></td>
+<td>Wiktionary (kaikki.org), wordfreq</td>
+</tr>
+</tbody>
+</table>
+<p>All are in <code>scripts/</code>. Sizes, licences and what failed to
+download are in <a
+href="outputs/DATA_SOURCES.html">outputs/DATA_SOURCES.md</a>.</p>
+<h2 id="3-merging-and-cleaning">3. Merging and cleaning</h2>
+<p><code>scripts/build_brand_corpus.py</code> merges the sources into
+one corpus without altering the originals. Each row keeps its source.
+Evidence levels stay separate: a name on a curated brand list is not the
+same as a legal company name or a web domain.</p>
+<h2 id="4-first-analyses">4. First analyses</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Program</th>
+<th>Tables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brand names against dictionary words</td>
+<td><code>brand_analysis.py</code>, <code>corpus_analysis.py</code>,
+<code>brandable_words.py</code>, <code>curate_unique.py</code></td>
+<td><code>outputs/analysis/</code>, <code>corpus_analysis/</code>,
+<code>brandable_words/</code></td>
+</tr>
+<tr>
+<td>Countries and English-speaking markets</td>
+<td><code>country_features.py</code>, <code>english_world.py</code></td>
+<td><code>outputs/country_features/</code></td>
+</tr>
+<tr>
+<td>Sounds, word parts, models</td>
+<td><code>nlp_study.py</code>, <code>phon_morph.py</code></td>
+<td><code>outputs/nlp_study/</code></td>
+</tr>
+<tr>
+<td>Indian subcontinent and regions</td>
+<td><code>indic_study.py</code>, <code>region_study.py</code>,
+<code>latin_study.py</code></td>
+<td><code>outputs/indic_study/</code>, <code>regions/</code>,
+<code>latin_study/</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>scripts/rerun_all.sh</code> lists the order.</p>
+<h2 id="5-the-study-s1-to-s15">5. The study, S1 to S15</h2>
+<p><code>scripts/study/run_study.py</code> runs these and rebuilds the
+<a href="outputs/study/BrandLex_Study_Report.html">full report</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Question</th>
+<th>Program</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1</td>
+<td>How do brand names differ from everyday words, per language?</td>
+<td><code>s1_language_pairs.py</code></td>
+</tr>
+<tr>
+<td>S2</td>
+<td>How close are names to each other, within and across
+categories?</td>
+<td><code>s2_closeness_category.py</code></td>
+</tr>
+<tr>
+<td>S3</td>
+<td>Do name features predict popularity?</td>
+<td><code>s3_popularity.py</code></td>
+</tr>
+<tr>
+<td>S4</td>
+<td>Accents, and names from sacred or classical languages</td>
+<td><code>s4_accent_sacred.py</code></td>
+</tr>
+<tr>
+<td>S5</td>
+<td>Analysis of rating sheets (waits for ratings)</td>
+<td><code>s5_ratings.py</code></td>
+</tr>
+<tr>
+<td>S6, S7</td>
+<td>Which registered marks were renewed, in Canada and the US?</td>
+<td><code>s6_register_survival.py</code>,
+<code>s7_us_survival.py</code></td>
+</tr>
+<tr>
+<td>S8</td>
+<td>Do word ratings agree with what people file and keep?</td>
+<td><code>s8_preference_proxies.py</code></td>
+</tr>
+<tr>
+<td>S9</td>
+<td>Letter sequences, meanings and origins</td>
+<td><code>s9_patterns.py</code></td>
+</tr>
+<tr>
+<td>S10</td>
+<td>Model benchmark on held-out names</td>
+<td><code>s10_models.py</code></td>
+</tr>
+<tr>
+<td>S11</td>
+<td>Do names form natural families?</td>
+<td><code>s11_clusters.py</code></td>
+</tr>
+<tr>
+<td>S12</td>
+<td>Score and rank every candidate</td>
+<td><code>s12_candidates.py</code></td>
+</tr>
+<tr>
+<td>S13</td>
+<td>Missing data, leakage, place differences, trends</td>
+<td><code>s13_checks.py</code></td>
+</tr>
+<tr>
+<td>S14</td>
+<td>Human rating study: page, keys, analysis</td>
+<td><code>s14_rating.py</code></td>
+</tr>
+<tr>
+<td>S15</td>
+<td>Recompute the numbers quoted in the report</td>
+<td><code>s15_verify.py</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-what-came-out">6. What came out</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Answer</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What makes a brand name look different from ordinary words?</td>
+<td>Less ordinary letter sequences. Held-out AUC 0.78; shuffled control
+0.50</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Do places differ?</td>
+<td>Languages yes. US, Australian, Canadian and Dutch lists are hard to
+tell apart</td>
+<td>Medium-high</td>
+</tr>
+<tr>
+<td>Has US naming changed?</td>
+<td>Slowly for US filers. The 2020 jump to invented words is foreign
+filers</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Do name features predict popularity or renewal?</td>
+<td>Only weakly</td>
+<td>Measured</td>
+</tr>
+<tr>
+<td>Natural families of names?</td>
+<td>None found in spelling</td>
+<td>Measured</td>
+</tr>
+<tr>
+<td>India regions, religion, accent</td>
+<td>Not established</td>
+<td>Inconclusive</td>
+</tr>
+<tr>
+<td>Which name do people prefer, remember or trust?</td>
+<td>Unknown: no ratings collected</td>
+<td>Not measured</td>
+</tr>
+</tbody>
+</table>
+<p>The candidates are ranked on four scores. <em>Brand-like</em> and
+<em>uncrowded</em> rest on the study; <em>ease</em> and <em>travel</em>
+are untested rules of thumb. The weights (30, 30, 25, 15) are a choice,
+and only 24 names stay in the top 100 under most other weightings.</p>
+<h2 id="7-turning-results-into-rules-and-pages">7. Turning results into
+rules and pages</h2>
+<ul>
+<li><code>rule_examples.py</code>, <code>rules_v2.py</code>,
+<code>rules_v3.py</code>: the rules in three versions, with sources and
+example names.</li>
+<li><code>build_rules_site.py</code>, <code>site/build_site.py</code>:
+version 1 pages.</li>
+<li><code>build_showcase.py</code>, <code>showcase_charts.py</code>: the
+<a href="site/v2/story.html">showcase</a> and its interactive
+charts.</li>
+</ul>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>This describes and screens names. It does not say which one is
+best.</li>
+<li>It is not trademark clearance, a domain check, a valuation or a
+sales forecast.</li>
+<li>The name lists lean towards technology, US-listed firms and
+English.</li>
+<li>At the v1.0 freeze only S12, the S14 page, the report and its number
+check were rerun; S1 to S11 and S13 were not.</li>
+</ul>
+<p>The longer record, with open items, is in <a
+href="STATUS.html">STATUS.md</a>.</p>
+</body>
+</html>

@@ -30,6 +30,7 @@ A study of how brand names differ from ordinary words, and a screened, ranked li
 | Showcase, atlas | [open](https://shrirajpethe.github.io/BrandLex/site/v2/atlas.html) | `site/v2/` |
 | Version 1 summary site | [open](https://shrirajpethe.github.io/BrandLex/site/index.html) | `site/index.html` |
 | Findings, rules and sources pages | [open](https://shrirajpethe.github.io/BrandLex/site/rules/index.html) | `site/rules/` |
+| How we got here, step by step | [open](https://shrirajpethe.github.io/BrandLex/HOW_WE_GOT_HERE.html) | [HOW_WE_GOT_HERE.md](HOW_WE_GOT_HERE.md) |
 | Tutorial | [open](https://shrirajpethe.github.io/BrandLex/TUTORIAL.html) | [TUTORIAL.md](TUTORIAL.md), [TUTORIAL.ipynb](TUTORIAL.ipynb) |
 | Every rule with examples, version 3 | [open](https://shrirajpethe.github.io/BrandLex/RULES_AND_EXAMPLES_V3.html) | [RULES_AND_EXAMPLES_V3.md](RULES_AND_EXAMPLES_V3.md) |
 | Rules, version 2 and version 1 | [V2](https://shrirajpethe.github.io/BrandLex/RULES_AND_EXAMPLES_V2.html), [V1](https://shrirajpethe.github.io/BrandLex/RULES_AND_EXAMPLES.html) | |
