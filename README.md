@@ -1,4 +1,21 @@
-# BrandLex
+<div align="center">
+  <h1>BrandLex</h1>
+  <a href="https://shrirajpethe.github.io/BrandLex/site/v2/story.html" target="_blank">
+    <img src="https://img.shields.io/badge/LIVE%20SITE-Explore%20BrandLex-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=6366F1" alt="Live Site" height="40" />
+  </a>
+</div>
+
+
+<!-- # BrandLex -->
+
+<!-- <div align="center">
+  <a href="https://shrirajpethe.github.io/BrandLex/site/v2/story.html" target="_blank">
+    <img src="https://img.shields.io/badge/Visit%20Live%20Site-%E2%86%92-111827?style=for-the-badge&labelColor=6366F1" alt="Visit Live Site" height="40" />
+  </a>
+</div> -->
+
+
+
 
 A study of how brand names differ from ordinary words, and a screened, ranked list of candidate names.
 
