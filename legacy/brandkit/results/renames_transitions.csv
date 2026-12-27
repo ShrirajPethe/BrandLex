@@ -1,0 +1,8 @@
+old_type,alphanumeric,coined,compound,dictionary,initialism,multiword,other,person_name
+alphanumeric,8,7,11,5,0,7,0,0
+coined,9,492,208,196,5,64,0,23
+compound,2,177,211,149,5,45,1,23
+dictionary,1,168,136,311,2,61,0,16
+initialism,0,13,8,7,7,5,0,0
+multiword,5,139,91,123,5,110,0,16
+person_name,0,26,13,15,0,14,0,25

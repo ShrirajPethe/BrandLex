@@ -1,0 +1,33 @@
+{
+ "endings_used": [
+  "fi",
+  "ya",
+  "ri",
+  "ko",
+  "vo",
+  "io",
+  "ra",
+  "ta",
+  "lo",
+  "ro",
+  "ni",
+  "co",
+  "eo",
+  "va",
+  "ata",
+  "ora",
+  "tra",
+  "ura",
+  "ero",
+  "lio",
+  "ara",
+  "nta",
+  "dia"
+ ],
+ "n_candidates": 9538,
+ "by_strategy": {
+  "coined": 7525,
+  "affix": 2013
+ },
+ "knocked_out": 93
+}

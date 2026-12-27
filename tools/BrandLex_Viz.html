@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Universal Data Visualizer</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<style>
+:root{--bg:#070b14;--card:#0f1626;--line:#1e2a3d;--tx:#e6edf7;--mut:#8a9bb5;--a:#00e5ff;--b:#ff3d81}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 10% -10%,#12223f 0,transparent 60%),var(--bg);color:var(--tx);font:14px/1.4 Inter,system-ui,sans-serif}
+header{display:flex;gap:14px;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+h1{font-size:18px;margin:0;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+#file{display:none}.btn{background:linear-gradient(90deg,var(--a),#7c4dff);color:#001018;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--tx);border:1px solid var(--line)}.sp{flex:1}
+#drop{margin:22px;border:2px dashed #2a3b57;border-radius:16px;padding:60px 20px;text-align:center;color:var(--mut);transition:.2s}
+#drop.over{border-color:var(--a);color:var(--a);background:#00e5ff10;transform:scale(1.01)}
+#drop b{color:var(--tx);font-size:18px;display:block;margin-bottom:6px}
+main{padding:18px 22px;display:none}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi small{color:var(--mut);text-transform:uppercase;letter-spacing:.08em;font-size:10px}.kpi div{font-size:24px;font-weight:800;margin-top:2px}
+.tabs{display:flex;gap:6px;margin-bottom:14px}.tab{padding:7px 16px;border-radius:999px;border:1px solid var(--line);cursor:pointer;color:var(--mut)}
+.tab.on{background:#ffffff12;color:var(--tx);border-color:var(--a);box-shadow:0 0 14px #00e5ff40}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;transition:.2s}.card:hover{border-color:#34507a;transform:translateY(-2px)}
+.card h3{margin:0 0 2px;font-size:13px}.card small{color:var(--mut)}.cv{position:relative;height:260px;margin-top:6px}.big .cv{height:440px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.ctl label{display:flex;flex-direction:column;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em;gap:3px}
+select,input[type=number],input[type=text]{background:#0a1120;color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-width:110px}
+.tw{overflow:auto;max-height:560px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:12px}th{position:sticky;top:0;background:#111b2f;cursor:pointer;text-align:left;white-space:nowrap}
+th,td{padding:6px 10px;border-bottom:1px solid var(--line)}tr:hover td{background:#ffffff08}
+.pill{font-size:10px;padding:1px 7px;border-radius:99px;margin-left:6px;color:#001018;font-weight:700}
+</style></head><body>
+<header><h1>◢ Universal Data Visualizer</h1><span id="meta" style="color:var(--mut)"></span><div class="sp"></div>
+<input id="file" type="file" accept=".csv,.tsv,.txt,.json,.jsonl,.ndjson"><button class="btn" onclick="file.click()">Load file</button>
+<button class="btn ghost" id="png">Export chart PNG</button></header>
+<div id="drop"><b>Drop CSV · TSV · JSON · JSONL here</b>or click "Load file" · or paste text anywhere (Ctrl+V)</div>
+<main id="main">
+<div class="kpis" id="kpis"></div>
+<div class="tabs"><div class="tab on" data-t="auto">Auto</div><div class="tab" data-t="build">Builder</div><div class="tab" data-t="table">Table</div></div>
+<section id="auto" class="grid"></section>
+<section id="build" style="display:none">
+ <div class="ctl">
+  <label>Chart<select id="type"><option>bar</option><option>hbar</option><option>line</option><option>area</option><option>doughnut</option><option>pie</option><option>polarArea</option><option>radar</option><option>scatter</option></select></label>
+  <label>X / group by<select id="x"></select></label>
+  <label>Y / value<select id="y"></select></label>
+  <label>Aggregate<select id="agg"><option>count</option><option>sum</option><option>mean</option><option>min</option><option>max</option><option>distinct</option></select></label>
+  <label>Color by (optional)<select id="by"></select></label>
+  <label>Top N<input id="n" type="number" value="20" min="1" max="500"></label>
+ </div>
+ <div class="card big"><h3 id="bt"></h3><div class="cv"><canvas id="bc"></canvas></div></div>
+</section>
+<section id="table" style="display:none"><div class="ctl"><label>Search<input id="q" type="text" placeholder="filter rows…"></label></div><div class="tw"><table id="tb"></table></div></section>
+</main>
+<script>
+const INJECTED=/*__DATA__*/null;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const PAL=['#00e5ff','#ff3d81','#ffd60a','#7cff6b','#b388ff','#ff9100','#40c4ff','#ff5252','#1de9b6','#f4ff81','#ea80fc','#69f0ae'];
+const TC={num:'#00e5ff',cat:'#ffd60a',date:'#7cff6b',text:'#8a9bb5'};
+Chart.defaults.color='#9fb0c8';Chart.defaults.borderColor='#1e2a3d';Chart.defaults.font.family='Inter,system-ui,sans-serif';
+Chart.defaults.animation={duration:900,easing:'easeOutQuart'};
+Chart.register({id:'bg',beforeDraw(c){const x=c.ctx;x.save();x.globalCompositeOperation='destination-over';x.fillStyle='#0f1626';x.fillRect(0,0,c.width,c.height);x.restore()}});
+let rows=[],cols=[],P={},charts={},sortK=null,sortD=1;
+
+function load(data,name){
+  rows=data;if(!rows.length)return alert('No rows found');
+  cols=[...new Set(rows.slice(0,300).flatMap(Object.keys))];P={};
+  cols.forEach(c=>P[c]=profile(c));
+  $('#drop').style.display='none';$('#main').style.display='block';
+  $('#meta').textContent=(name||'data')+' · '+rows.length.toLocaleString()+' rows × '+cols.length+' cols';
+  const nulls=cols.reduce((s,c)=>s+P[c].nulls,0)/(rows.length*cols.length)*100;
+  $('#kpis').innerHTML=[['Rows',rows.length.toLocaleString()],['Columns',cols.length],['Numeric',cols.filter(c=>P[c].type=='num').length],['Categorical',cols.filter(c=>P[c].type=='cat').length],['Missing',nulls.toFixed(1)+'%']]
+   .map(([a,b],i)=>`<div class="kpi" style="border-top:2px solid ${PAL[i]}"><small>${a}</small><div style="color:${PAL[i]}">${b}</div></div>`).join('');
+  const opts=(l,none)=>(none?`<option value="">${none}</option>`:'')+l.map(c=>`<option>${c}</option>`).join('');
+  $('#x').innerHTML=opts(cols);$('#y').innerHTML=opts(cols,'(count rows)');$('#by').innerHTML=opts(cols,'(none)');
+  const fc=cols.find(c=>P[c].type=='cat')||cols[0];$('#x').value=fc;
+  renderAuto();renderBuild();renderTable();
+}
+function profile(c){
+  const v=rows.map(r=>r[c]),nn=v.filter(x=>x!==null&&x!==undefined&&x!==''),u=new Set(nn).size,s=nn.slice(0,500),L=s.length||1;
+  const isN=x=>typeof x=='number'&&isFinite(x),isD=x=>typeof x=='string'&&/^\d{4}-\d{2}-\d{2}/.test(x)&&!isNaN(Date.parse(x));
+  let type='text';
+  if(s.filter(isD).length/L>.9)type='date';
+  else if(s.filter(isN).length/L>.9)type=u<=8?'cat':'num';
+  else if(u<=Math.max(30,rows.length*.05))type='cat';
+  return{type,nulls:rows.length-nn.length,uniq:u};
+}
+function kill(id){if(charts[id]){charts[id].destroy();delete charts[id]}}
+function mk(id,cfg){kill(id);cfg.options=Object.assign({responsive:true,maintainAspectRatio:false},cfg.options);return charts[id]=new Chart(document.getElementById(id),cfg)}
+function grad(ctx,h,col){const g=ctx.createLinearGradient(0,0,0,h);g.addColorStop(0,col+'cc');g.addColorStop(1,col+'10');return g}
+function bucketLen(c){const t=rows.map(r=>Date.parse(r[c])).filter(x=>!isNaN(x));let mn=Infinity,mx=-Infinity;t.forEach(x=>{if(x<mn)mn=x;if(x>mx)mx=x});const d=(mx-mn)/864e5;return d>60?7:d>2?10:d>.15?13:16}
+function counts(c,top=12){const m=new Map();rows.forEach(r=>{const k=r[c];if(k!==null&&k!==undefined&&k!=='')m.set(k,(m.get(k)||0)+1)});return[...m].sort((a,b)=>b[1]-a[1]).slice(0,top)}
+function hist(c,bins=12){const v=rows.map(r=>r[c]).filter(x=>typeof x=='number'&&isFinite(x));let mn=Math.min(...v),mx=Math.max(...v);if(mn==mx)mx=mn+1;const w=(mx-mn)/bins,b=Array(bins).fill(0);v.forEach(x=>b[Math.min(bins-1,Math.floor((x-mn)/w))]++);return{labels:b.map((_,i)=>(+(mn+i*w).toPrecision(3))+''),data:b}}
+function dateSeries(c){const L=bucketLen(c),m=new Map();rows.forEach(r=>{if(r[c]){const k=String(r[c]).slice(0,L);m.set(k,(m.get(k)||0)+1)}});return[...m].sort((a,b)=>a[0]<b[0]?-1:1)}
+
+function renderAuto(){
+  Object.keys(charts).filter(k=>k.startsWith('a')).forEach(kill);
+  const g=$('#auto');g.innerHTML='';let i=0;
+  cols.filter(c=>P[c].type!='text'&&P[c].uniq>0).slice(0,16).forEach(c=>{
+    const id='a'+i,p=P[c];g.insertAdjacentHTML('beforeend',`<div class="card"><h3>${c}<span class="pill" style="background:${TC[p.type]}">${p.type}</span></h3><small>${p.uniq.toLocaleString()} unique · ${p.nulls} missing</small><div class="cv"><canvas id="${id}"></canvas></div></div>`);
+    const col=PAL[i%PAL.length];
+    if(p.type=='cat'){const d=counts(c,p.uniq<=6?6:12);
+      mk(id,{type:p.uniq<=6?'doughnut':'bar',data:{labels:d.map(x=>String(x[0])),datasets:[{data:d.map(x=>x[1]),backgroundColor:d.map((_,j)=>PAL[j%PAL.length]),borderWidth:0,borderRadius:6}]},
+       options:{indexAxis:p.uniq<=6?'x':'y',cutout:'62%',plugins:{legend:{display:p.uniq<=6,position:'right'}}}})}
+    else if(p.type=='num'){const h=hist(c);const cx=document.getElementById(id).getContext('2d');
+      mk(id,{type:'bar',data:{labels:h.labels,datasets:[{data:h.data,backgroundColor:h.labels.map((_,j)=>PAL[(i+j)%PAL.length]+'dd'),borderRadius:4,categoryPercentage:1,barPercentage:.92}]},options:{plugins:{legend:{display:false}}}})}
+    else{const d=dateSeries(c);const cx=document.getElementById(id).getContext('2d');
+      mk(id,{type:'line',data:{labels:d.map(x=>x[0]),datasets:[{data:d.map(x=>x[1]),borderColor:col,backgroundColor:grad(cx,260,col),fill:true,tension:.35,pointRadius:d.length>40?0:3}]},options:{plugins:{legend:{display:false}}}})}
+    i++;
+  });
+}
+
+function agg(vals,a){const n=vals.filter(v=>typeof v=='number'&&isFinite(v));
+  switch(a){case'sum':return n.reduce((s,v)=>s+v,0);case'mean':return n.length?n.reduce((s,v)=>s+v,0)/n.length:0;case'min':return Math.min(...n);case'max':return Math.max(...n);case'distinct':return new Set(vals).size;default:return vals.length}}
+function renderBuild(){
+  const t=$('#type').value,x=$('#x').value,y=$('#y').value,by=$('#by').value,a=y?($('#agg').value=='count'?'sum':$('#agg').value):'count',N=+$('#n').value||20;
+  const cx=document.getElementById('bc').getContext('2d');
+  if(t=='scatter'){
+    const pts=rows.filter(r=>typeof r[x]=='number'&&typeof r[y]=='number').slice(0,5000);
+    const groups=by?[...new Set(pts.map(r=>r[by]))].slice(0,12):[null];
+    mk('bc',{type:'scatter',data:{datasets:groups.map((gv,i)=>({label:gv??(y+' vs '+x),data:pts.filter(r=>by?r[by]===gv:1).map(r=>({x:r[x],y:r[y]})),backgroundColor:PAL[i%12]+'bb',pointRadius:4}))},
+      options:{scales:{x:{title:{display:true,text:x}},y:{title:{display:true,text:y}}}}});
+    $('#bt').textContent=y&&x?`${y} vs ${x}`:'Pick numeric X and Y for scatter';return}
+  const isDate=P[x].type=='date',L=isDate?bucketLen(x):0,key=r=>isDate?String(r[x]).slice(0,L):r[x];
+  const keys=new Map();rows.forEach(r=>{const k=key(r);if(k===null||k===undefined||k==='')return;if(!keys.has(k))keys.set(k,[]);keys.get(k).push(r)});
+  let ent=[...keys.entries()];const sv=rs=>agg(y?rs.map(r=>r[y]):rs,y?a:'count');
+  const scored=ent.map(([k,rs])=>[k,rs]);
+  scored.sort(isDate||P[x].type=='num'?(p,q)=>p[0]<q[0]?-1:1:(p,q)=>sv(q[1])-sv(p[1]));
+  const sel=scored.slice(0,isDate?500:N),labels=sel.map(s=>s[0]);
+  const series=by?[...new Set(sel.flatMap(s=>s[1].map(r=>r[by])))].slice(0,12):[null];
+  const ds=series.map((sv2,i)=>{const col=PAL[i%12];
+    const d=sel.map(s=>sv(by?s[1].filter(r=>r[by]===sv2):s[1]));
+    const multi=['doughnut','pie','polarArea'].includes(t);
+    return{label:sv2??(y?`${a}(${y})`:'count'),data:d,borderColor:col,borderWidth:multi?0:2,tension:.35,fill:t=='area'?true:false,
+      backgroundColor:multi?labels.map((_,j)=>PAL[j%12]):(t=='area'||t=='radar')?grad(cx,440,col):(by?col+'dd':labels.map((_,j)=>PAL[j%12]+'dd')),borderRadius:6,pointRadius:labels.length>60?0:3}});
+  const type={hbar:'bar',area:'line'}[t]||t;
+  mk('bc',{type,data:{labels,datasets:ds},options:{indexAxis:t=='hbar'?'y':'x',cutout:t=='doughnut'?'60%':0,
+    plugins:{legend:{display:by||['doughnut','pie','polarArea'].includes(t)}},scales:['doughnut','pie','polarArea','radar'].includes(t)?{}:{x:{stacked:false}}}});
+  $('#bt').textContent=`${y?a+'('+y+')':'count'} by ${x}${by?' · split by '+by:''}${labels.length==N?' · top '+N:''}`;
+}
+function renderTable(){
+  const q=$('#q').value.toLowerCase();let r=rows;
+  if(q)r=r.filter(o=>cols.some(c=>String(o[c]).toLowerCase().includes(q)));
+  if(sortK)r=[...r].sort((a,b)=>(a[sortK]>b[sortK]?1:a[sortK]<b[sortK]?-1:0)*sortD);
+  $('#tb').innerHTML='<tr>'+cols.map(c=>`<th data-c="${c}">${c}${sortK==c?(sortD>0?' ▲':' ▼'):''}</th>`).join('')+'</tr>'+r.slice(0,300).map(o=>'<tr>'+cols.map(c=>`<td>${o[c]??''}</td>`).join('')+'</tr>').join('');
+  $$('#tb th').forEach(th=>th.onclick=()=>{const c=th.dataset.c;sortD=sortK==c?-sortD:1;sortK=c;renderTable()});
+}
+// wiring
+$$('.tab').forEach(t=>t.onclick=()=>{$$('.tab').forEach(x=>x.classList.toggle('on',x==t));['auto','build','table'].forEach(s=>$('#'+s).style.display=s==t.dataset.t?(s=='auto'?'grid':'block'):'none')});
+['type','x','y','agg','by','n'].forEach(i=>$('#'+i).oninput=renderBuild);$('#q').oninput=renderTable;
+$('#png').onclick=()=>{const c=$('#build').style.display!='none'?charts.bc:Object.values(charts)[0];if(!c)return;const a=document.createElement('a');a.href=c.toBase64Image();a.download='chart.png';a.click()};
+function ingest(text,name){
+  try{
+    if(/\.jsonl|\.ndjson/.test(name||'')||(text.trim()[0]=='{'&&text.includes('}\n{')))return load(text.trim().split('\n').filter(Boolean).map(JSON.parse),name);
+    if(/\.json$/.test(name||'')||/^[\[{]/.test(text.trim())){let j=JSON.parse(text);if(!Array.isArray(j))j=j.data||j.rows||Object.values(j).find(Array.isArray)||[j];return load(j,name)}
+  }catch(e){}
+  Papa.parse(text,{header:true,dynamicTyping:true,skipEmptyLines:true,complete:r=>load(r.data,name)});
+}
+function readFile(f){if(f)f.text().then(t=>ingest(t,f.name))}
+$('#file').onchange=e=>readFile(e.target.files[0]);
+['dragover','dragenter'].forEach(ev=>document.addEventListener(ev,e=>{e.preventDefault();$('#drop').classList.add('over')}));
+['dragleave','drop'].forEach(ev=>document.addEventListener(ev,e=>{e.preventDefault();$('#drop').classList.remove('over')}));
+document.addEventListener('drop',e=>{e.preventDefault();readFile(e.dataTransfer.files[0])});
+document.addEventListener('paste',e=>{const t=e.clipboardData.getData('text');if(t&&!/INPUT|SELECT/.test(e.target.tagName))ingest(t,'pasted')});
+$('#drop').onclick=()=>$('#file').click();
+if(INJECTED)load(INJECTED,'injected');
+</script></body></html>

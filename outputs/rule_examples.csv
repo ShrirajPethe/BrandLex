@@ -1,0 +1,363 @@
+rule,title,evidence,group,example
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most brand-like,finumet
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most brand-like,sonetil
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most brand-like,cervix
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most brand-like,palabus
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most brand-like,stredigi
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most brand-like,bulantab
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most word-like,hissing
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most word-like,ranting
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most word-like,gassing
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most word-like,surging
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most word-like,hitting
+B1,Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing),Tested in this study,Candidates scoring most word-like,beating
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,"Ends a, o, i: listed US brands",davita
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,"Ends a, o, i: listed US brands",crayola
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,"Ends a, o, i: listed US brands",funko
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,"Ends a, o, i: listed US brands",pepsi
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,"Ends a, o, i: listed US brands",aquafina
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,"Ends a, o, i: listed US brands",chata
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,Rare letters: listed US brands,clorox
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,Rare letters: listed US brands,qualcomm
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,Rare letters: listed US brands,davita
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,Rare letters: listed US brands,sandisk
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,Rare letters: listed US brands,zoetis
+B2,"US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",Tested; differs by language,Rare letters: listed US brands,ametek
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","a$: 12.0% of brands, 4.8% of words",cipla
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","a$: 12.0% of brands, 4.8% of words",agora
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","a$: 12.0% of brands, 4.8% of words",nova
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","a$: 12.0% of brands, 4.8% of words",puma
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","a$: 12.0% of brands, 4.8% of words",aqua
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","o$: 7.9% of brands, 2.6% of words",isro
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","o$: 7.9% of brands, 2.6% of words",lenovo
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","o$: 7.9% of brands, 2.6% of words",wipro
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","o$: 7.9% of brands, 2.6% of words",argo
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","o$: 7.9% of brands, 2.6% of words",bento
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","x$: 3.1% of brands, 0.5% of words",amartex
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","x$: 3.1% of brands, 0.5% of words",phoenix
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","x$: 3.1% of brands, 0.5% of words",netflix
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","x$: 3.1% of brands, 0.5% of words",alex
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","x$: 3.1% of brands, 0.5% of words",clorox
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","i$: 4.8% of brands, 1.7% of words",bisleri
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","i$: 4.8% of brands, 1.7% of words",maxi
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","i$: 4.8% of brands, 1.7% of words",audi
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","i$: 4.8% of brands, 1.7% of words",bianchi
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","i$: 4.8% of brands, 1.7% of words",mitsubishi
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","k$: 3.4% of brands, 1.5% of words",zoracook
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","k$: 3.4% of brands, 1.5% of words",blink
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","k$: 3.4% of brands, 1.5% of words",block
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","k$: 3.4% of brands, 1.5% of words",autodesk
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","k$: 3.4% of brands, 1.5% of words",brunswick
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","ko: 1.5% of brands, 0.3% of words",celkon
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","ko: 1.5% of brands, 0.3% of words",dakota
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","ko: 1.5% of brands, 0.3% of words",koala
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","ko: 1.5% of brands, 0.3% of words",kodak
+B3,Some letter pairs are much more common in brand names,"Tested in this study (^ is the start, $ the end)","ko: 1.5% of brands, 0.3% of words",nikon
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Object words used by companies,china
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Object words used by companies,box
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Object words used by companies,mine
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Object words used by companies,station
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Object words used by companies,trump
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Object words used by companies,block
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Adjectives used by companies,open
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Adjectives used by companies,general
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Adjectives used by companies,united
+B4,Thing words become brands more often (1.42x); adjectives less (0.65x),Tested in this study,Adjectives used by companies,black
+B5,Pleasant words are chosen by more trademark owners (+53% per step of one standard deviation),Tested in this study; association only,Most chosen words (US),sidewinder
+B5,Pleasant words are chosen by more trademark owners (+53% per step of one standard deviation),Tested in this study; association only,Most chosen words (US),sentinel
+B5,Pleasant words are chosen by more trademark owners (+53% per step of one standard deviation),Tested in this study; association only,Most chosen words (US),eclipse
+B5,Pleasant words are chosen by more trademark owners (+53% per step of one standard deviation),Tested in this study; association only,Most chosen words (US),millennium
+B5,Pleasant words are chosen by more trademark owners (+53% per step of one standard deviation),Tested in this study; association only,Most chosen words (US),titan
+B5,Pleasant words are chosen by more trademark owners (+53% per step of one standard deviation),Tested in this study; association only,Most chosen words (US),guardian
+B5,Pleasant words are chosen by more trademark owners (+53% per step of one standard deviation),Tested in this study; association only,Most chosen words (US),revolution
+B5,Pleasant words are chosen by more trademark owners (+53% per step of one standard deviation),Tested in this study; association only,Most chosen words (US),pinnacle
+B6,"US renewal differs a little by name type: one dictionary word 39%, one invented word 34%, phrases 29%",Tested; after adjustment the gaps are small,One dictionary word: listed brands,lotus
+B6,"US renewal differs a little by name type: one dictionary word 39%, one invented word 34%, phrases 29%",Tested; after adjustment the gaps are small,One dictionary word: listed brands,marathon
+B6,"US renewal differs a little by name type: one dictionary word 39%, one invented word 34%, phrases 29%",Tested; after adjustment the gaps are small,One dictionary word: listed brands,max
+B6,"US renewal differs a little by name type: one dictionary word 39%, one invented word 34%, phrases 29%",Tested; after adjustment the gaps are small,One dictionary word: listed brands,nova
+B6,"US renewal differs a little by name type: one dictionary word 39%, one invented word 34%, phrases 29%",Tested; after adjustment the gaps are small,One invented word: listed brands,havells
+B6,"US renewal differs a little by name type: one dictionary word 39%, one invented word 34%, phrases 29%",Tested; after adjustment the gaps are small,One invented word: listed brands,itc
+B6,"US renewal differs a little by name type: one dictionary word 39%, one invented word 34%, phrases 29%",Tested; after adjustment the gaps are small,One invented word: listed brands,ktm
+B6,"US renewal differs a little by name type: one dictionary word 39%, one invented word 34%, phrases 29%",Tested; after adjustment the gaps are small,One invented word: listed brands,starbucks
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),No identical US or Canada filing: candidates,sealant
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),No identical US or Canada filing: candidates,videlit
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),No identical US or Canada filing: candidates,omprode
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),No identical US or Canada filing: candidates,sonetil
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),No identical US or Canada filing: candidates,flanta
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),No identical US or Canada filing: candidates,stimet
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),Filed many times: candidates,fusion
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),Filed many times: candidates,genesis
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),Filed many times: candidates,apex
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),Filed many times: candidates,impact
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),Filed many times: candidates,halo
+B7,Text that is filed or listed less often is less crowded,Tested (renewal effect small),Filed many times: candidates,sentinel
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Front: listed brands,algorithms
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Front: listed brands,intel
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Front: listed brands,caterpillar
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Front: listed brands,maxi
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Front: listed brands,nvidia
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Front: candidates,kradek
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Front: candidates,privis
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Front: candidates,fintenta
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Front: candidates,intecta
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Back: listed brands,microsoft
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Back: listed brands,walmart
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Back: listed brands,vodafone
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Back: listed brands,argo
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Back: listed brands,concord
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Back: candidates,postro
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Back: candidates,cogrol
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Back: candidates,carmare
+S1,"Front vowels suggest small, light, fast; back vowels big, heavy, strong",Moderate,Back: candidates,cortisone
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiced: listed brands,godrej
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiced: listed brands,indigo
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiced: listed brands,jumbo
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiced: listed brands,nvidia
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiced: listed brands,vivo
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiced: candidates,vermend
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiced: candidates,bromide
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiced: candidates,drivel
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiced: candidates,boredom
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiceless: listed brands,tesla
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiceless: listed brands,microsoft
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiceless: listed brands,smart
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiceless: listed brands,titan
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiceless: listed brands,cactus
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiceless: candidates,clanta
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiceless: candidates,sustel
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiceless: candidates,prelark
+S2,Voiced consonants sound strong or harsh; voiceless sound mild,Moderate,Voiceless: candidates,finumet
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Fricative: listed brands,hermes
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Fricative: listed brands,samsung
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Fricative: listed brands,siemens
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Fricative: listed brands,southern
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Fricative: listed brands,sunrise
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Fricative: candidates,finsang
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Fricative: candidates,fiviver
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Fricative: candidates,finsen
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Fricative: candidates,vivelven
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Stop: listed brands,target
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Stop: listed brands,caterpillar
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Stop: listed brands,continental
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Stop: listed brands,concord
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Stop: listed brands,patagonia
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Stop: candidates,tectre
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Stop: candidates,kradek
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Stop: candidates,intecta
+S3,"Fricatives sound smaller, faster and softer than stops",Weak,Stop: candidates,coterd
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Round: listed brands,jumbo
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Round: listed brands,rainbow
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Round: listed brands,vodafone
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Round: listed brands,admiral
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Round: listed brands,ball
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Round: candidates,vermend
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Round: candidates,mensema
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Round: candidates,soluble
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Round: candidates,bromide
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Spiky: listed brands,cactus
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Spiky: listed brands,cartier
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Spiky: listed brands,capri
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Spiky: listed brands,epic
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Spiky: listed brands,express
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Spiky: candidates,tectre
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Spiky: candidates,privis
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Spiky: candidates,stitra
+S4,Round or spiky sound should match the product shape,"Moderate as perception, weak for brands",Spiky: candidates,ticti
+S5,A consonant or rhyme repeated aloud raises liking,Moderate,Repeated onset: listed brands,titan
+S5,A consonant or rhyme repeated aloud raises liking,Moderate,Repeated onset: listed brands,continental
+S5,A consonant or rhyme repeated aloud raises liking,Moderate,Repeated onset: listed brands,samsung
+S5,A consonant or rhyme repeated aloud raises liking,Moderate,Repeated onset: listed brands,vivo
+S5,A consonant or rhyme repeated aloud raises liking,Moderate,Repeated onset: listed brands,adidas
+S5,A consonant or rhyme repeated aloud raises liking,Moderate,Repeated onset: candidates,stanta
+S5,A consonant or rhyme repeated aloud raises liking,Moderate,Repeated onset: candidates,stinta
+S5,A consonant or rhyme repeated aloud raises liking,Moderate,Repeated onset: candidates,mensema
+S5,A consonant or rhyme repeated aloud raises liking,Moderate,Repeated onset: candidates,fintenta
+S6,"Feminine form (2+ syllables, later stress, vowel ending) raises warmth",Moderate,Matches all three: listed brands,ferrari
+S6,"Feminine form (2+ syllables, later stress, vowel ending) raises warmth",Moderate,Matches all three: listed brands,diana
+S6,"Feminine form (2+ syllables, later stress, vowel ending) raises warmth",Moderate,Matches all three: listed brands,accenture
+S6,"Feminine form (2+ syllables, later stress, vowel ending) raises warmth",Moderate,Matches all three: listed brands,adobe
+S6,"Feminine form (2+ syllables, later stress, vowel ending) raises warmth",Moderate,Matches all three: listed brands,apache
+S6,"Feminine form (2+ syllables, later stress, vowel ending) raises warmth",Moderate,Matches all three: candidates,femanta
+S6,"Feminine form (2+ syllables, later stress, vowel ending) raises warmth",Moderate,Matches all three: candidates,retrara
+S6,"Feminine form (2+ syllables, later stress, vowel ending) raises warmth",Moderate,Matches all three: candidates,calastra
+S6,"Feminine form (2+ syllables, later stress, vowel ending) raises warmth",Moderate,Matches all three: candidates,fiviver
+S7,Consonant onset and vowel ending raise liking,Weak (pseudowords),Both: listed brands,godrej
+S7,Consonant onset and vowel ending raise liking,Weak (pseudowords),Both: listed brands,metro
+S7,Consonant onset and vowel ending raise liking,Weak (pseudowords),Both: listed brands,delta
+S7,Consonant onset and vowel ending raise liking,Weak (pseudowords),Both: listed brands,nike
+S7,Consonant onset and vowel ending raise liking,Weak (pseudowords),Both: listed brands,tesla
+S7,Consonant onset and vowel ending raise liking,Weak (pseudowords),Both: candidates,clanta
+S7,Consonant onset and vowel ending raise liking,Weak (pseudowords),Both: candidates,postro
+S7,Consonant onset and vowel ending raise liking,Weak (pseudowords),Both: candidates,bantro
+S7,Consonant onset and vowel ending raise liking,Weak (pseudowords),Both: candidates,stanta
+S8,A nasal ending sounds masculine and less warm,Weak,"Ends in M, N or NG: listed brands",orion
+S8,A nasal ending sounds masculine and less warm,Weak,"Ends in M, N or NG: listed brands",amazon
+S8,A nasal ending sounds masculine and less warm,Weak,"Ends in M, N or NG: listed brands",blackstone
+S8,A nasal ending sounds masculine and less warm,Weak,"Ends in M, N or NG: listed brands",elan
+S8,A nasal ending sounds masculine and less warm,Weak,"Ends in M, N or NG: listed brands",marathon
+S8,A nasal ending sounds masculine and less warm,Weak,"Ends in M, N or NG: candidates",bitumen
+S8,A nasal ending sounds masculine and less warm,Weak,"Ends in M, N or NG: candidates",frion
+S8,A nasal ending sounds masculine and less warm,Weak,"Ends in M, N or NG: candidates",flogeon
+S8,A nasal ending sounds masculine and less warm,Weak,"Ends in M, N or NG: candidates",kualken
+S9,An initial plosive helps memory of unfamiliar brands,"Weak, small",Starts with a stop: listed brands,delta
+S9,An initial plosive helps memory of unfamiliar brands,"Weak, small",Starts with a stop: listed brands,target
+S9,An initial plosive helps memory of unfamiliar brands,"Weak, small",Starts with a stop: listed brands,blackstone
+S9,An initial plosive helps memory of unfamiliar brands,"Weak, small",Starts with a stop: listed brands,bosch
+S9,An initial plosive helps memory of unfamiliar brands,"Weak, small",Starts with a stop: listed brands,diana
+S9,An initial plosive helps memory of unfamiliar brands,"Weak, small",Starts with a stop: candidates,prelark
+S9,An initial plosive helps memory of unfamiliar brands,"Weak, small",Starts with a stop: candidates,bantro
+S9,An initial plosive helps memory of unfamiliar brands,"Weak, small",Starts with a stop: candidates,testro
+S9,An initial plosive helps memory of unfamiliar brands,"Weak, small",Starts with a stop: candidates,cogrol
+F1,Easy to pronounce: more liking and trust,Strong in lab,"Familiar sound pattern, rated easy: candidates",sustel
+F1,Easy to pronounce: more liking and trust,Strong in lab,"Familiar sound pattern, rated easy: candidates",sealant
+F1,Easy to pronounce: more liking and trust,Strong in lab,"Familiar sound pattern, rated easy: candidates",stinta
+F1,Easy to pronounce: more liking and trust,Strong in lab,"Familiar sound pattern, rated easy: candidates",omprode
+F1,Easy to pronounce: more liking and trust,Strong in lab,"Familiar sound pattern, rated easy: candidates",testro
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Short: listed brands,arvind
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Short: listed brands,metro
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Short: listed brands,apple
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Short: listed brands,nike
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Short: listed brands,everest
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Long: listed brands,blackberrys
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Long: listed brands,arcelormittal
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Long: listed brands,progressive
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Long: listed brands,blockbuster
+F2,"Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",Moderate,Long: listed brands,astrazeneca
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Common word (Zipf above 4.5): listed brands,apple
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Common word (Zipf above 4.5): listed brands,smart
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Common word (Zipf above 4.5): listed brands,amazon
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Common word (Zipf above 4.5): listed brands,man
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Common word (Zipf above 4.5): listed brands,max
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Invented or unseen (Zipf 0): listed brands,cyient
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Invented or unseen (Zipf 0): listed brands,unipro
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Invented or unseen (Zipf 0): listed brands,yesway
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Invented or unseen (Zipf 0): listed brands,aptiv
+F3,Familiar words are liked more; the memory effect depends on the task,Weak,Invented or unseen (Zipf 0): listed brands,arcor
+F4,Respelled words reduce support for unfamiliar brands,Moderate,Respelled: listed brands (nearest word),klass (class)
+F4,Respelled words reduce support for unfamiliar brands,Moderate,Respelled: listed brands (nearest word),dealz (deals)
+F4,Respelled words reduce support for unfamiliar brands,Moderate,Respelled: listed brands (nearest word),kastle (castle)
+F4,Respelled words reduce support for unfamiliar brands,Moderate,Respelled: listed brands (nearest word),kross (cross)
+F4,Respelled words reduce support for unfamiliar brands,Moderate,Respelled: listed brands (nearest word),krystal (crystal)
+F4,Respelled words reduce support for unfamiliar brands,Moderate,Respelled: listed brands (nearest word),lynk (link)
+F5,Unusual spelling helps memory,Weak,Respelled: listed brands (nearest word),quik (quick)
+F5,Unusual spelling helps memory,Weak,Respelled: listed brands (nearest word),ryde (ride)
+F5,Unusual spelling helps memory,Weak,Respelled: listed brands (nearest word),tryp (trip)
+F5,Unusual spelling helps memory,Weak,Respelled: listed brands (nearest word),clik (click)
+F5,Unusual spelling helps memory,Weak,Respelled: listed brands (nearest word),fokus (focus)
+F6,Blended names are remembered less well,Weak,Blends among listed brands (tagged by hand),groupon (group + coupon)
+F6,Blended names are remembered less well,Weak,Blends among listed brands (tagged by hand),pinterest (pin + interest)
+F6,Blended names are remembered less well,Weak,Blends among listed brands (tagged by hand),microsoft (microcomputer + software)
+F6,Blended names are remembered less well,Weak,Blends among listed brands (tagged by hand),intel (integrated + electronics)
+F6,Blended names are remembered less well,Weak,Blends among listed brands (tagged by hand),netflix (internet + flicks)
+F6,Blended names are remembered less well,Weak,Blends among listed brands (tagged by hand),fedex (federal + express)
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Rare letters j q x z k v: listed brands,kirloskar
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Rare letters j q x z k v: listed brands,jazz
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Rare letters j q x z k v: listed brands,volkswagen
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Rare letters j q x z k v: listed brands,vox
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Rare letters j q x z k v: listed brands,aviva
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Few look-alike words: candidates,videlit
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Few look-alike words: candidates,stredigi
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Few look-alike words: candidates,bulantab
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Few look-alike words: candidates,clicopt
+F7,"Distinctive form (few look-alikes, rare letters) helps recognition",Weak,Few look-alike words: candidates,metikil
+F8,"Concrete, imageable words aid memory",Weak to moderate,Concreteness 4.5 or more: listed brands,man
+F8,"Concrete, imageable words aid memory",Weak to moderate,Concreteness 4.5 or more: listed brands,penny
+F8,"Concrete, imageable words aid memory",Weak to moderate,Concreteness 4.5 or more: listed brands,puma
+F8,"Concrete, imageable words aid memory",Weak to moderate,Concreteness 4.5 or more: listed brands,rainbow
+F8,"Concrete, imageable words aid memory",Weak to moderate,Concreteness 4.5 or more: listed brands,sunrise
+F8,"Concrete, imageable words aid memory",Weak to moderate,Abstract (2 or less): listed brands,progressive
+F8,"Concrete, imageable words aid memory",Weak to moderate,Abstract (2 or less): listed brands,pure
+F8,"Concrete, imageable words aid memory",Weak to moderate,Abstract (2 or less): listed brands,true
+F8,"Concrete, imageable words aid memory",Weak to moderate,Abstract (2 or less): listed brands,aspire
+F8,"Concrete, imageable words aid memory",Weak to moderate,Abstract (2 or less): listed brands,best
+M1,A name that suggests a benefit is recalled and liked early on,Moderate,"Suggestive, my judgement: listed brands",paytm (pay)
+M1,A name that suggests a benefit is recalled and liked early on,Moderate,"Suggestive, my judgement: listed brands",spicejet (flying)
+M1,A name that suggests a benefit is recalled and liked early on,Moderate,"Suggestive, my judgement: listed brands",easemytrip (easy travel)
+M1,A name that suggests a benefit is recalled and liked early on,Moderate,"Suggestive, my judgement: listed brands",lenskart (lens shopping)
+M1,A name that suggests a benefit is recalled and liked early on,Moderate,"Suggestive, my judgement: listed brands",razorpay (payments)
+M1,A name that suggests a benefit is recalled and liked early on,Moderate,"Suggestive, my judgement: listed brands",netflix (films online)
+M1,A name that suggests a benefit is recalled and liked early on,Moderate,"Suggestive, my judgement: listed brands","facebook (faces, directory)"
+M2,Do not tie the name to one narrow benefit,Weak,"Open meaning, my judgement",apple (not about computers)
+M2,Do not tie the name to one narrow benefit,Weak,"Open meaning, my judgement",amazon (not about books)
+M2,Do not tie the name to one narrow benefit,Weak,"Open meaning, my judgement",titan (not about watches)
+M2,Do not tie the name to one narrow benefit,Weak,"Open meaning, my judgement",orion (open)
+M2,Do not tie the name to one narrow benefit,Weak,"Narrow, my judgement",lenskart (lenses)
+M2,Do not tie the name to one narrow benefit,Weak,"Narrow, my judgement",spicejet (flights)
+M2,Do not tie the name to one narrow benefit,Weak,"Narrow, my judgement",toolsvilla (tools)
+M2,Do not tie the name to one narrow benefit,Weak,"Narrow, my judgement",autozone (car parts)
+M3,Neutral-to-positive words,Weak (imitation data),Rated 7 or more of 9: dictionary words used by companies,party
+M3,Neutral-to-positive words,Weak (imitation data),Rated 7 or more of 9: dictionary words used by companies,hope
+M3,Neutral-to-positive words,Weak (imitation data),Rated 7 or more of 9: dictionary words used by companies,million
+M3,Neutral-to-positive words,Weak (imitation data),Rated 7 or more of 9: dictionary words used by companies,couple
+M3,Neutral-to-positive words,Weak (imitation data),Rated 7 or more of 9: dictionary words used by companies,star
+M3,Neutral-to-positive words,Weak (imitation data),Rated 7 or more of 9: dictionary words used by companies,wish
+M3,Neutral-to-positive words,Weak (imitation data),Rated 4 or less: dictionary words used by companies,bill
+M3,Neutral-to-positive words,Weak (imitation data),Rated 4 or less: dictionary words used by companies,attack
+M3,Neutral-to-positive words,Weak (imitation data),Rated 4 or less: dictionary words used by companies,battle
+M3,Neutral-to-positive words,Weak (imitation data),Rated 4 or less: dictionary words used by companies,surgery
+M4,Name type does not predict survival,Moderate null,Invented: listed brands,cipla
+M4,Name type does not predict survival,Moderate null,Invented: listed brands,intel
+M4,Name type does not predict survival,Moderate null,Invented: listed brands,walmart
+M4,Name type does not predict survival,Moderate null,Invented: listed brands,lenovo
+M4,Name type does not predict survival,Moderate null,Dictionary: listed brands,agora
+M4,Name type does not predict survival,Moderate null,Dictionary: listed brands,elan
+M4,Name type does not predict survival,Moderate null,Dictionary: listed brands,indigo
+M4,Name type does not predict survival,Moderate null,Dictionary: listed brands,lotus
+M4,Name type does not predict survival,Moderate null,Compound: listed brands,razorpay
+M4,Name type does not predict survival,Moderate null,Compound: listed brands,everest
+M4,Name type does not predict survival,Moderate null,Compound: listed brands,allstate
+M4,Name type does not predict survival,Moderate null,Compound: listed brands,autozone
+M4,Name type does not predict survival,Moderate null,Person name: listed brands,emami
+M4,Name type does not predict survival,Moderate null,Person name: listed brands,ferrari
+M4,Name type does not predict survival,Moderate null,Person name: listed brands,merck
+M4,Name type does not predict survival,Moderate null,Person name: listed brands,orion
+M5,Check the meaning in every target language,Weak (advice),Flagged by the stored screen: candidates,"cervix (rated below neutral in pleasantness | body, state or feeling word)"
+M5,Check the meaning in every target language,Weak (advice),Flagged by the stored screen: candidates,"stupor (body, state or feeling word)"
+M5,Check the meaning in every target language,Weak (advice),Flagged by the stored screen: candidates,bromide (rated below neutral in pleasantness)
+M5,Check the meaning in every target language,Weak (advice),Flagged by the stored screen: candidates,"venter (body, state or feeling word)"
+M5,Check the meaning in every target language,Weak (advice),Flagged by the stored screen: candidates,"chattel (contains the string ""chatte"" (check))"
+L1,A generic word for the goods cannot be registered,Strong,Would fail IF sold as that thing,coffee
+L1,A generic word for the goods cannot be registered,Strong,Would fail IF sold as that thing,bank
+L1,A generic word for the goods cannot be registered,Strong,Would fail IF sold as that thing,foods
+L1,A generic word for the goods cannot be registered,Strong,Would fail IF sold as that thing,software
+L2,"Descriptive, place and praising words are weak",Strong,Praise or description: listed brands,best
+L2,"Descriptive, place and praising words are weak",Strong,Praise or description: listed brands,ultra
+L2,"Descriptive, place and praising words are weak",Strong,Praise or description: listed brands,super
+L2,"Descriptive, place and praising words are weak",Strong,Praise or description: listed brands,smart
+L2,"Descriptive, place and praising words are weak",Strong,Praise or description: listed brands,premier
+L2,"Descriptive, place and praising words are weak",Strong,Praise or description: listed brands,royal
+L2,"Descriptive, place and praising words are weak",Strong,Place names: listed brands,india
+L2,"Descriptive, place and praising words are weak",Strong,Place names: listed brands,bombay
+L2,"Descriptive, place and praising words are weak",Strong,Place names: listed brands,canada
+L2,"Descriptive, place and praising words are weak",Strong,Place names: listed brands,pacific
+L2,"Descriptive, place and praising words are weak",Strong,Place names: listed brands,everest
+L3,Invented or unrelated words are strongest,Strong,Invented: listed brands,kodak
+L3,Invented or unrelated words are strongest,Strong,Invented: listed brands,xerox
+L3,Invented or unrelated words are strongest,Strong,Invented: listed brands,wipro
+L3,Invented or unrelated words are strongest,Strong,Invented: listed brands,sony
+L3,Invented or unrelated words are strongest,Strong,Invented: listed brands,exxon
+L3,Invented or unrelated words are strongest,Strong,Invented: listed brands,accenture
+L3,Invented or unrelated words are strongest,Strong,Real word unrelated to the goods: listed brands,apple
+L3,Invented or unrelated words are strongest,Strong,Real word unrelated to the goods: listed brands,puma
+L3,Invented or unrelated words are strongest,Strong,Real word unrelated to the goods: listed brands,orion
+L3,Invented or unrelated words are strongest,Strong,Real word unrelated to the goods: listed brands,indigo
+L3,Invented or unrelated words are strongest,Strong,Real word unrelated to the goods: listed brands,lotus
+L4,Avoid crowded words and surnames,Strong,Very common words: listed brands,post
+L4,Avoid crowded words and surnames,Strong,Very common words: listed brands,ball
+L4,Avoid crowded words and surnames,Strong,Very common words: listed brands,club
+L4,Avoid crowded words and surnames,Strong,Very common words: listed brands,level
+L4,Avoid crowded words and surnames,Strong,Very common words: listed brands,match
+L4,Avoid crowded words and surnames,Strong,Surnames or person names: listed brands,emami
+L4,Avoid crowded words and surnames,Strong,Surnames or person names: listed brands,apa
+L4,Avoid crowded words and surnames,Strong,Surnames or person names: listed brands,merck
+L4,Avoid crowded words and surnames,Strong,Surnames or person names: listed brands,abb
+L4,Avoid crowded words and surnames,Strong,Surnames or person names: listed brands,bosch
+L5,No confusing look-alike or sound-alike,Strong,Too close: candidate (nearest listed name),clanta (anta)
+L5,No confusing look-alike or sound-alike,Strong,Too close: candidate (nearest listed name),sustel (suse)
+L5,No confusing look-alike or sound-alike,Strong,Too close: candidate (nearest listed name),postro (aposto)
+L5,No confusing look-alike or sound-alike,Strong,Too close: candidate (nearest listed name),stanta (astana)
+L5,No confusing look-alike or sound-alike,Strong,Too close: candidate (nearest listed name),stinta (stilta)
+L5,No confusing look-alike or sound-alike,Strong,Too close: candidate (nearest listed name),testro (tesoro)
+L5,No confusing look-alike or sound-alike,Strong,Too close: candidate (nearest listed name),flanta (anta)
+L5,No confusing look-alike or sound-alike,Strong,Too close: candidate (nearest listed name),stimet (sitime)
+L6,"No deity, religious, emblem or official names (India)",Strong,Would need review: listed brands,shiva

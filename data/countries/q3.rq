@@ -1,0 +1,4 @@
+SELECT ?b ?bLabel ?sl WHERE {
+  ?b wdt:P31/wdt:P279* wd:Q431289 ; wdt:P495|wdt:P17 wd:Q668 ; wikibase:sitelinks ?sl .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} ORDER BY DESC(?sl) LIMIT 25

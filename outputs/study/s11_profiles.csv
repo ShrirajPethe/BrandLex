@@ -1,0 +1,997 @@
+unit,group,view,cluster,n,share_pct,examples,typical_sequences,mean_length,ends_vowel_pct,vowel_share_pct
+brands,US-en,spelling,1,1192,48.772504091653026,sunnyboy smilekeepers bernini bisecthosting angiodynamics organizely funko synopsys,s y r o n er ,7.328859060402684,26.090604026845636,38.86645187400221
+brands,US-en,spelling,2,1252,51.227495908346974,naturalslim tetrascience christianacare equipmentshare zigbee durkee diligencesquared youtube,e t re a  c ra,7.712460063897764,45.52715654952076,40.11051862507181
+brands,US-en,shape,1,1609,65.83469721767594,titleist railbird cryoport cloudant conduent macleans chatfuel memfault,,7.732131758856433,2.983219390926041,35.63294151406058
+brands,US-en,shape,2,835,34.16530278232406,momence metlife hagerty hotwire progyny behance prolene frigade,,7.126946107784431,99.76047904191617,46.96260725302642
+brands,GB-en,spelling,1,144,10.835214446952596,zoggs oxus islabikes ubits nibsbuses zaks vbites xelabus,s ns es ns es us ,7.236111111111111,0.0,33.9815778357445
+brands,GB-en,spelling,2,560,42.136945071482316,scienture whitefurze sequelize hertfordshire homeslice jumpwire poundstretcher immunocore,e r re te er er,7.078571428571428,39.82142857142857,38.89274019631162
+brands,GB-en,spelling,3,444,33.408577878103834,indygo metofico actiondesk minro matillion sondico kinro milio,o n in m on on ,6.608108108108108,38.06306306306306,40.8849565099565
+brands,GB-en,spelling,4,181,13.61926260346125,omnara nirva synara zarna armenia cesara nasa ukca,a na ra ia ia na ,5.994475138121547,90.05524861878453,47.011831017355874
+brands,GB-en,shape,1,85,6.395786305492852,birds downs herdr mdhub rownd synth tensr sharps,,4.482352941176471,10.588235294117647,15.655462184873947
+brands,GB-en,shape,2,325,24.454477050413846,toytown briefer berliet tradeon betfair retroid cobourg crouton,,6.627692307692308,2.1538461538461537,37.79279609279609
+brands,GB-en,shape,3,142,10.684725357411587,babouche coinrule laurence laudable mendeley wolseley euterpe gocycle,,7.309859154929577,90.14084507042254,50.08523362396602
+brands,GB-en,shape,4,274,20.617005267118135,andalo anesco ascari arnata astana atrato oltena omnara,,5.791970802919708,100.0,49.23936971382227
+brands,GB-en,shape,5,174,13.09255079006772,greendec ruffians toppoint dobbies goodfin sciloop dishoom fintool,,7.505747126436781,39.08045977011494,39.938594292042566
+brands,GB-en,shape,6,126,9.48081264108352,barclaycard carbonchain studystream lanchester mindportal schemeflow cineworld bitesight,,10.293650793650794,41.269841269841265,36.94756742375789
+brands,GB-en,shape,7,203,15.27464258841234,brazil curzon devrim jestor hiscox jewson extern ewbank,,6.216748768472907,8.374384236453201,37.01266713581985
+brands,CA-en,spelling,1,70,29.288702928870293,transalta bakugan drano ipana dristan draganfly rabba dollarama,ra on a d an io,7.9,38.57142857142858,42.774063238348944
+brands,CA-en,spelling,2,126,52.71966527196653,suncrete structube curvenote extendicare hootsuite spiritleaf breakmate wirelesswave,t te e x  s en,7.76984126984127,32.53968253968254,39.52121071168689
+brands,CA-en,spelling,3,43,17.99163179916318,tingles kinaxis skins desjardins tvokids angoss eplus freshbooks,s in es es rs ks,7.6976744186046515,0.0,34.4139904023625
+brands,CA-en,shape,1,69,28.87029288702929,dialtone cangene shopify protecode stageline bramante breakmate vancity,,8.101449275362318,97.10144927536231,47.05737901390075
+brands,CA-en,shape,2,170,71.1297071129707,reitmans citywest digitcom fortinos rohypnol cultures superpin conrail,,7.670588235294118,0.5882352941176471,36.5099965394083
+brands,AU-en,spelling,1,108,36.734693877551024,appen pointerra painchek ecograf kaisercraft openlearning schaffer steeden,n in a ch pe s,7.592592592592593,26.851851851851855,39.89585003473892
+brands,AU-en,spelling,2,90,30.612244897959183,pureprofile redbubble beamtree breville osteopore renerve sourcetree rarex,e re x  i rt ex,7.677777777777778,44.44444444444444,43.200265783599114
+brands,AU-en,spelling,3,96,32.6530612244898,talius emetals tinybeans metallium katies neometals cellarbrations salvos,s ta al as na us,7.520833333333333,22.916666666666664,39.319910413660416
+brands,AU-en,shape,1,46,15.646258503401361,canturi marmota perenti solbari wingara winradio orcoda metgasco,,7.0,100.0,46.91252587991717
+brands,AU-en,shape,2,73,24.829931972789115,civmec gelteq drakes cycliq mirvac nexsen mindax knosys,,5.945205479452055,1.36986301369863,37.646771037182
+brands,AU-en,shape,3,36,12.244897959183673,terragen metallium teepublic immuron immutep tasfoods dimmeys steeden,,8.472222222222221,27.77777777777778,39.87115507948842
+brands,AU-en,shape,4,43,14.625850340136054,netwealth cochlear ritchies coalscan seafarms elsight bedshed bublbot,,8.418604651162791,9.30232558139535,31.17461995368972
+brands,AU-en,shape,5,66,22.448979591836736,anteotech ryderwear sitepoint tinybeans saferoads neometals macmahon embelton,,8.772727272727273,0.0,41.82244523153614
+brands,AU-en,shape,6,30,10.204081632653061,afterpay cryosite hairhouse mystate articore moneyme domayne jurlique,,7.7,100.0,50.97150072150073
+brands,IN-en,spelling,1,42,35.294117647058826,davaindia tradeindia nandini vivanta mindtree mevva mukand hinduja,an a  m va nd in,7.142857142857143,66.66666666666666,43.10846560846561
+brands,IN-en,spelling,2,44,36.97478991596638,bisleri shriram kharigo borosil zerodha blackberrys piramal rarereach, b ri is er ra ro,6.886363636363637,36.36363636363637,41.529171585989765
+brands,IN-en,spelling,3,33,27.73109243697479,welspun celkon fabhotels veliessa hoffen carpetlive salteen havells,el n te ve co en,7.212121212121212,30.303030303030305,42.48316498316498
+brands,IN-en,shape,1,28,23.529411764705884,spicejet rarereach kirloskar amartex delhivery anganvady manyavar videocon,,8.75,35.714285714285715,43.46127087198516
+brands,IN-en,shape,2,10,8.403361344537815,nykaa jaypee toujoo varae zudio viabe mykase veliessa,,6.0,100.0,56.88888888888888
+brands,IN-en,shape,3,30,25.210084033613445,bisleri chinita nandini marico siacera nirma sobha cipla,,6.5,100.0,48.97354497354497
+brands,IN-en,shape,4,15,12.605042016806722,muthoot salteen peerlist blazeeats vettofit acciojob hoffen nanoliss,,7.333333333333333,0.0,42.780423280423285
+brands,IN-en,shape,5,8,6.722689075630252,pingclass spellfry shraddhey mindtree algorithms blackberrys hcltech toolsvilla,,9.0,50.0,28.70174963924964
+brands,IN-en,shape,6,28,23.529411764705884,drytab tatloc samtel nirodh wapcos awfis hopcoms paytm,,5.678571428571429,0.0,32.6232993197279
+brands,FR-fr,spelling,1,24,13.793103448275861,autosur atisreal gautier selectour alcatel rasurel eutelsat urssaf,el ur ut r lo er ,8.041666666666666,12.5,44.21060999186
+brands,FR-fr,spelling,2,28,16.091954022988507,lactalis clarins reestart stereolabs enedis laforet weenect kerastase,s ta la l re en,7.285714285714286,14.285714285714285,38.51899092970522
+brands,FR-fr,spelling,3,25,14.367816091954023,capgemini botaninca guinot frapin appwin joplin panzani michelin,in i pi n lin in ,6.8,40.0,41.36031746031747
+brands,FR-fr,spelling,4,21,12.068965517241379,arcoroc abivax arianegroup armorik verorab archeophone arkema armalith, a ar v ro ar va,7.476190476190476,47.61904761904761,47.27238370095513
+brands,FR-fr,spelling,5,14,8.045977011494253,diptyque dgfip dxo doliprane deepreach darracq danio dior, d ip de p o de,6.714285714285714,42.857142857142854,40.311791383219955
+brands,FR-fr,spelling,6,12,6.896551724137931,magimix mediprix maif maped mandriva imovax malesan gedimat, m ma ma im ix x ,6.25,16.666666666666664,43.03571428571429
+brands,FR-fr,spelling,7,27,15.517241379310345,conte courtepaille coulange cotelac qwant cerballiance banette hachette,co e nt c te co,8.148148148148149,51.85185185185185,40.896531452087004
+brands,FR-fr,spelling,8,23,13.218390804597702,savencia sebia simulia sanofi salmson snecma sagem symfony, s a  sa ia ia sa,6.521739130434782,65.21739130434783,46.94616977225674
+brands,FR-fr,shape,1,63,36.206896551724135,bioderma berluti coulange lafarge lancome symfony amundi formance,,7.492063492063492,100.0,47.51417233560089
+brands,FR-fr,shape,2,111,63.793103448275865,chaumet thiriet arcoroc alcatel edenred gameloft armalith lactalis,,7.126126126126126,0.9009009009009009,39.979129979129986
+brands,DE-de,spelling,1,36,7.228915662650603,bmw budni bolkow burny bluetec bauspezi bulthaup bluebrixx, b ba bu ba bi bu,8.11111111111111,27.77777777777778,38.32452678040913
+brands,DE-de,spelling,2,48,9.63855421686747,sudzucker fissler dornseifer hinnerbacker draxlmaier mcmakler pfennigpfeiffer alexianer,er r er ler ner ier,8.729166666666666,0.0,38.024556462056466
+brands,DE-de,spelling,3,95,19.076305220883533,ecotoiletten ecosia exyte enode entega edenor enbw enchilada,en co e te c f,8.147368421052631,37.89473684210527,41.90680956470431
+brands,DE-de,spelling,4,51,10.240963855421686,tobaccoland landwind neoplan langfuse reiseland dataland langdock langnese,an la lan l ann man,8.450980392156863,19.607843137254903,33.957360722066596
+brands,DE-de,spelling,5,34,6.827309236947791,schleich schuhkay schaffrath rusch knappschaft pletzsch schwalbe loesche,ch sch sc sc h che,9.382352941176471,29.411764705882355,27.760050407109233
+brands,DE-de,spelling,6,106,21.285140562248998,heilsarmee easyapotheke mennekes myshoes heidelbergcement hermle essanelle vetiness,s  h l he ei el,7.981132075471698,25.471698113207548,38.752518445914674
+brands,DE-de,spelling,7,87,17.46987951807229,superbiomarkt maredo regiomat komoot marktkauf mctrek packagist spreadshirt,ag ma ma ka re m,7.275862068965517,26.436781609195403,39.947434054939116
+brands,DE-de,spelling,8,41,8.23293172690763,elringklinger rotring icinga zwilling eurowings eucerin rochling steuerring,in ng ing ri ng rin,8.365853658536585,14.634146341463413,38.85582574606965
+brands,DE-de,shape,1,101,20.281124497991968,barmenia personio icinga entega casando contabo trigema cadera,,7.5049504950495045,100.0,49.127335810504135
+brands,DE-de,shape,2,397,79.71887550200803,arangodb dataland enerparc mediclin bilfinger conficars brothaus deinfach,,8.309823677581864,5.289672544080604,35.45616461048377
+brands,CH-de,spelling,1,35,21.875,veeam vetropack phonak amavita victorinox toppharm ploom postomat, v am k om ve ck,7.0,42.857142857142854,40.221603793032365
+brands,CH-de,spelling,2,48,30.0,araldite dannemann givaudan smarthelio dartfish datanode interhandel transitgas,an al ar rt da ra,7.916666666666667,39.58333333333333,40.23858664483664
+brands,CH-de,spelling,3,10,6.25,swissgear swissgas swissgrid heliswiss swisscharge jowissa swissotel swisscom,is wi wis iss ss swi,8.4,30.0,32.56854256854257
+brands,CH-de,spelling,4,13,8.125,soeder rieker buhler youhodler rieter schiller saurer maptiler,r er er ler ri ie,7.0,0.0,43.003663003663
+brands,CH-de,spelling,5,54,33.75,rosukrenergo erigo richemont rotpunktverlag protent berocca breitling breguet,o ro ag t g ec,7.62962962962963,38.88888888888889,40.319099624655166
+brands,CH-de,shape,1,21,13.125,velospot novartis privatair keglevich movenpick vetropack ajungilak victorinox,,8.428571428571429,14.285714285714285,39.52088916374631
+brands,CH-de,shape,2,31,19.375,camacho certina farfisa agrola galderma staubli bilibo bebeco,,6.935483870967742,100.0,46.03686635944702
+brands,CH-de,shape,3,16,10.0,danaos piaget saurer rieter soeder sabag gidor sapal,,5.5,12.5,48.92857142857143
+brands,CH-de,shape,4,24,15.0,buhler ductal garmin gofast migrol pictet holcim platit,,5.791666666666667,8.333333333333332,31.9047619047619
+brands,CH-de,shape,5,23,14.375,dannemann heliswiss swissotel libellus swissgear rinspeed musterring charriol,,8.73913043478261,21.73913043478261,34.338342816603685
+brands,CH-de,shape,6,15,9.375,araldite flycode tamiflu datanode typewise theralpine cariphalte frontify,,8.2,100.0,46.523809523809526
+brands,CH-de,shape,7,30,18.75,dosenbach firmenich glycowohl richemont frimobil lumimart longines cetaphil,,8.966666666666667,0.0,36.929357679357686
+brands,IT-it,spelling,1,27,11.15702479338843,larusmiani missoni bizzarrini borrani lamborghini bompiani landini carpigiani,ni ni i ssi ss ini,8.444444444444445,96.29629629629629,45.85203890759446
+brands,IT-it,spelling,2,68,28.09917355371901,phonola olidata permasteelisa sterilgarda krizia partenavia alperia dallara,a  p ri ra li li,7.602941176470588,83.82352941176471,45.066624551918665
+brands,IT-it,spelling,3,44,18.181818181818183,moschino manteco sanfaustino seleco metano manfrotto chicco sottotono,o  s ec m tec ch,7.909090909090909,77.27272727272727,43.81352864307411
+brands,IT-it,spelling,4,31,12.809917355371901,credem fideuram idexe sofidel europam unfurl unoaerre unieuro,e l  u m  e el ,6.806451612903226,45.16129032258064,47.8512079318531
+brands,IT-it,spelling,5,15,6.198347107438017,italjet italgen italgas italmark italcementi retitalia alitalia dentalpro,tal it ta al ita i,7.933333333333334,46.666666666666664,45.71813371813372
+brands,IT-it,spelling,6,17,7.024793388429752,buffetti gabetti benetti bialetti coldiretti guerciotti ducati buccellati,ti ti tti tt ett et,8.117647058823529,94.11764705882352,44.2167473049826
+brands,IT-it,spelling,7,40,16.52892561983471,acerbis aamps arshades agip alpinestars acegasapsamga garageeks arflex, a s r p er ag,7.25,25.0,42.50025668775669
+brands,IT-it,shape,1,32,13.223140495867769,bonfiglioli fincantieri sanfaustino enerpetroli italcementi corneliani larusmiani carpigiani,,10.5625,100.0,45.3347693972694
+brands,IT-it,shape,2,35,14.462809917355372,carpisa bontoni manteco landini phonola proraso agesci aspesi,,6.514285714285714,100.0,44.5827664399093
+brands,IT-it,shape,3,55,22.727272727272727,conbipel bricofer fibercop tecnomat postamat toscotec prysmian costantin,,7.745454545454545,0.0,36.92863701954609
+brands,IT-it,shape,4,23,9.50413223140496,naheva givova cinzano laverda viberti fazioli brionvega nuvolari,,7.086956521739131,100.0,50.87646652864044
+brands,IT-it,shape,5,13,5.371900826446281,natuzzi perazzi zanussi marzotto luxottica novarossi bizzarrini kocca,,7.538461538461538,84.61538461538461,42.83882783882784
+brands,IT-it,shape,6,34,14.049586776859504,benetti borrani cinelli cassina dallara pinalli malossi gabetti,,8.176470588235293,100.0,43.377472201001616
+brands,IT-it,shape,7,29,11.983471074380166,diadora docebo ducati labigi gilera safilo motobi metano,,6.482758620689655,100.0,55.565134099616856
+brands,IT-it,shape,8,21,8.677685950413224,iperal dorelan rotomac sofidel fideuram mediaset eurobet europam,,6.285714285714286,0.0,47.414965986394556
+brands,ES-es,spelling,1,20,17.24137931034483,atresmedia acciona abengoa afinsa dialprix vidacaixa alimerka coaliment, a me ix en ri sa ,7.7,55.00000000000001,46.742063492063494
+brands,ES-es,spelling,2,26,22.413793103448278,clarel euskaltel sercotel marfeel telepizza arteche tutelia vitelcom,te e el el tel r,6.615384615384615,50.0,42.33363858363858
+brands,ES-es,spelling,3,18,15.517241379310345,belros juguettos sargadelos budgetplaces correos tous globales gadis,s  b os os  g ga,7.111111111111111,27.77777777777778,39.809203142536475
+brands,ES-es,spelling,4,22,18.96551724137931,fluidra faborit levaduramadre uralita ahorramas finetwork futurmat fagor, f ra or u ur ma,7.545454545454546,50.0,43.92772631408995
+brands,ES-es,spelling,5,11,9.482758620689655,yoigo iryo asepeyo yelmo oysho talgo alcampo deoleo,o yo go go ho sh,5.909090909090909,90.9090909090909,56.93722943722942
+brands,ES-es,spelling,6,11,9.482758620689655,hiperdino superverd superdino hiperber iberdoex iberdrola hipercor ibercaja,er ber rd erd per be,8.181818181818182,45.45454545454545,42.099567099567096
+brands,ES-es,spelling,7,8,6.896551724137931,meroil esclatoil ibil ballenoil rodilla querol ilovepdf petrocat,il l il ro oil oi,7.125,12.5,44.59325396825397
+brands,ES-es,shape,1,20,17.24137931034483,biscuter hiperber globales panishop hipercor futurmat sercotel petrocat,,8.1,5.0,37.44642857142857
+brands,ES-es,shape,2,12,10.344827586206897,paola tutelia deoleo cinesa copisa asepeyo uralita iryo,,5.75,100.0,61.44841269841269
+brands,ES-es,shape,3,15,12.931034482758621,alimerka ibercaja hiperdino superdino atresmedia majorica navantia vidacaixa,,8.933333333333334,100.0,48.87297887297886
+brands,ES-es,shape,4,12,10.344827586206897,meroil fagor gadis sacyr ibil adif enagas puig,,5.166666666666667,0.0,46.90476190476191
+brands,ES-es,shape,5,12,10.344827586206897,ballenoil correos marfeel lizarran juguettos ahorramas passaro rodilla,,7.75,33.33333333333333,43.098544973544975
+brands,ES-es,shape,6,14,12.068965517241379,afinsa fluidra cupra talgo regma banesto festina alcampo,,5.928571428571429,100.0,48.46938775510204
+brands,ES-es,shape,7,23,19.82758620689655,fotoprix vitelcom inditex caixabank euskaltel finetwork primaprix kutxabank,,8.08695652173913,8.695652173913043,39.646307798481715
+brands,ES-es,shape,8,8,6.896551724137931,mapfre bonpreu nafte cesce renfe rtve bershka bbva,,5.375,100.0,34.345238095238095
+brands,BR-pt,spelling,1,34,21.11801242236025,ipiranga mangaratiba transnit leitura tagima transcarioca sptrans transoceanico,ra i tra ran ns t ,7.4411764705882355,55.88235294117647,42.945298165886406
+brands,BR-pt,spelling,2,16,9.937888198757763,panvel dpaschoal papaiz panobianco pacheco picpay patroni gurgel,l  p pa pa el  d,7.125,37.5,38.996663059163055
+brands,BR-pt,spelling,3,20,12.422360248447205,mascarello riachuelo eletropaulo marfrig elfsm elektro bmart mmartan,el r m ma lo ele,7.1,40.0,37.417748917748916
+brands,BR-pt,spelling,4,16,9.937888198757763,embraer embrapa bradespar estapar equador embraco embratel emtu,r  em e em ad ar ,7.25,25.0,43.601190476190474
+brands,BR-pt,spelling,5,33,20.496894409937887,compesa copasa coelba cosern colcci cooperluz campesi cobasi, c co co sa sa a ,7.0606060606060606,69.6969696969697,45.87421837421838
+brands,BR-pt,spelling,6,15,9.316770186335404,helibras havaianas unidas avibras petrobras usiminas giraffas piticas,as as s ras br na,8.4,6.666666666666667,41.43808043808044
+brands,BR-pt,spelling,7,27,16.770186335403725,telhanorte ibyte norte tonante sudeste zinzane cteep eletronorte,e te te ne no or,6.888888888888889,59.25925925925925,44.31724653946876
+brands,BR-pt,shape,1,17,10.559006211180124,malwee correios mmartan carbuss cteep siatt giraffas sicoob,,6.352941176470588,41.17647058823529,41.874416433239965
+brands,BR-pt,shape,2,35,21.73913043478261,banrisul banestes drogasil emgepron intersul polishop helibras adminer,,7.514285714285714,0.0,35.77819006390435
+brands,BR-pt,shape,3,37,22.981366459627328,banpara campesi chapeco compesa crefisa pacheco patroni samarco,,7.216216216216216,100.0,48.264693264693264
+brands,BR-pt,shape,4,22,13.664596273291925,agibank avibras usaflex novonor panvel redetv kolosh klabin,,7.136363636363637,4.545454545454546,41.13455988455989
+brands,BR-pt,shape,5,21,13.043478260869565,banese agrale gerdau picpay tectoy alupar unidas sudeste,,6.095238095238095,57.14285714285714,50.24943310657597
+brands,BR-pt,shape,6,12,7.453416149068323,mangaratiba eletropaulo precolandia transoceanico panobianco eletronorte sulamerica telhanorte,,11.333333333333334,83.33333333333334,47.02783327783328
+brands,BR-pt,shape,7,7,4.3478260869565215,elfsm cpfl grct rtcm sptrans etcsbc totvs,,5.0,0.0,10.136054421768707
+brands,BR-pt,shape,8,10,6.211180124223603,supervia kalunga fervima bikerio oxiteno rodoviario amavia elektro,,7.6,100.0,51.66666666666666
+brands,NL-nl,spelling,1,38,19.791666666666668,blendle endemol vechtdallijnen ziengs natuurmonumenten boekenvoordeel evides eenbes,en en  b bu e li,8.763157894736842,10.526315789473683,37.93138513533251
+brands,NL-nl,spelling,2,27,14.0625,rijkswaterstaat terstal staatsbosbeheer autotaalglas tacx tanqyou totectors stationswerk,ta at t st st sta,8.185185185185185,11.11111111111111,37.188418577307466
+brands,NL-nl,spelling,3,28,14.583333333333334,chemelot cervelo avebe coopcompact anytyme shoeby zuivelhoeve jointhepipe,el c lo he a e ,8.25,42.857142857142854,41.792413935271085
+brands,NL-nl,spelling,4,20,10.416666666666666,pcbo skpo wsko skozok puik postnl azo irado,o  p po sk po k ,5.4,60.0,41.253968253968246
+brands,NL-nl,spelling,5,17,8.854166666666666,wercker wetransfer meerwerf leerdammer keurslager spyker tover olijslager,er er r we ke wer,8.588235294117647,5.88235294117647,37.54838298955946
+brands,NL-nl,spelling,6,21,10.9375,reinis retroarch readshop offstream regiobank roteb trekpleister sanidirect,re b  r ea re tr,7.285714285714286,19.047619047619047,38.50529100529101
+brands,NL-nl,spelling,7,26,13.541666666666666,vomar martinair marskramer mifare dekamarkt marente sonicare lucardi,ar ma v m mar e ,8.23076923076923,57.692307692307686,42.30225970610586
+brands,NL-nl,spelling,8,15,7.8125,kempenkind zeeuwind kinderzwerfboek kiem kibana frieslandcampina growind zeeland, k ki ki fr d nd ,8.2,20.0,35.46825396825397
+brands,NL-nl,shape,1,22,11.458333333333334,marente sympany shoeby partou mifare verhage twente loetje,,6.863636363636363,100.0,47.72366522366523
+brands,NL-nl,shape,2,24,12.5,keurslager groenleven olijslager vredestein superkeukens interxion regiobank akzonobel,,10.458333333333334,20.833333333333336,39.173280423280424
+brands,NL-nl,shape,3,24,12.5,lucardi norelco cervelo fraba rimba karwei trespa unstudio,,6.5,100.0,45.58531746031746
+brands,NL-nl,shape,4,29,15.104166666666666,mywheels meerwerf aalberts geldmaat greenchip leerdammer meerlanden appsignal,,8.655172413793103,0.0,37.18589839279494
+brands,NL-nl,shape,5,30,15.625,growind limburg fryslan suplint telfort twaron stedin terstal,,7.5,3.3333333333333335,32.41185666185667
+brands,NL-nl,shape,6,15,7.8125,staatsbosbeheer lyondellbasell citygreenpoint spaarnelanden agrisnellaad autotaalglas moccamaster borgesiusstichting,,14.333333333333334,13.333333333333334,39.40256965256966
+brands,NL-nl,shape,7,21,10.9375,vedior reinis opoz tover vifit vomar unicoz evides,,5.476190476190476,0.0,48.90967498110356
+brands,NL-nl,shape,8,27,14.0625,kopwerk librijn bufkes codenz spyker vitens skozok sarkon,,6.111111111111111,0.0,28.390652557319218
+brands,SE-sv,spelling,1,27,15.976331360946746,kriminalvarden folktandvarden distriktstandvarden granngarden kungsornen nextgreen skargardsstiftelsen boliden,n en en de ar rd,11.11111111111111,14.814814814814813,33.57765369719275
+brands,SE-sv,spelling,2,44,26.035502958579883,blomsterlandet naturkompaniet bindomatic bredbandsbolaget systembolaget matoppet pingdom domnarvet,t et in et om bi,9.204545454545455,18.181818181818183,35.31964247873339
+brands,SE-sv,spelling,3,26,15.384615384615385,specma sodra monki simca mecel smhi scania membralife,a  m s ia i ia,6.846153846153846,65.38461538461539,40.23878898878899
+brands,SE-sv,spelling,4,9,5.325443786982248,ssab saab fkab datasaab lkab wasabrod husaberg folksam,ab ab b sa sab lk,5.777777777777778,0.0,35.39682539682539
+brands,SE-sv,spelling,5,21,12.42603550295858,ratos urbanears pinchos korsnas haglofs gekas seavus karlstadsbuss,s  r rs os ns os,7.571428571428571,0.0,33.23762216619359
+brands,SE-sv,spelling,6,16,9.467455621301776,eniro favro volvo vetnio byredo bahco orexo tagrisso,o ro do io io do,6.5625,87.5,46.22519841269842
+brands,SE-sv,spelling,7,11,6.508875739644971,dalatrafik ostgotatrafiken sormlandstrafiken blekingetrafiken hallandstrafiken vasttrafik trafikverket varmlandstrafik,raf af afi fik fi ik,12.909090909090908,0.0,32.92535079299785
+brands,SE-sv,spelling,8,15,8.875739644970414,essity esselte frasses pressbyran wesc libresse jureskogs eways,y es ss ess sse e,7.133333333333334,53.333333333333336,41.16137566137566
+brands,SE-sv,shape,1,14,8.284023668639053,kriminalvarden skanetrafiken naturkompaniet lansforsakringar trafikverket skanemejerier blekingetrafiken ostgotatrafiken,,14.0,0.0,36.336977098531726
+brands,SE-sv,shape,2,37,21.893491124260354,readsoft ahlens dintur bofors nyfors semcon ohlins finals,,7.378378378378378,0.0,34.93711243711244
+brands,SE-sv,shape,3,30,17.75147928994083,myrorna scalado profoto trangia acando phadia scania bahco,,6.3,100.0,44.86700336700337
+brands,SE-sv,shape,4,27,15.976331360946746,comviq hemkop alfdex folksam korsnas vindral domnarvet jureskogs,,7.333333333333333,0.0,32.57241729463952
+brands,SE-sv,shape,5,11,6.508875739644971,esselte libresse nicorette gunnebo tagrisso essity cloetta dollarstore,,8.090909090909092,100.0,42.519349337531146
+brands,SE-sv,shape,6,15,8.875739644970414,dockstavarvet varmlandstrafik waxholmsbolaget foreningsbanken sormlandstrafiken vastkuststiftelsen distriktstandvarden stockholmshem,,15.0,0.0,28.886121160114964
+brands,SE-sv,shape,7,24,14.201183431952662,ballograf cederroth hilleberg webhallen matoppet billerud openroll trelleborg,,8.125,0.0,33.98854617604618
+brands,SE-sv,shape,8,11,6.508875739644971,micromy linbike chargenode afry biacore membralife transmode viaplay,,7.545454545454546,90.9090909090909,45.36796536796536
+brands,NO-nb,spelling,1,17,18.681318681318682,frelsesarmeen posten sporveien ulstein telenorbutikken plantasjen bildeleringen matkroken,n en en el me re,9.705882352941176,5.88235294117647,37.94695884661283
+brands,NO-nb,spelling,2,5,5.4945054945054945,smakraft lofotkraft sognekraft fjordkraft statkraft,ft aft kra ft raf af,9.4,0.0,25.444444444444443
+brands,NO-nb,spelling,3,15,16.483516483516482,scrimba sukrin europris swix griug shoeday bunnpris eidefoss, s ri s  g da id,6.866666666666666,26.666666666666668,37.66402116402116
+brands,NO-nb,spelling,4,12,13.186813186813186,lnett vonett midtnett elinett tendranett noranett statnett kystnett,tt ett net tt ne et,8.25,0.0,29.18777981277981
+brands,NO-nb,spelling,5,17,18.681318681318682,byggmakker cermaq ruter monter fargerike sygnir byggtorget jernia,er ma b r yg er ,6.882352941176471,29.411764705882355,35.730625583566756
+brands,NO-nb,spelling,6,14,15.384615384615385,vinmonopolet vevig vitusapotek eviny veidekke kople devold vestall,ev vi v le ol ve,7.0,42.857142857142854,41.70196866625439
+brands,NO-nb,spelling,7,11,12.087912087912088,reisnordland nordlandsnett nortura storebrand norvegia norli orkla innlandstrafikk,or nor no no nd la,9.090909090909092,36.36363636363637,34.5004995004995
+brands,NO-nb,shape,1,20,21.978021978021978,jernia linja maxbo nortura norli norvegia orkla kople,,6.2,100.0,44.57936507936508
+brands,NO-nb,shape,2,71,78.02197802197803,bademilj gigaboks kolumbus borgestad sognekraft plantasjen matkroken storebrand,,8.52112676056338,0.0,33.33381108443245
+brands,FI-fi,spelling,1,23,25.0,mehilainen saarioinen suominen finnlines saaristoliikenne lemminkainen savonlinna alandstrafiken,ne m en in la en ,9.73913043478261,39.130434782608695,43.93665513230731
+brands,FI-fi,spelling,2,6,6.521739130434782,poyry pori posiva posti ponsse puuilo, p po po os lo ns,5.333333333333333,100.0,50.0
+brands,FI-fi,spelling,3,14,15.217391304347826,vantaa vaadin hkscan vianor vaylavirasto vaistoa valio hyvinkaa, v h va an va vi,7.428571428571429,71.42857142857143,44.4117192331478
+brands,FI-fi,spelling,4,18,19.565217391304348,kekale ekokymppi elenia kotipizza kemppi easybike navielektro kemira, k n e  e le ek,6.944444444444445,94.44444444444444,48.23733365400032
+brands,FI-fi,spelling,5,12,13.043478260869565,gigawatti bittium gigantti lifti lahti tietoevry instrumentarium tieto,ti ti gi m tt tti,7.5,58.333333333333336,44.05753968253968
+brands,FI-fi,spelling,6,19,20.652173913043477,rautaruukki osuuspankki faunatar joensuu ilmatar outokumpu isku suunto,u at r un kk uu,7.473684210526316,68.42105263157895,49.81042349463402
+brands,FI-fi,shape,1,59,64.1304347826087,woikoski helkama imatra kojamo posiva kemira hyvinkaa sykkeli,,7.3559322033898304,100.0,49.48675618167143
+brands,FI-fi,shape,2,33,35.869565217391305,ilmatar stonesoft mariadb ekorosk konecranes solidium suominen faunatar,,8.575757575757576,9.090909090909092,41.08936518027427
+brands,PL-pl,spelling,1,18,15.929203539823009,kornik komputronik komfort kolporter konskie koneser empik zortrax, k ik ko ko or ort,6.611111111111111,22.22222222222222,34.67893217893218
+brands,PL-pl,spelling,2,12,10.619469026548673,oknoplast wiseglass olkop asseco slawex maspex wessper sanok,as op ss o t la,6.583333333333333,16.666666666666664,36.6765873015873
+brands,PL-pl,spelling,3,17,15.044247787610619,arinea monnari ovariana pronar przyjazna familijna swiezyzna rodzinna,na na in ri ari ar,7.588235294117647,70.58823529411765,44.796918767507
+brands,PL-pl,spelling,4,8,7.079646017699115,policja polsteam polenergia mokpol polregio polomarket ericpol pocztex,po pol po ol p l ,7.875,37.5,40.63988095238095
+brands,PL-pl,spelling,5,10,8.849557522123893,zappka itaka putka diagnostyka wolczanka bagietka zubrowka piekarenka,ka ka a ag z nk,7.2,90.0,43.29545454545455
+brands,PL-pl,spelling,6,13,11.504424778761061,grycan gzella grzybki arhelan wierzejki gromulski grochola wielton,n  g gr gr ry el,7.384615384615385,53.84615384615385,38.24786324786325
+brands,PL-pl,spelling,7,11,9.734513274336283,leszno levro noxo biesiadowo ziarenko tidio luare bodzio,o  l es no are ku,6.545454545454546,72.72727272727273,47.38095238095239
+brands,PL-pl,spelling,8,24,21.238938053097346,chromek comarch quemetica eurocash awiteks starachowice qumak wafelek,ch ek qu h zd zd,7.083333333333333,20.833333333333336,38.73842592592593
+brands,PL-pl,shape,1,57,50.442477876106196,kornik kubenz hortex maspex fablok mokpol slawex chodziez,,6.666666666666667,3.508771929824561,37.249373433583955
+brands,PL-pl,shape,2,25,22.123893805309734,familijna wierzejki swiezyzna krowarzywa piekarenka ziarenko bagietka zubrowka,,9.12,92.0,44.36479076479077
+brands,PL-pl,shape,3,19,16.8141592920354,bodzio levro putka tyskie policja kropka noxo blikle,,5.894736842105263,100.0,48.57769423558898
+brands,PL-pl,shape,4,10,8.849557522123893,perrugi monnari rodzinna asseco gzella loombard lukullus wiseglass,,7.2,60.0,37.67857142857143
+brands,PL-pl,shape,5,2,1.7699115044247788,kghm zdmk,,4.0,0.0,0.0
+brands,TR-tr,spelling,1,7,7.368421052631579,isbike iskur isdemir izsu istikbal ibbwifi iett, i is is iz fi r ,5.857142857142857,42.857142857142854,44.744897959183675
+brands,TR-tr,spelling,2,8,8.421052631578947,akbank odeabank finansbank denizbank anadolubank sekerbank fibabanka banvit,ban ba nk ank an nk ,8.5,12.5,37.90404040404041
+brands,TR-tr,spelling,3,24,25.263157894736842,teias tedas tredas euas tupras tuvasas goldas oedas,as s as t das da,5.791666666666667,12.5,44.370039682539684
+brands,TR-tr,spelling,4,9,9.473684210526315,polimeks solimpeks poliya eolia petkim ciceksepeti hidromek udim,oli li im ek p ol,7.0,33.33333333333333,48.1986531986532
+brands,TR-tr,spelling,5,31,32.63157894736842,havelsan yatsan omsan kimetsan roketsan teknosa salcano tekfen,n no sa an san v,6.258064516129032,29.03225806451613,43.34299213331472
+brands,TR-tr,spelling,6,16,16.842105263157894,marmaray hakmar macrocenter opmar sarar otokar boyner komagene,ar ma r ne ar er,8.0,37.5,42.79829545454545
+brands,TR-tr,shape,1,71,74.73684210526316,ozaltin iskur ozsut esgaz erkunt hakmar akbank banvit,,6.380281690140845,1.4084507042253522,41.93677214803974
+brands,TR-tr,shape,2,24,25.263157894736842,salcano teknosa noplamina marmaray fibabanka vavana temsa termo,,7.5,100.0,48.5837542087542
+brands,IN-hi,spelling,1,42,35.294117647058826,davaindia tradeindia nandini vivanta mindtree mevva mukand hinduja,an a  m va nd in,7.142857142857143,66.66666666666666,43.10846560846561
+brands,IN-hi,spelling,2,44,36.97478991596638,bisleri shriram kharigo borosil zerodha blackberrys piramal rarereach, b ri is er ra ro,6.886363636363637,36.36363636363637,41.529171585989765
+brands,IN-hi,spelling,3,33,27.73109243697479,welspun celkon fabhotels veliessa hoffen carpetlive salteen havells,el n te ve co en,7.212121212121212,30.303030303030305,42.48316498316498
+brands,IN-hi,shape,1,28,23.529411764705884,spicejet rarereach kirloskar amartex delhivery anganvady manyavar videocon,,8.75,35.714285714285715,43.46127087198516
+brands,IN-hi,shape,2,10,8.403361344537815,nykaa jaypee toujoo varae zudio viabe mykase veliessa,,6.0,100.0,56.88888888888888
+brands,IN-hi,shape,3,30,25.210084033613445,bisleri chinita nandini marico siacera nirma sobha cipla,,6.5,100.0,48.97354497354497
+brands,IN-hi,shape,4,15,12.605042016806722,muthoot salteen peerlist blazeeats vettofit acciojob hoffen nanoliss,,7.333333333333333,0.0,42.780423280423285
+brands,IN-hi,shape,5,8,6.722689075630252,pingclass spellfry shraddhey mindtree algorithms blackberrys hcltech toolsvilla,,9.0,50.0,28.70174963924964
+brands,IN-hi,shape,6,28,23.529411764705884,drytab tatloc samtel nirodh wapcos awfis hopcoms paytm,,5.678571428571429,0.0,32.6232993197279
+brands,JP-ja,spelling,1,117,48.148148148148145,hinakoi suikoden zenrin shiseido nisshinbo shimadzu nichibutsu nichimen,n  s hi ni i u ,6.641025641025641,55.55555555555556,46.61307827974495
+brands,JP-ja,spelling,2,85,34.97942386831276,alpage rodeline ultrasuede ralliart bridgestone asics advantest descente,e ra l s  a ne,7.211764705882353,50.588235294117645,45.27291336114866
+brands,JP-ja,spelling,3,41,16.872427983539094,toyota taito tokaido tokuyama toyobo tokyu tosoh tamasu, t to to ta ta o ,6.487804878048781,85.36585365853658,55.22700876359412
+brands,JP-ja,shape,1,64,26.337448559670783,dynic denon nidec ricoh tosoh wacom honeys haiter,,5.6875,4.6875,43.18080357142857
+brands,JP-ja,shape,2,93,38.27160493827161,hirobo horiba furuno nomura rapica sugino terumo tadano,,6.225806451612903,100.0,56.673067076292874
+brands,JP-ja,shape,3,64,26.337448559670783,descente kintetsu shimadzu wantedly hokuetsu hyoketsu daihatsu beyblade,,8.53125,62.5,41.732898178210675
+brands,JP-ja,shape,4,22,9.053497942386832,morozoff ralliart nikkor carall nissan gakken teppen mazdaspeed,,7.590909090909091,31.818181818181817,39.1437728937729
+brands,IL-he,spelling,1,9,9.89010989010989,bezeq biolinerx brainsway ballancer burgeranch phinergy dariohealth alvarion, b in io al er ins,8.666666666666666,22.22222222222222,39.834455667789
+brands,IL-he,spelling,2,8,8.791208791208792,radcom radwin radware radvision adallom scylladb kamada kavim,ad rad ra r ra m ,6.75,25.0,38.9781746031746
+brands,IL-he,spelling,3,14,15.384615384615385,gottex orbotech steimatzky insightec simigon vocaltec gornitzky checkmarx,go te ec x mi g,7.571428571428571,21.428571428571427,38.47505668934241
+brands,IL-he,spelling,4,11,12.087912087912088,solel sonol soltam solaredge soundgrid yvel delek polypid,ol so el so le l ,6.7272727272727275,27.27272727272727,40.797258297258296
+brands,IL-he,spelling,5,10,10.989010989010989,freightos frutarom etoro jfrog faruzo haaretz caesarstone storedot,ro fr to f ar o ,7.3,40.0,41.23593073593072
+brands,IL-he,spelling,6,13,14.285714285714286,nilit maskit anobit naot myheritage appwrite exanet mobileye, n it t  m na it ,6.846153846153846,38.46153846153847,48.36829836829837
+brands,IL-he,spelling,7,14,15.384615384615385,twentyfourseven tadiran curseforge pulsenmore tawkon fermentek ironsource pluri,ur t en ou ta se,8.714285714285714,42.857142857142854,40.7975159760874
+brands,IL-he,spelling,8,12,13.186813186813186,shugis weshoes redis superbus audiocodes hoodies issta shufersal,is s sh sh es es ,7.0,16.666666666666664,43.49537037037037
+brands,IL-he,shape,1,13,14.285714285714286,hatehof netafim polypid simigon tadiran redis nilit gonen,,6.076923076923077,0.0,42.85714285714286
+brands,IL-he,shape,2,15,16.483516483516482,inspiremd insightec frutarom orbotech storedot superbus shufersal mediwound,,8.933333333333334,13.333333333333334,37.23400673400673
+brands,IL-he,shape,3,8,8.791208791208792,kamada faruzo takipi panaxia elisra zemingo etoro pluri,,6.0,100.0,50.0
+brands,IL-he,shape,4,10,10.989010989010989,plasan maskit radwin radcom shilav shugis tawkon soltam,,6.2,0.0,30.88888888888889
+brands,IL-he,shape,5,11,12.087912087912088,adallom haaretz ballancer gottex arcaffe scylladb cheezburger maariv,,7.363636363636363,27.27272727272727,40.11314443132625
+brands,IL-he,shape,6,8,8.791208791208792,odix yvel bezeq delek kavim exanet nayax naot,,4.75,0.0,47.5
+brands,IL-he,shape,7,13,14.285714285714286,adextent overwolf vocaltec biolinerx radvision riskified overops fermentek,,8.307692307692308,23.076923076923077,40.851648351648365
+brands,IL-he,shape,8,13,14.285714285714286,cloudinary ironsource solaredge pelephone curseforge pulsenmore metropoline myheritage,,10.0,84.61538461538461,47.31962481962483
+brands,CN-zh,spelling,1,44,18.25726141078838,olympe lye lesee ginoble ulefone seafile goline oceanbase,e  l le ly ol se,6.431818181818182,63.63636363636363,41.934933753115565
+brands,CN-zh,spelling,2,25,10.37344398340249,fiio iqoo fenbo urago elegoo weibo jemdo eisoo,o po oo bo po oo ,5.88,96.0,54.96507936507936
+brands,CN-zh,spelling,3,40,16.597510373443985,ponyrun pusu unionpay dayun kuycon tuniu huion yonyou,n u un x on su,6.5,25.0,46.36544011544011
+brands,CN-zh,spelling,4,65,26.970954356846473,redmi krita kanazawa trekka tolemi hesai tbea vivani,i a  t na re it,6.461538461538462,63.07692307692307,46.999000999001
+brands,CN-zh,spelling,5,44,18.25726141078838,sinopharm wumart skateboard wondershare luxshare marty sinoenergy careoasis,ar in r ma p ca,6.931818181818182,20.454545454545457,38.56905089859634
+brands,CN-zh,spelling,6,23,9.54356846473029,ssangyong dongfeng xpeng changhong shougang tmeng dashang tongrentang,ng g ng ang ong eng,7.260869565217392,8.695652173913043,29.455737499215758
+brands,CN-zh,shape,1,45,18.672199170124482,kocard melkus mixwit magisk mondex ugmonk valkit herlitz,,5.911111111111111,2.2222222222222223,35.455026455026456
+brands,CN-zh,shape,2,17,7.053941908713693,deepsim lammas letter ugreen ssangyong tryall processon deeptireh,,7.0,5.88235294117647,37.362278244631185
+brands,CN-zh,shape,3,31,12.863070539419088,ancana hytera tolemi rombica sunwoda mabro fenbo cango,,6.032258064516129,100.0,52.31950844854071
+brands,CN-zh,shape,4,34,14.107883817427386,samboy baowu tuniu hiboy goline rolife olympe utime,,5.647058823529412,100.0,53.37184873949579
+brands,CN-zh,shape,5,31,12.863070539419088,chicecream alibarbar leapmotor harmonyos smartisan sinopharm bosideng goldenlife,,9.709677419354838,38.70967741935484,41.51270772238515
+brands,CN-zh,shape,6,21,8.71369294605809,invaria jinbei nauzha zhitai bonjela sevici vivani coquimbo,,6.523809523809524,100.0,51.06644678073249
+brands,CN-zh,shape,7,49,20.33195020746888,borong hengan numind sofirn wumart tryset wasmer liugong,,6.204081632653061,2.0408163265306123,35.79608033689666
+brands,CN-zh,shape,8,13,5.394190871369295,bluetti elegoo loppo moccona satellai fressi koorui eisoo,,5.846153846153846,100.0,55.604395604395606
+brands,TW-zh,spelling,1,4,4.819277108433735,holtek plustek aiptek mediatek,tek ek ek te k ol,6.75,0.0,40.476190476190474
+brands,TW-zh,spelling,2,14,16.867469879518072,dynacomware delsolar dbtel tbike dopod tispace gainward eztable,el e ar d ti e,6.357142857142857,42.857142857142854,41.15491651205937
+brands,TW-zh,spelling,3,14,16.867469879518072,tvbs owndays aorus koos thecus adata tyan tatung,s  t a da en an,5.071428571428571,28.57142857142857,39.64285714285714
+brands,TW-zh,spelling,4,15,18.072289156626507,innodisk inotera inprocomm infortrend ralink inventec miniwiz wondermedia,in in i oc w is,7.466666666666667,20.0,37.49062049062048
+brands,TW-zh,spelling,5,7,8.433734939759036,qburger feastogether apacer getac luxgen thermaltake semeur,ge r er er et ac,7.571428571428571,14.285714285714285,39.990723562152134
+brands,TW-zh,spelling,6,12,14.457831325301205,clevo ouigo kymco yageo sheico dtaudio funtoro cayin,o  c co ch nt he,6.583333333333333,75.0,50.33068783068783
+brands,TW-zh,spelling,7,12,14.457831325301205,hitron dronesvision jmicron pegatron nuvoton unimicron yulon aaeon,on on ron n ro tro,7.583333333333333,0.0,43.108465608465615
+brands,TW-zh,spelling,8,5,6.024096385542169,powerchip powerbank powercolor alchip emachines,chi hi ch we wer po,8.6,0.0,36.888888888888886
+brands,TW-zh,shape,1,11,13.25301204819277,aopen aorus yulon semeur cayin dopod tecom getac,,5.090909090909091,0.0,53.63636363636364
+brands,TW-zh,shape,2,13,15.662650602409638,whisbih largan tatung hitron thecus wistron alchip heysong,,6.615384615384615,0.0,32.07875457875458
+brands,TW-zh,shape,3,20,24.096385542168676,asrock holtek luxgen ralink plustek jmicron qburger aiptek,,6.45,10.0,37.904761904761905
+brands,TW-zh,shape,4,6,7.228915662650603,chatime tispace thermaltake eztable dynacomware wondermedia,,9.0,100.0,42.640692640692635
+brands,TW-zh,shape,5,14,16.867469879518072,sheico dtaudio adata gamania funtoro airiti pinkoi rsea,,5.785714285714286,100.0,54.59183673469388
+brands,TW-zh,shape,6,6,7.228915662650603,innodisk merrylock wiwynn inprocomm caffebene koos,,7.5,16.666666666666664,38.657407407407405
+brands,TW-zh,shape,7,11,13.25301204819277,coretronic powercolor unimicron emachines cipherlab delsolar pegatron feastogether,,9.636363636363637,0.0,38.535353535353536
+brands,TW-zh,shape,8,2,2.4096385542168677,tsmc tvbs,,4.0,0.0,0.0
+brands,BD Bengali-bn,spelling,1,139,52.45283018867924,directorate ivibrate listen servicengine cirkle institute atelier monsterclaw,e en r er i ve,6.884892086330935,43.16546762589928,40.79455117224901
+brands,BD Bengali-bn,spelling,2,126,47.54716981132076,rupantarita narayanganj sandhani nasroth radhuni frabakas nirmul biniog,an ni sh na l h ,6.388888888888889,24.6031746031746,39.05752096228286
+brands,BD Bengali-bn,shape,1,29,10.943396226415095,cutyfashion gardevive purbokone directorate agriculture orbitronix competitive ivibrate,,10.241379310344827,51.724137931034484,45.07930766551457
+brands,BD Bengali-bn,shape,2,53,20.0,british prothom plumbum nasroth redcard badhan listen public,,6.60377358490566,7.547169811320755,30.337131422037082
+brands,BD Bengali-bn,shape,3,44,16.60377358490566,ghaura itrego incepta radhuni dupno metro sebpo cyclo,,5.9772727272727275,100.0,46.32305194805195
+brands,BD Bengali-bn,shape,4,54,20.37735849056604,comfiv giftiz extent export framex hezbut kikmik merkur,,6.203703703703703,11.11111111111111,32.27660199882422
+brands,BD Bengali-bn,shape,5,51,19.245283018867923,bytium biniog narail damien ryemog amar music hatil,,5.215686274509804,33.33333333333333,49.05228758169933
+brands,BD Bengali-bn,shape,6,34,12.830188679245284,guerniss apparel cotton summit aarong vroofix rannaghor beginning,,7.382352941176471,14.705882352941178,40.99132077073253
+brands,IN Bengali-bn,spelling,1,33,11.827956989247312,zikhoya kamasutra manojavaya ymca maska bharatiya isya britannia,a ma ya ma ra ya ,6.666666666666667,81.81818181818183,49.55146705146705
+brands,IN Bengali-bn,spelling,2,31,11.11111111111111,london zalyon indian pincon zandu dawn union hindustan,n nd on on an do,6.225806451612903,19.35483870967742,40.03840245775729
+brands,IN Bengali-bn,spelling,3,42,15.053763440860216,icl waxpol coal ideal anthropological physiological portal zoological,l c al ic ll al,6.5476190476190474,19.047619047619047,37.49440374440374
+brands,IN Bengali-bn,spelling,4,56,20.07168458781362,boroline netcloud dynex vagmine tunnel mcleod mineplast pinnacle,ne x  m d e  t,5.982142857142857,44.642857142857146,39.67783704390847
+brands,IN Bengali-bn,spelling,5,31,11.11111111111111,skipper berger serga silverpot spencer superia liver tiger,er r  s er  su pe,6.774193548387097,35.483870967741936,39.16864497509659
+brands,IN Bengali-bn,spelling,6,30,10.75268817204301,biogrubfree biorrhiza bioinnoag big biopotent ubiome bible bingo,bi bi b io bio ee,7.966666666666667,53.333333333333336,42.415385540385536
+brands,IN Bengali-bn,spelling,7,56,20.07168458781362,aimtech khadim braithwaite arambagh aashirvaad thecharterhub kitchens british,s h ch a te i ,6.678571428571429,37.5,39.960912103769246
+brands,IN Bengali-bn,shape,1,15,5.376344086021505,cents right btc bnb tcg hdr wills spill,,3.7333333333333334,0.0,13.111111111111109
+brands,IN Bengali-bn,shape,2,79,28.315412186379927,balmer berger bengal garden portal pincon london martin,,5.6835443037974684,7.59493670886076,36.90024110910187
+brands,IN Bengali-bn,shape,3,26,9.31899641577061,institution memorynest electric doctorsand mineplast hindustan biopotent paperkraft,,10.307692307692308,11.538461538461538,36.9237119717889
+brands,IN Bengali-bn,shape,4,39,13.978494623655914,boroline minature notebase nobility signature consulate dynaprime someplace,,8.333333333333334,92.3076923076923,50.39422116345192
+brands,IN Bengali-bn,shape,5,37,13.261648745519713,botanner freeset biotopper mangaldeep sugarr tunnel pinnacle greenply,,7.918918918918919,40.54054054054054,40.090090090090094
+brands,IN Bengali-bn,shape,6,49,17.56272401433692,amri indo usha ymca bangiya birla hipla bingo,,5.530612244897959,100.0,50.64544865565273
+brands,IN Bengali-bn,shape,7,34,12.186379928315413,dynex liver karis jucos utsav vedic suvik khadim,,5.411764705882353,14.705882352941178,41.043417366946784
+brands,IN Gujarati-gu,spelling,1,192,33.333333333333336,smokerschoice temptors hungritos sharkstriker sterling synchronics memory supplyfocus, m s er s y r ,6.921875,23.958333333333336,35.63771085152664
+brands,IN Gujarati-gu,spelling,2,221,38.36805555555556,credence endure floviche flexibrace lellenge ecoenzyme elektron exactable,e n el re en on ,6.669683257918552,42.081447963800905,42.48426786888326
+brands,IN Gujarati-gu,spelling,3,163,28.29861111111111,anaya amrita ilraza avedia aloyra sidhidata laxminarayandev lambda,a ra a i va an,6.343558282208589,58.282208588957054,43.67633048614644
+brands,IN Gujarati-gu,shape,1,135,23.4375,deodap fusion heimur maiden maniar myogen focus canon,,6.007407407407407,20.0,43.44708994708994
+brands,IN Gujarati-gu,shape,2,112,19.444444444444443,biotrex weikang excelon evagres ortikos hardik damork arvind,,6.75,14.285714285714285,39.086238662131514
+brands,IN Gujarati-gu,shape,3,46,7.986111111111111,damao fiona sosyo icici otica adani aloyra ilumya,,5.195652173913044,100.0,58.7189440993789
+brands,IN Gujarati-gu,shape,4,78,13.541666666666666,danvita nethika kahumbo jhaveri kudrati vivanta vasermo skinora,,6.448717948717949,100.0,41.798109298109296
+brands,IN Gujarati-gu,shape,5,59,10.243055555555555,north mirch wings blend scent smart grand glen,,5.033898305084746,1.694915254237288,19.21442023136938
+brands,IN Gujarati-gu,shape,6,65,11.284722222222221,dishoom sheetal passion maniarr goodmess cotton bitter hidden,,6.8307692307692305,26.153846153846157,39.57925407925408
+brands,IN Gujarati-gu,shape,7,81,14.0625,filatwine hyperbole traceable simplicity superglide indibites imidashot apothecon,,9.716049382716049,60.49382716049383,42.469918717482074
+brands,IN Hindi heartland-hi,spelling,1,881,32.24743777452416,samvardhana dharamshila kansara aajiva rajnigandha avantha aaravika arayna,a an ha ra i ma,6.592508513053349,60.38592508513053,44.62838677350929
+brands,IN Hindi heartland-hi,spelling,2,1851,67.75256222547584,gemstonecabs awesome apextooltrolley furnitureroots stmicroelectronics longitude globalbuyersonline funcils,e er re te en s ,6.864397622906537,33.17125877903836,39.8314194368394
+brands,IN Hindi heartland-hi,shape,1,605,22.144948755490482,ashara indigo ananda ambica madhya birdai bhilai mianda,,6.031404958677686,100.0,49.3435058972249
+brands,IN Hindi heartland-hi,shape,2,417,15.263543191800878,astitv vyntez psoroz punjab woktok vivsun vrijan satvik,,6.4268585131894485,1.1990407673860912,37.18948650603327
+brands,IN Hindi heartland-hi,shape,3,569,20.82723279648609,teamhub tanoush leywest baecars homsaic hyacint bluewud sublium,,6.439367311072056,0.0,40.80690155382598
+brands,IN Hindi heartland-hi,shape,4,351,12.847730600292826,salteen grameen gooddot monsoon naansub muthoot hussain happier,,7.384615384615385,26.21082621082621,40.126879293545954
+brands,IN Hindi heartland-hi,shape,5,232,8.49194729136164,catch carbn ferns cords fetch north hulsh first,,5.172413793103448,7.758620689655173,20.281758471413642
+brands,IN Hindi heartland-hi,shape,6,273,9.99267935578331,wildnetedge incredible alchemlife methodborne botcadence trampoline turbulence urbangabru,,10.93040293040293,51.64835164835166,40.53375103552867
+brands,IN Hindi heartland-hi,shape,7,285,10.431918008784773,awnopy engage enlite indore energy ecodry online safesu,,6.12280701754386,100.0,51.263107263107266
+brands,IN Kannada-kn,spelling,1,181,17.454194792671167,uthra yagna varana utsava ciasara vikara vriya usprya,a ra ra na i na ,6.370165745856354,81.21546961325967,47.30866279208821
+brands,IN Kannada-kn,spelling,2,239,23.04725168756027,santoor fountain skin salaunier sudarshan sidapur supertails turmacin, s n r er f er ,6.953974895397489,13.807531380753138,36.07345815504811
+brands,IN Kannada-kn,spelling,3,179,17.26133076181292,dogsee employee creditfinanceedge qpiaisense atmosphere hiree dozee shree,e re ve le re le,7.88268156424581,88.26815642458101,44.82033024302167
+brands,IN Kannada-kn,spelling,4,438,42.23722275795564,esportsxo ethos rolltons rizzlabs decotales exility geopits popularbees,s y o l t al,6.568493150684931,25.34246575342466,38.4418790240708
+brands,IN Kannada-kn,shape,1,603,58.14850530376085,wingit werner walter tatsat bharat barton tencys telcon,,6.814262023217247,2.4875621890547266,35.229129632114706
+brands,IN Kannada-kn,shape,2,434,41.85149469623915,biginfo chimera sarathi soltura florona meghana natasha resmyra,,6.8986175115207375,100.0,47.930049360145595
+brands,IN Malayali-ml,spelling,1,26,11.659192825112108,jackfruit jiffy dotnot jacme orbitsoft testolift peaceplanet technocity,t ac y me j it,7.615384615384615,38.46153846153847,41.6999666999667
+brands,IN Malayali-ml,spelling,2,47,21.076233183856502,aspinwall ardel alfarisi international eastern steel federal ibell,l al as is ll al,6.468085106382978,38.297872340425535,43.78932533187852
+brands,IN Malayali-ml,spelling,3,57,25.56053811659193,sourcebrook sree crocodile siluxe rebound core centre azure,e  s re c le en,6.578947368421052,43.859649122807014,40.45891243259664
+brands,IN Malayali-ml,spelling,4,28,12.556053811659194,transbulk retrans transformers yentrans tharangini travancore vinsmera granor,ra ns tr tr an t,7.714285714285714,50.0,36.05300453514739
+brands,IN Malayali-ml,spelling,5,10,4.484304932735426,milcglv milmflv milmslv miltglv miltblv milmllv miltalv milsdac, mi mil mi il m lv ,6.8,20.0,22.57142857142857
+brands,IN Malayali-ml,spelling,6,15,6.726457399103139,amma amlamax akbamax alamaaraa ammachi turma bhima nilamels,ma am a ma ax x ,6.6,60.0,46.57142857142857
+brands,IN Malayali-ml,spelling,7,23,10.31390134529148,bcm kreupasanam satyam iam scigenom eram fantam jerusalem,m  b am  k am sa,6.478260869565218,13.043478260869565,39.32178932178932
+brands,IN Malayali-ml,spelling,8,17,7.623318385650224,mar malabar grammar dar oskar smiksar managed smarty,r ma ar  ma ar mar,6.0,17.647058823529413,38.424369747899156
+brands,IN Malayali-ml,shape,1,41,18.385650224215247,benzoil trivian scalix fitnox zetrol emzis oskar akbamax,,6.487804878048781,12.195121951219512,41.014324428958574
+brands,IN Malayali-ml,shape,2,39,17.48878923766816,abseco calgari bhima hanso milma synca turma numato,,5.923076923076923,100.0,48.18986568986568
+brands,IN Malayali-ml,shape,3,19,8.52017937219731,pallium muthoot grammar nipsapp rephyll ibell apptym moods,,6.684210526315789,15.789473684210526,37.87688919267866
+brands,IN Malayali-ml,shape,4,66,29.59641255605381,cochin granor fantam dotnot lutent shoden legend eastern,,6.151515151515151,10.606060606060606,38.558802308802306
+brands,IN Malayali-ml,shape,5,9,4.0358744394618835,ellagi ammachi hello sunni amma fetaari deelo priispro,,6.222222222222222,100.0,49.35185185185185
+brands,IN Malayali-ml,shape,6,37,16.591928251121075,celebrate crocodile curowhite technocity peaceplanet urbanyouth radiance travancore,,9.783783783783784,56.75675675675676,42.28177978177978
+brands,IN Malayali-ml,shape,7,12,5.381165919282512,milmflv milmslv milcglv miltblv miltglv zendt rncs kpm,,5.25,0.0,8.809523809523807
+brands,IN Marathi-Konkani-mr,spelling,1,2006,72.89244186046511,borderplus lythouse powerhouse cinerise definidose woodside earthology yourchoice,e t re er s in,6.977567298105683,33.1505483549352,39.181668631774194
+brands,IN Marathi-Konkani-mr,spelling,2,746,27.107558139534884,avtyma aapka khansaama amayra kamagra yemaya amruttulya aamrica,a an ra ma a ra ,6.514745308310992,65.68364611260054,45.11576411375338
+brands,IN Marathi-Konkani-mr,shape,1,555,20.1671511627907,biofirm prediab rythium nourish boerban tulsion neosoft motions,,6.801801801801802,0.0,39.7084942084942
+brands,IN Marathi-Konkani-mr,shape,2,269,9.774709302325581,zytruzi blisovi belkima beldevi vislyfa vyfemla danvita delzodi,,6.70631970260223,100.0,47.26254848002059
+brands,IN Marathi-Konkani-mr,shape,3,414,15.043604651162791,zircoat sotriax toybank thiofix kaitlib greaves fyavolv virtuos,,7.036231884057971,0.966183574879227,38.41039797561537
+brands,IN Marathi-Konkani-mr,shape,4,256,9.30232558139535,bend bath chef cats card farm fist fast,,3.875,2.34375,21.027715773809526
+brands,IN Marathi-Konkani-mr,shape,5,314,11.409883720930232,agency emcure encube emerge dafyrtu carwale dunline trilogy,,6.219745222929936,100.0,48.64498028510768
+brands,IN Marathi-Konkani-mr,shape,6,283,10.283430232558139,superglide enterprise submitedge carbiforce proparmite testosurge nonclonable embraceable,,10.50530035335689,56.53710247349824,40.37553782045572
+brands,IN Marathi-Konkani-mr,shape,7,335,12.17296511627907,uforla ulenpo ambari ucycla ananta infini enrubi encasa,,6.04179104477612,100.0,49.7861342637462
+brands,IN Marathi-Konkani-mr,shape,8,326,11.845930232558139,biopress briellyn briallyn sleepset soothing goodness peerlist systools,,7.432515337423313,20.552147239263803,39.382795970219284
+brands,IN Punjabi-pa,spelling,1,46,18.326693227091635,oil mel kuell freewill milkfed lal miles kraftel,l  k m il o al ,5.869565217391305,13.043478260869565,35.891994478951
+brands,IN Punjabi-pa,spelling,2,59,23.50597609561753,sulbha siacera aura docha pitaara divikra goka rozana,a ra s ha ra k ,6.4576271186440675,59.32203389830508,41.15030449776212
+brands,IN Punjabi-pa,spelling,3,59,23.50597609561753,perfect powerloft powermatic point pleasantino pocket planet pleasant,t  p f o er fl,6.661016949152542,30.508474576271187,37.92152762491745
+brands,IN Punjabi-pa,spelling,4,87,34.66135458167331,heritage luteye geartribe whole embibe avolynth beautyfyn traveazee,e n or t a lu,6.609195402298851,44.827586206896555,43.28937984110397
+brands,IN Punjabi-pa,shape,1,154,61.354581673306775,carbon golden flycam fatbit planet placid ralson mashal,,6.467532467532467,0.6493506493506493,34.91515338917936
+brands,IN Punjabi-pa,shape,2,97,38.645418326693225,atcusa fenfuro embibe flylite petcore impulse supreme flyboy,,6.422680412371134,100.0,48.51043572693058
+brands,IN Tamil-ta,spelling,1,213,29.17808219178082,electronics cornisol beltcorp moons zebronics bovonto cloudsql freightonomics,co on co c o ic,6.563380281690141,30.046948356807512,38.87168778013848
+brands,IN Tamil-ta,spelling,2,170,23.28767123287671,weewee hyperverge secureserver enzure ultimere gfuhlre enterprise reese,e re r er er ge,7.229411764705882,48.23529411764706,40.768129187633825
+brands,IN Tamil-ta,spelling,3,249,34.10958904109589,ambika acta aumina atiha arockiya zakya clarinda uvamai,a  a an ra am la,6.594377510040161,48.99598393574297,44.25388743602776
+brands,IN Tamil-ta,spelling,4,98,13.424657534246576,simplest skyye sleep signoff slyte site sumeet sidhilynx, s si su su sa si,6.744897959183674,31.63265306122449,37.221504402626856
+brands,IN Tamil-ta,shape,1,121,16.575342465753426,wyagra siphai agdira athena anti idbi agni acta,,5.652892561983471,100.0,48.913813459268
+brands,IN Tamil-ta,shape,2,121,16.575342465753426,ashok excel indix phoenix living magick canvas flavor,,6.041322314049586,18.181818181818183,40.68444182080545
+brands,IN Tamil-ta,shape,3,78,10.684931506849315,beltcorp simplest softloft lebrands insight artsens comstar pashmir,,7.076923076923077,5.128205128205128,22.591713841713844
+brands,IN Tamil-ta,shape,4,97,13.287671232876713,adconcierge planetpetly thermalbase endurance primetime pagesense matrimony caratlane,,10.762886597938145,60.824742268041234,42.09191307045669
+brands,IN Tamil-ta,shape,5,202,27.671232876712327,angel emach bigin power melam mohan myfon laser,,5.628712871287129,23.26732673267327,42.15287600188591
+brands,IN Tamil-ta,shape,6,71,9.726027397260275,neoclass freedom naaptol dheepam saasant process dessert signoff,,7.591549295774648,9.859154929577464,36.08937619500999
+brands,IN Tamil-ta,shape,7,40,5.47945205479452,maulli apollo aachi arattai preethi chennai moolgiri gramiyaa,,6.075,97.5,52.83730158730159
+brands,IN Telugu-te,spelling,1,131,20.85987261146497,xeya dhruva vasundhara aaranya vijaya eva usa gourmetbaklava,a ka ha na ra ra,6.702290076335878,83.20610687022901,47.31432477615683
+brands,IN Telugu-te,spelling,2,208,33.12101910828026,rostre institute route groupsave imimobile hilose unostylez ranniepole,e re st r i es,7.100961538461538,43.75,42.3877204526243
+brands,IN Telugu-te,spelling,3,289,46.01910828025478,pluto fazrio merilytics chocoflavonols cynchrony petrichor scientify fidoncy,er r ri n o y ,6.868512110726644,28.027681660899656,39.72896288640233
+brands,IN Telugu-te,shape,1,66,10.509554140127388,curculife sanitwise nadipathy nectarose proficiency trueposture lipozhome ensurity,,9.954545454545455,86.36363636363636,47.42953174771357
+brands,IN Telugu-te,shape,2,133,21.178343949044585,boscurin colorful computer femalign gamostin granules merastin supergas,,7.864661654135339,7.518796992481203,39.21635799455348
+brands,IN Telugu-te,shape,3,130,20.70063694267516,antera nefria lulula cycero mahila tamora selora hetero,,5.823076923076923,100.0,49.03510378510378
+brands,IN Telugu-te,shape,4,55,8.757961783439491,proofing banneton ecophyll digiwall mohammed telluris droppoint cancelled,,7.890909090909091,3.6363636363636362,36.25468975468974
+brands,IN Telugu-te,shape,5,79,12.579617834394904,dare cafe pure lame wubu etap comeon laurus,,4.7974683544303796,51.89873417721519,51.184448462929474
+brands,IN Telugu-te,shape,6,43,6.8471337579617835,cards thinc spend smart truth mspax cmon chim,,4.116279069767442,2.3255813953488373,14.533038021410114
+brands,IN Telugu-te,shape,7,91,14.490445859872612,abhishek bacozest covident bcovaxin deserved fenzidov dazublys maxfiber,,7.230769230769231,9.89010989010989,38.44294594294595
+brands,IN Telugu-te,shape,8,31,4.936305732484076,incassia elliona iwanna bullalo feelori simpesse kalliga associate,,7.483870967741935,100.0,52.096657822464266
+brands,LK Sinhala-si,spelling,1,38,21.22905027932961,hatton lion union ceylon foundation information chameleon helavation,n on on  j an ion,6.447368421052632,18.421052631578945,40.21358758200863
+brands,LK Sinhala-si,spelling,2,42,23.463687150837988,leveza leela lakma ryzera yaara vatura developers renuka,a ra l ra ee ve,6.095238095238095,54.761904761904766,44.69903112760256
+brands,LK Sinhala-si,spelling,3,47,26.256983240223462,almar millenniumit elixir distilleries commercial mas alliance hiltips, m r m l al c ,5.829787234042553,21.27659574468085,37.3902397838568
+brands,LK Sinhala-si,spelling,4,52,29.050279329608937,sunshine twinery sustainable glaxosmithkline george culinary trinity steuarts,in s t e y te,6.903846153846154,59.61538461538461,39.747810949734024
+brands,LK Sinhala-si,shape,1,36,20.11173184357542,fahir hemas hyleys ceylon seylan odel almar airtel,,5.416666666666667,25.0,45.22486772486773
+brands,LK Sinhala-si,shape,2,17,9.497206703910615,renuka ryzera leveza vatura senikma janatha cheliza airlanka,,6.294117647058823,100.0,47.65639589169
+brands,LK Sinhala-si,shape,3,33,18.435754189944134,hutch spryng central windsor astron astrum arthur alston,,5.787878787878788,0.0,24.27849927849928
+brands,LK Sinhala-si,shape,4,24,13.40782122905028,taprobane supremesat chameleon information sustainable foundation carboglyd gamertech,,9.416666666666666,50.0,42.69851676101676
+brands,LK Sinhala-si,shape,5,22,12.29050279329609,rooster needwood hatton dipped stassen intellint commercial roomsnet,,7.590909090909091,13.636363636363635,39.9232585596222
+brands,LK Sinhala-si,shape,6,20,11.1731843575419,beira fiero radio cocomi hela olinda infini ultimo,,5.5,100.0,58.53174603174603
+brands,LK Sinhala-si,shape,7,19,10.614525139664805,harker wvaves jetwing chevron quest novum bank john,,5.578947368421052,10.526315789473683,33.85338345864661
+brands,LK Sinhala-si,shape,8,8,4.4692737430167595,dsi gri sri tgo sinha damro impra jkbpo,,4.0,100.0,34.166666666666664
+brands,PK Punjabi-pa,spelling,1,253,50.701402805611224,amaloria arrotti zarbella stixorama goldmarque rally armanox xarkany,ar a m ma a ha,6.1857707509881426,43.47826086956522,41.575152998077904
+brands,PK Punjabi-pa,spelling,2,246,49.298597194388776,faiqenterprice creativerses solderise stickwise ferozsons servis novaletics blendsoft, s s en ne t f,6.857723577235772,34.552845528455286,38.96291377998695
+brands,PK Punjabi-pa,shape,1,89,17.83567134268537,bakhat damask hacker halkar korlek klynax kamran poztev,,5.898876404494382,1.1235955056179776,35.90333511681826
+brands,PK Punjabi-pa,shape,2,54,10.821643286573146,source pramie lahore talime rasorce chenone labochy shinefy,,5.944444444444445,100.0,49.25558495002939
+brands,PK Punjabi-pa,shape,3,96,19.238476953907817,bahria kikdai knivio askari nirala medesa cosmo bruno,,5.8125,100.0,49.04513888888889
+brands,PK Punjabi-pa,shape,4,15,3.006012024048096,ptcl bfs ghc cnb mcb rmg ptv first,,4.066666666666666,0.0,6.777777777777777
+brands,PK Punjabi-pa,shape,5,69,13.827655310621243,massiel ledhood stallion fitness traffic dorcell allied ofneed,,7.072463768115942,21.73913043478261,39.36141957881088
+brands,PK Punjabi-pa,shape,6,108,21.64328657314629,citant mohsof moldoc hamdan global gymhur fyncut masons,,5.833333333333333,0.0,37.23214285714286
+brands,PK Punjabi-pa,shape,7,68,13.627254509018035,furqugears novaletics trugeratex suevitron ozairwebs ferozsons tekmartin blazewraps,,9.838235294117647,42.64705882352941,39.723275090922144
+brands,PK Sindhi-Baloch-Pashtun-ur,spelling,1,77,18.37708830548926,unilever kostello elite silvertac exputer evaster vellyni united,o er er ni i  e,6.012987012987013,38.961038961038966,42.5912579484008
+brands,PK Sindhi-Baloch-Pashtun-ur,spelling,2,68,16.2291169451074,khabarnaak khabarnak naubahar peshawar khadim pharmevo hardlad bahar,ar ha k ar  ha p,6.073529411764706,16.176470588235293,37.03294662853486
+brands,PK Sindhi-Baloch-Pashtun-ur,spelling,3,34,8.1145584725537,real royal revisoul capital hbl soil hilal lal,l al r al  ro so,5.470588235294118,11.76470588235294,42.44747899159663
+brands,PK Sindhi-Baloch-Pashtun-ur,spelling,4,71,16.94510739856802,deline defence durvane denze divine pine rene desk,e  d ne de de re,6.225352112676056,57.74647887323944,41.92935390118488
+brands,PK Sindhi-Baloch-Pashtun-ur,spelling,5,49,11.694510739856803,ilma zaiqa mamta mirza mirzaya jirga zanetta zara,a  m za na ma ma,6.1020408163265305,87.75510204081633,46.24230644638808
+brands,PK Sindhi-Baloch-Pashtun-ur,spelling,6,34,8.1145584725537,european zuhsan zivaan urban burhan elysian mansurian american,n an an en me man,6.705882352941177,2.941176470588235,40.07352941176471
+brands,PK Sindhi-Baloch-Pashtun-ur,spelling,7,86,20.525059665871122,crazy craftsworth tradekey kraffy northway vasify gratty dfloras,y ra s  t c ay,6.837209302325581,44.18604651162791,37.67274069599651
+brands,PK Sindhi-Baloch-Pashtun-ur,shape,1,31,7.398568019093079,punchish ranchers sybridmd newports arclash dfloras delight enlight,,7.838709677419355,19.35483870967742,29.64250802960481
+brands,PK Sindhi-Baloch-Pashtun-ur,shape,2,90,21.479713603818617,bread board dream coach decrum decent burhan finest,,4.933333333333334,2.2222222222222223,33.145502645502646
+brands,PK Sindhi-Baloch-Pashtun-ur,shape,3,55,13.126491646778042,byco dino fata nuri safi sana rani unito,,4.709090909090909,100.0,56.66233766233768
+brands,PK Sindhi-Baloch-Pashtun-ur,shape,4,51,12.171837708830548,crezora maxvora karachi jochiga texvida zahsala namkino baracti,,6.647058823529412,100.0,41.29806468041762
+brands,PK Sindhi-Baloch-Pashtun-ur,shape,5,62,14.797136038186158,mansurian moltyfoam hanimart designer peshawar radicaln muscular megatech,,8.564516129032258,40.32258064516129,45.94837062578997
+brands,PK Sindhi-Baloch-Pashtun-ur,shape,6,78,18.615751789976134,cresox jacket rotlux lenenz lintaz khyber khadim kavenx,,6.0,21.794871794871796,37.13827838827839
+brands,PK Sindhi-Baloch-Pashtun-ur,shape,7,52,12.410501193317423,william tallied cotton dipitt summit sixteen limaark lazzat,,6.4423076923076925,23.076923076923077,42.61474636474636
+dictionary,bn (romanised headwords),spelling,1,4518,55.87435072965619,intiphada inkilabi inkilab abirkhela amitomakebhalbasi ayurbedik desikamila asmanjominpharak,a ha i la al ba,6.101372288623285,58.1451969898185,44.25485347451764
+dictionary,bn (romanised headwords),spelling,2,3568,44.12564927034381,opobhronso obsoroprapto opurbo oghoromontro ontohsthoborno onutorongo obinossorotadarson orobindo,o on o or ho to,7.364630044843049,55.77354260089686,42.489552393409475
+dictionary,bn (romanised headwords),shape,1,4439,54.89735345040811,bhutani suborno sornali bidroho pobitro sultana basinda nirmoli,,6.953367875647668,99.90988961477811,46.809807553551266
+dictionary,bn (romanised headwords),shape,2,3647,45.10264654959189,bhairas moithun taiping guishap biubhol niutron lesbian bhuical,,6.300246778173841,4.990403071017274,39.41799155671557
+dictionary,de (everyday frequency list),spelling,1,1352,6.76,umgebung jung impfung young offnung empfehlung drohung erzeugung,ng g ung ng un nge,9.367603550295858,5.177514792899409,34.72232758560089
+dictionary,de (everyday frequency list),spelling,2,3642,18.21,queen open yen etappen impfen ofen durfen own,en n en ten gen ren,8.42064799560681,1.098297638660077,39.00646573377254
+dictionary,de (everyday frequency list),spelling,3,1659,8.295,schulischen schwabischen schulische schwedischen schwabische schottischen schwedische schwabisch,sc sch ch sc isc che,9.999397227245328,23.568414707655215,29.967117497531397
+dictionary,de (everyday frequency list),spelling,4,1408,7.04,bundeslandern bildende irgendetwas niederlanden widerstande dividende ende woanders,nd de nde and end d ,8.556818181818182,26.775568181818183,36.41382305160879
+dictionary,de (everyday frequency list),spelling,5,6136,30.68,astronomie columbia kathedrale gastronomie radikale cup palme coup,e s te l on a ,6.620110821382008,47.86505867014342,40.892359099693074
+dictionary,de (everyday frequency list),spelling,6,1647,8.235,opfer cooper quer oper europaer dorfer peer ziffer,r er er ter ner ern,7.331511839708561,2.4893746205221614,38.14944271335571
+dictionary,de (everyday frequency list),spelling,7,1446,7.23,offensichtliche nachtliche ersichtlich nachtlichen absichtlich offensichtlich ichs sichtlich,ic ich ch lic li cht,9.381051175656985,20.885200553250346,32.401055229761724
+dictionary,de (everyday frequency list),spelling,8,2710,13.55,cut out opt gibt okt gut obhut objekt,t  g rt rt ge st ,7.522878228782288,6.088560885608856,34.345584449715176
+dictionary,de (everyday frequency list),shape,1,9104,45.52,boston walder engeln corpus absurd runder rating london,,6.172671353251318,0.0,34.0492928278517
+dictionary,de (everyday frequency list),shape,2,746,3.73,partei studio puerto cabrio garcia pseudo bianca herbei,,5.5,100.0,49.516736614591835
+dictionary,de (everyday frequency list),shape,3,6935,34.675,umfangreich stadtgebiet geistlichen beantwortet fachbereich heimatstadt beobachtung bestandteil,,10.90483056957462,5.306416726748378,36.511847343199285
+dictionary,de (everyday frequency list),shape,4,3215,16.075,gewehre mehrere befehle erhohte hormone marlene amnesty etliche,,7.058786936236392,99.81337480559876,44.64523932953171
+dictionary,en (everyday frequency list),spelling,1,2589,12.945,nye joe vogue jae yee uae zoe queue,e le te ce re le,6.88991888760139,97.48937813827733,46.81918152659752
+dictionary,en (everyday frequency list),spelling,2,6936,34.68,altogether alphabet alberto albert hubert utah alberta ethanol,t r er l a nt ,6.3523644752018456,14.460784313725492,37.259354047848866
+dictionary,en (everyday frequency list),spelling,3,1631,8.155,judging viking jogging jumping owning joking occupying ewing,g ng ing ng in tin,7.985285101164929,1.655426118945432,33.21522804125502
+dictionary,en (everyday frequency list),spelling,4,1946,9.73,eyed weed wed naked jumped glued vowed judd,d ed ed ted te red,7.367934224049332,0.6166495375128468,38.80300440680708
+dictionary,en (everyday frequency list),spelling,5,3849,19.245,jews joys jobs nhs vhs jaws eps offs,s es es ts ts rs ,7.029098467134321,0.4936347103143674,34.4388920236543
+dictionary,en (everyday frequency list),spelling,6,1385,6.925,option adoption notion evolution onion eruption absorption isolation,on on ion io n tio,9.033212996389892,3.8267148014440435,43.24966980472396
+dictionary,en (everyday frequency list),spelling,7,1664,8.32,joy joey quietly judy kirby jewelry quay july,y ly ly ry ty ry,7.293269230769231,95.13221153846155,45.68624810175998
+dictionary,en (everyday frequency list),shape,1,2157,10.785,disparate mercenary longitude cartilage planetary telescope incapable signature,,8.995363931386185,98.74826147426981,45.487263024078864
+dictionary,en (everyday frequency list),shape,2,3805,19.025,production librarians disruption plantation foreigners conceptual foreground formations,,9.323521681997372,0.0,39.69275924105096
+dictionary,en (everyday frequency list),shape,3,4507,22.535,chains breach stuart scouts greats drying steals fluids,,5.491679609496339,4.015975149767029,28.661640974709535
+dictionary,en (everyday frequency list),shape,4,2924,14.62,burial taiwan ritual hailed memoir loaded reaper hiatus,,5.271545827633379,45.24623803009576,49.8484219269103
+dictionary,en (everyday frequency list),shape,5,996,4.98,bosnia pseudo studio scotia fiasco gloria sharia sergei,,5.364457831325301,100.0,50.083764127438826
+dictionary,en (everyday frequency list),shape,6,2945,14.725,bullying flooding flooring guessing speeches steering billions thirteen,,7.564006791171477,14.770797962648558,35.71000504871472
+dictionary,en (everyday frequency list),shape,7,2666,13.33,speakers blackout breakers playback quickest sneaking previews backyard,,6.86384096024006,5.85146286571643,37.0132251677638
+dictionary,es (everyday frequency list),spelling,1,1622,8.11,hijas joyas brujas hojas feas was uvas burbujas,as as s das tas ias,7.570283600493219,4.870530209617756,41.698920684740656
+dictionary,es (everyday frequency list),spelling,2,3789,18.945,ojo jugo oyo toledo yoo zoo yahoo who,o do do ado to ndo,7.382158880971232,94.87991554499868,47.49488752061991
+dictionary,es (everyday frequency list),spelling,3,1879,9.395,jugos ojos hijos feos osos flujos jos unos,os os s dos mos tos,8.129856306546035,4.310803618946248,42.17281809453803
+dictionary,es (everyday frequency list),spelling,4,4871,24.355,jefa oea fea fuga bea wea goza joya,a ia da ra ia da,6.938616300554301,80.55840689796756,47.30885383805729
+dictionary,es (everyday frequency list),spelling,5,1861,9.305,golpear hogar jaguar gozar far nuclear zar jugar,r ar ar er tar or ,7.314884470714669,25.73885008060183,41.68403265192626
+dictionary,es (everyday frequency list),spelling,6,1508,7.54,luces nubes jefes oyes yes necesites lunes jules,es es s nes les ne,8.879310344827585,7.294429708222812,42.994149245026925
+dictionary,es (everyday frequency list),spelling,7,2068,10.34,nixon gijon non jackson jon watson weon gibson,n on on an ion cio,8.077852998065763,5.996131528046422,43.92427400256789
+dictionary,es (everyday frequency list),spelling,8,2402,12.01,sucesivamente gerente fuertemente brevemente fuente excesivamente urgente gente,e te nte te nt en,7.985012489592006,80.59950041631974,44.87713516746019
+dictionary,es (everyday frequency list),shape,1,1248,6.24,agarren errores accesos acceder agarrar agarran anillos arrugas,,7.762820512820513,48.95833333333333,40.88924164097382
+dictionary,es (everyday frequency list),shape,2,4765,23.825,lares betis casan batir coros picar paper todas,,5.7750262329485835,5.141657922350472,40.420051966221955
+dictionary,es (everyday frequency list),shape,3,5610,28.05,pretendia rompiendo sarmiento nostalgia mercancia cansancio sintiendo planteado,,8.005704099821747,100.0,45.22763290878263
+dictionary,es (everyday frequency list),shape,4,5087,25.435,permanecer diferentes significan miserables modernidad preferidos desempenan dramaticas,,10.001572636131316,11.952034597994889,42.6846382966092
+dictionary,es (everyday frequency list),shape,5,3290,16.45,gaseosa cocaina canaria liberia caserio deseaba horacio nigeria,,5.840729483282675,98.90577507598785,55.87303122409506
+dictionary,fi (everyday frequency list),spelling,1,5771,28.855,runot uhattuna kaatunut puolustusvoimat vuokrat kertonut verrattuna verotulot,t at at tu u o ,7.0568359036562125,51.585513775775425,47.7359786341615
+dictionary,fi (everyday frequency list),spelling,2,2027,10.135,aan nykyaan nopeaan ryan ahvenanmaan myydaan dean ryhdytaan,an an aan n aa maa,8.073507646768624,8.63344844597928,46.99796841124598
+dictionary,fi (everyday frequency list),spelling,3,2880,14.4,yota irrota ota oudolta fakta odota yhta tvsta,ta ta sta a st ist,8.457986111111111,94.86111111111111,48.75972436695476
+dictionary,fi (everyday frequency list),spelling,4,1231,6.155,forssa chicagossa yossa eussa gpssa nhlssa ovessa isossa,sa sa ssa ss iss ass,8.79285134037368,93.98862713241267,46.11624594940973
+dictionary,fi (everyday frequency list),spelling,5,1572,7.86,ryhmiin brownin groupin robin yorkiin cupin niihin fordin,in in n iin ii kin,7.89821882951654,11.704834605597965,45.22607687698056
+dictionary,fi (everyday frequency list),spelling,6,2528,12.64,presidentiksi ehtisi rupesi digi vuotiaaksi ryhtyi upposi ovi,i si ti si ti ia ,7.552610759493671,89.95253164556962,49.52504451871908
+dictionary,fi (everyday frequency list),spelling,7,2219,11.095,ben even oven zen den golden when nelosen,en en n ne nen ine,9.138801261829652,6.354213609734114,46.61088285942137
+dictionary,fi (everyday frequency list),spelling,8,1772,8.86,olevilla alkupuolella alapuolella ylella billy alueilla leirilla olemalla,ll la lla la e le,7.8487584650112865,85.8352144469526,46.91110930325467
+dictionary,fi (everyday frequency list),shape,1,4119,20.595,paattajat rikokseen sovittiin havinneet liittyvan laaksonen kritiikin ennakkoon,,9.986161689730517,0.09711094925952901,44.356397079555904
+dictionary,fi (everyday frequency list),shape,2,2179,10.895,alakerrassa ylakerrassa itavallassa yrityksessa yrityksella yrittajaksi yrityksissa opetuksessa,,11.642037631941257,98.76089949518128,47.23192271884439
+dictionary,fi (everyday frequency list),shape,3,3035,15.175,nopean taysin hieman toinen tietyt taudin naytan muodot,,6.621416803953871,0.13179571663920922,50.37054945786412
+dictionary,fi (everyday frequency list),shape,4,3626,18.13,allergia leirissa ruudusta tyossani taloissa sateella syntymaa naamalla,,7.4564258135686705,100.0,47.86717442329687
+dictionary,fi (everyday frequency list),shape,5,2549,12.745,tasoa peria tieda muina sopia romeo paita muoto,,5.512750098077677,100.0,59.60216552115336
+dictionary,fi (everyday frequency list),shape,6,2676,13.38,slovenia tavoista puoleksi varoista hirveita koirista ohjuksia haluanko,,7.476083707025411,100.0,46.556145751773556
+dictionary,fi (everyday frequency list),shape,7,1816,9.08,turner bisnes nahnyt murhan philip howard hahmon litran,,5.659140969162996,8.259911894273127,34.26406529104767
+dictionary,fr (everyday frequency list),spelling,1,1029,5.145,mae make maximum mia mafia mika malo magic, m ma ma mo me mo,6.789115646258503,46.55004859086492,43.332402938816934
+dictionary,fr (everyday frequency list),spelling,2,2731,13.655,jambes wes yes jupes axes eyes occupes tubes,es es s res tes les,7.686561699011351,1.4646649578908826,40.68313724804021
+dictionary,fr (everyday frequency list),spelling,3,887,4.435,gothique ludique nique tunique unique lyrique olympique elastique,ue qu que ue iqu iq,8.67305524239008,57.83540022547914,51.48630093628104
+dictionary,fr (everyday frequency list),spelling,4,2313,11.565,occupent kent augmentant tapent ent affrontement fixent tombent,nt nt ent t en men,8.930393428447903,11.846087332468654,37.759669189710586
+dictionary,fr (everyday frequency list),spelling,5,8303,41.515,jambe jake luxe zimbabwe joke joe nike cube,e te le re ne  c,6.776707214259906,61.47175719619414,44.855057530171415
+dictionary,fr (everyday frequency list),spelling,6,2077,10.385,lucifer operer joker uber noyer number hyper occuper,r er er ier ter ur ,7.2898411169956665,16.032739528165624,42.75525536358469
+dictionary,fr (everyday frequency list),spelling,7,1484,7.42,isolation option eruption notion objection oxydation union education,on ion io on tio n ,9.446765498652292,5.727762803234501,43.16134270262619
+dictionary,fr (everyday frequency list),spelling,8,1176,5.88,decide decida drh delta decidee dea dead dioxyde, d de de de dec di,7.056972789115647,51.955782312925166,43.9391527784385
+dictionary,fr (everyday frequency list),shape,1,2312,11.56,soucis saisit rafael foules soupir serein degout couper,,5.348615916955017,0.0,46.979492777503154
+dictionary,fr (everyday frequency list),shape,2,2265,11.325,randonnees mensuelles maitresses connectees consacrees bataillons prisonnier ressources,,9.163796909492273,0.0,39.43593633551191
+dictionary,fr (everyday frequency list),shape,3,3111,15.555,suivirent syndicaux chimiques retrouvez boulevard revisions invasions decouvrit,,8.128576020572163,31.468981035036965,45.45296180301002
+dictionary,fr (everyday frequency list),shape,4,956,4.78,choisi faudra gloria plaira sergio cardio sophia fiasco,,5.5177824267782425,100.0,49.691645232963225
+dictionary,fr (everyday frequency list),shape,5,3160,15.8,belges tenant danser achats facons rendus genres parfum,,5.94620253164557,5.60126582278481,31.39770444042596
+dictionary,fr (everyday frequency list),shape,6,3806,19.03,desesperes interactif solidement hostilites absolument mobilisent madagascar parametres,,9.896741986337362,24.619022595901207,41.43057070694547
+dictionary,fr (everyday frequency list),shape,7,2762,13.81,suture parure dirige hesite capote future cumule police,,6.111151339608979,100.0,52.39478680463474
+dictionary,fr (everyday frequency list),shape,8,1628,8.14,reportee biomasse noisette delaisse corrigee marraine saucisse sonnerie,,8.004914004914005,100.0,47.41706333283873
+dictionary,gu (romanised headwords),spelling,1,531,9.007633587786259,uto oho olo umbro ordo uco ojho eskimo,o ro do ro do lo,5.947269303201507,92.8436911487759,46.07215446198497
+dictionary,gu (romanised headwords),spelling,2,585,9.923664122137405,anjuman umeran eran relvestesan imtihan uddipan udyan heran,an n an ran han ang,6.9743589743589745,16.58119658119658,37.91818391931514
+dictionary,gu (romanised headwords),spelling,3,403,6.836301950805767,saiv seb sap sac sep sahmrg sej sajh, s sa sa sar sam am,6.369727047146402,45.16129032258064,40.52128465395064
+dictionary,gu (romanised headwords),spelling,4,709,12.027141645462256,udu urdu ujlu ultu eru etlu holu ucu,u lu lu ru hu ru ,6.100141043723554,87.02397743300423,44.61109575915018
+dictionary,gu (romanised headwords),spelling,5,1925,32.65479219677693,mutraslaka puratatvasastra prathmiksala ativalya svacalitganakyantra prayogsala asprsyata pavitratma,a t l al as s ,6.474285714285714,33.55844155844156,40.389210895654145
+dictionary,gu (romanised headwords),spelling,6,458,7.7692960135708224,umedvar yar ujjar usar luhar umar uccar hullar,r ar ar har kar dar,6.563318777292577,2.4017467248908297,37.608930299657246
+dictionary,gu (romanised headwords),spelling,7,404,6.853265479219678,hervu udvu ukelvu olvu hovu levu unghvu hicvu,vu vu u rvu rv arv,6.3316831683168315,100.0,40.165452671640786
+dictionary,gu (romanised headwords),spelling,8,880,14.927905004240882,eki elci yuvti esi idli reti resmi yogi,i ri ri ni ti hi ,6.2875,93.18181818181817,43.910544947476765
+dictionary,gu (romanised headwords),shape,1,2286,38.778625954198475,tirpai sarnai mansai mithai cugtai pandya pandyo pautri,,5.403762029746281,99.86876640419948,47.81574493844835
+dictionary,gu (romanised headwords),shape,2,2162,36.67514843087362,bhugol sangit mashur ringan salant machan madhur stesan,,5.407493061979649,4.162812210915819,36.14115751141653
+dictionary,gu (romanised headwords),shape,3,1447,24.546225614927906,vancukvelu gulabjambu kuvarpathu bhadkijavu chatrivaju mohanvastu dadhikarvu kabarcitru,,9.430545957152729,61.99032480995162,39.39465392979764
+dictionary,he (romanised headwords),spelling,1,1108,8.332706625554636,febr zhr zmr wrr zkr dbr ezor ltr,r er er ar ar ir ,5.973826714801444,2.436823104693141,38.4994568734831
+dictionary,he (romanised headwords),spelling,2,2176,16.364593517334736,zaazua optzia zia zea zroa ofa gufa zuza,a ra ya ra ya na ,6.239430147058823,94.11764705882352,48.68514553257201
+dictionary,he (romanised headwords),spelling,3,1670,12.559223885086862,joynt volt flirtet rfuot tnuot itonut ugot emunot,t ut ut et ot ot,7.076047904191617,2.2754491017964074,39.295821614051256
+dictionary,he (romanised headwords),spelling,4,3400,25.569677370835528,obsesivi zesinitbishvili oneshkibutsi aptshi vhiketi tinokshenishba efeski efektivi,i s sh v d sh ,6.323529411764706,39.5,39.81782503057658
+dictionary,he (romanised headwords),spelling,5,1824,13.717379860118823,khakh lfikhakh hukhakh mgukhakh khayenetzakh pirkhakh khasakh skhakh,kh ak akh kha ha kh ,7.564144736842105,26.864035087719294,34.81604554356153
+dictionary,he (romanised headwords),spelling,6,859,6.460103782808152,intelektual elil leil qtl igul zvul ful alel,l el el al al il,5.941792782305006,11.40861466821886,39.53262621481481
+dictionary,he (romanised headwords),spelling,7,1153,8.671128826050989,imm izm qdm qodm izim edimzommim edim zuzim,m im im am am em ,7.103209019947962,2.2549869904596704,40.43909630937616
+dictionary,he (romanised headwords),spelling,8,1107,8.325186132210273,zmn ibn jin zqn zun ifnun firgun idkun,n an an on on en ,6.472448057813912,5.149051490514905,40.06400568374609
+dictionary,he (romanised headwords),shape,1,4018,30.217342257652103,alarba irbira indigo albani ensofi almoni atsuma ytsira,,6.553509208561473,100.0,47.62302796884409
+dictionary,he (romanised headwords),shape,2,9279,69.7826577423479,tivekh tavech kimron sakhal tevakh himkim zragim kadosh,,6.621079857743291,1.1746955490893416,37.363045699095395
+dictionary,hi (romanised headwords),spelling,1,2569,9.021949078138718,pop pej poh pec pey pahleap paitrk papi, p pa pa par pr pr,7.354612689762553,62.9817049435578,42.11708488802791
+dictionary,hi (romanised headwords),spelling,2,2305,8.094820017559263,berh bord bugz bej bahubhuj bec behos bolu, b ba ba bh bh bha,6.813882863340564,69.06724511930585,43.18762087134618
+dictionary,hi (romanised headwords),spelling,3,7636,26.816505706760317,antahsravi antarrastriyavidhi adhikaritantra apeksiktasiddhant anuraghinta ardhsaptahik gantantravadi tantrasiddhant, a ta ya v as ra,7.148899947616553,47.83918281822944,43.67709918572238
+dictionary,hi (romanised headwords),spelling,4,2626,9.222124670763828,sapmukt savgrh sazis sapeks sahtut saphed sap sajiv, s sa sa sam sar san,7.036557501904037,53.960396039603964,41.77144257768121
+dictionary,hi (romanised headwords),spelling,5,4143,14.549604916593504,karxana karhna kanghikarna kalpanakarna kabina kahna kabulicana kapna,ka na k na  ka kar,7.111030654115376,72.00096548394883,41.918663175413904
+dictionary,hi (romanised headwords),spelling,6,2134,7.494293239683933,manjul manhus mazid majma mazlum mahrum maigma mazbut, m ma ma man mar mu,7.1986879100281165,58.01312089971884,43.217812107230735
+dictionary,hi (romanised headwords),spelling,7,7062,24.80070237050044,gile churaogi lephtinent dogune chanengi chutegi agekuapichekhai uncai, c e  j la gi gi ,6.828802039082413,87.66638346077599,46.876128584839925
+dictionary,hi (romanised headwords),shape,1,17949,63.034240561896404,karaungi karaunga uksaungi kavyitri cudvaegi adhyakso milvaogi marvaogi,,7.2893197392612405,99.89971586160789,47.57871034536369
+dictionary,hi (romanised headwords),shape,2,10526,36.965759438103596,kharab parjan svajan kancan milkar xargos dilkas mumtaz,,6.638704161124834,7.229716891506745,37.421734317569864
+dictionary,it (everyday frequency list),spelling,1,5999,29.995,zoe bye joe bue eye jake ovunque blue,e re re te te ne ,8.073678946491082,89.16486081013502,45.208998320975965
+dictionary,it (everyday frequency list),spelling,2,4353,21.765,buddha haha hahaha nba qua equa uefa bimba,a ta ta ia ra ata,7.318171376062486,93.49873650356076,46.06179504697768
+dictionary,it (everyday frequency list),spelling,3,3990,19.95,nubi lui wiki bui huawei ebbi kai lupi,i ti ti ni li ni,7.644862155388471,93.40852130325814,45.68707450468839
+dictionary,it (everyday frequency list),spelling,4,5658,28.29,zoo yahoo who quo ugo hugo equo bimbo,o to to no no ato,7.589077412513255,90.03181336161188,44.881552797777616
+dictionary,it (everyday frequency list),shape,1,3032,15.16,serieta causata duemila societa riunita siriani casuali causato,,5.917546174142481,99.83509234828496,55.04618723038908
+dictionary,it (everyday frequency list),shape,2,3318,16.59,cortona salento salendo pretesa miranda islanda ingenti gradito,,6.664858348402652,100.0,42.790610618368305
+dictionary,it (everyday frequency list),shape,3,1750,8.75,flores marcos hector albert gordon system donald castel,,5.191428571428571,0.0,35.157433518862085
+dictionary,it (everyday frequency list),shape,4,2120,10.6,presentiamo consiglieri linguistica scientifici portafoglio cambiamento sconosciuta consigliano,,10.419811320754716,99.95283018867924,45.93161016055716
+dictionary,it (everyday frequency list),shape,5,3562,17.81,raffaella gabriella giubbotto pressioni passeggio diagramma biglietto biglietti,,8.595451993262213,99.91577765300393,42.71359551609412
+dictionary,it (everyday frequency list),shape,6,2764,13.82,divertito normativo mancavano parlavano difensivo valentina venditori investiti,,9.849131693198263,100.0,45.544945836431225
+dictionary,it (everyday frequency list),shape,7,1218,6.09,liquori seguiva divieti perizia suonava liquida quesiti saviano,,6.876847290640394,99.91789819376025,54.190515286574396
+dictionary,it (everyday frequency list),shape,8,2236,11.18,plotone musiche precoce spedire spirale tramite sentire perdere,,7.283094812164579,100.0,42.992448443029836
+dictionary,ja (romanised headwords),spelling,1,8968,14.169023430711137,lox aoi api iffi afi edi egi oipi,i ai ki ai ki ri ,7.353590544157003,99.74353256021409,55.33033457158329
+dictionary,ja (romanised headwords),spelling,2,9014,14.241701293981956,zessuru iedesuru jogesuru ressuru uruou eguru uru nessuru,ru ru uru sur ur u ,9.648213889505215,99.8890614599512,50.445048093942724
+dictionary,ja (romanised headwords),spelling,3,8934,14.115305010032705,takamagahara takamanohara aromadifyuza maruhadaka aza muyamiyatara aratama aratamano,a ma ra ar am ta,7.521938661293933,99.30602193866129,53.217467306450864
+dictionary,ja (romanised headwords),spelling,4,8576,13.549681639359802,shiropotchi shimauchi shitchi shiroguchi botchimeshi shiuchi shinchi shichi,hi shi sh hi chi ch,9.079057835820896,92.36240671641791,45.49851785097889
+dictionary,ja (romanised headwords),spelling,5,5922,9.356484919343371,ozutsu unpitsu oiutsu ippozutsu outsu zutsu upotsu tsutsuizutsu,ts tsu su su ats its,9.285714285714286,94.08983451536643,46.30712879190377
+dictionary,ja (romanised headwords),spelling,6,6816,10.76896339247626,anzenpin unn jankenpon ginzan zun opun zanzon zenwan,n an en en an in ,7.365023474178404,12.720070422535212,43.57125603744662
+dictionary,ja (romanised headwords),spelling,7,8725,13.785094718215284,ouo zoo odio ezo aouo pogo uzo pao,o to to ko ko yo ,7.46785100286533,99.06017191977078,51.97412956131231
+dictionary,ja (romanised headwords),spelling,8,6338,10.013745595879481,gokuaku gyakuzoku gakuboku zokuaku byakuroku zokuryukekkaku gedokuyaku rokkaku,ku ku aku ak oku ok,8.618649416219627,93.84663931839697,50.970826477255706
+dictionary,ja (romanised headwords),shape,1,6053,9.563458834310271,nijihoteishiki rigakuryohoshi sukurukaunsera kuroerihakucho tanjobiomedeto kubunkyusekiho genzainotokoro kotoamatsukami,,13.2587146869321,95.83677515281678,48.95222717914968
+dictionary,ja (romanised headwords),shape,2,8535,13.484903543835811,kaishosuru kaishusuru gyakusetsu kyozonsuru kaisansuru kaikinsuru tachikaeru kaikinetsu,,9.43784417106034,100.0,48.8099507405307
+dictionary,ja (romanised headwords),shape,3,8095,12.789723982114927,usura ireba esupi emuti usubi asebi amida egoma,,5.899444101297097,99.8023471278567,59.826539015853406
+dictionary,ja (romanised headwords),shape,4,10274,16.232442766182675,bonjiri fukachi tsuguko kandora shigeka tsukumi gokochi kokochi,,7.743138018298618,100.0,44.999815981176695
+dictionary,ja (romanised headwords),shape,5,7066,11.163951779817673,aradatsu uchifuru ichisuru uchidasu ashihire ashiginu amagatsu engurafu,,8.564534390036796,100.0,49.14960562285782
+dictionary,ja (romanised headwords),shape,6,6968,11.00911633197984,bakuten sojinin bokusen sokumen kitosan kadigan fukugan kosokin,,7.395952927669345,0.0,42.81656083105567
+dictionary,ja (romanised headwords),shape,7,10355,16.36041900368129,byakugo nikurui kinuito jugotai bakusei kakugyo baikaho paizuri,,6.608981168517625,100.0,56.549170664090994
+dictionary,ja (romanised headwords),shape,8,5947,9.395983758077513,marukkiri kekkafuza rebarejji makasatta sukuwatto buttakuri onnadenka konnuzuwa,,9.138557255759206,95.2076677316294,46.00064698443515
+dictionary,kn (romanised headwords),spelling,1,327,15.006883891693438,artili iti ucci tili aiti oti ili gili,i di ti ti ri li ,5.743119266055046,98.77675840978594,47.39023039481754
+dictionary,kn (romanised headwords),spelling,2,926,42.49655805415328,ganakayantra apaharana svatantra phalitamsa kramena vaiyakarana yajnopavita grdhra,a na ra na ra ta ,6.457883369330453,97.73218142548596,47.4294232285593
+dictionary,kn (romanised headwords),spelling,3,353,16.20009178522258,oje ojje emme icche domme onte dose ucce,e le le ne ne ge ,5.951841359773371,98.30028328611898,48.16367846821104
+dictionary,kn (romanised headwords),spelling,4,573,26.2964662689307,ujju iju jompu cipu juju jogu geluvu ingu,u lu su lu su ru ,5.928446771378709,99.12739965095986,49.15037648021941
+dictionary,kn (romanised headwords),shape,1,329,15.098669114272601,naisargika dhanyavada angadikara ankaganita ankaganaka ankanakara amlajanaka ankatanka,,9.683890577507599,100.0,48.860109832754205
+dictionary,kn (romanised headwords),shape,2,537,24.644332262505735,tangi graha nasta linga tanda puspa sisna sneha,,5.973929236499069,100.0,40.49074813041293
+dictionary,kn (romanised headwords),shape,3,919,42.1753097751262,hatye baigu haudu pyade neyge railu madya sasya,,4.936887921653971,100.0,54.39556453702264
+dictionary,kn (romanised headwords),shape,4,36,1.6521340064249657,epril agast leptan septem disem punah eroplen pailvan,,5.777777777777778,0.0,40.08197049863716
+dictionary,kn (romanised headwords),shape,5,358,16.42955484167049,bimmage cittane sarassu bettale ombattu madattu ippattu hunnime,,6.192737430167598,100.0,42.821823582996764
+dictionary,ml (romanised headwords),spelling,1,1362,14.140365448504983,ekuka ukkuka tekuka ekkuka orkkuka okkuka mokuka elkkuka,ka uk uka ka a kuk,9.09691629955947,97.65051395007343,47.5640112388537
+dictionary,ml (romanised headwords),spelling,2,2622,27.221760797342192,gajam udajam rogam dimbam jadam yogam bimbam udyogam,am m am nam ram ana,8.481693363844393,1.5636918382913807,41.59358032376555
+dictionary,ml (romanised headwords),spelling,3,2101,21.812707641196013,balahinata jalyata matalanaranna jja unnatatala durbalata katalccena salinata,a ta l al al na ,7.049500237981913,76.20180866254165,45.96390128139163
+dictionary,ml (romanised headwords),spelling,4,1681,17.452242524916944,jju rju ophu enrolsu imeju ijju redu osu,u tu tu ku pu ru ,7.145746579417014,96.90660321237358,45.89767505049025
+dictionary,ml (romanised headwords),spelling,5,1246,12.936046511627907,yogi jodi redi gedi osi ossi rsi jadji,i ti ti ri li li,6.996789727126806,96.62921348314607,45.77816356106886
+dictionary,ml (romanised headwords),spelling,6,620,6.43687707641196,oksijan lon hedphon rabban haidrajan rajan bilyan sudran,n an an yan tan kan,7.445161290322581,2.741935483870968,41.50548594879715
+dictionary,ml (romanised headwords),shape,1,3200,33.222591362126245,vevikkuka tirakkuka lalikkuka tikakkuka curukkuka onnikkuka potikkuka catakkuka,,9.4034375,94.375,43.01267150086326
+dictionary,ml (romanised headwords),shape,2,3839,39.85672757475083,anantam utsaham aghatam ancanam asramam adhipan adarsam onpatam,,7.669445168012503,7.684292784579318,40.64864533313348
+dictionary,ml (romanised headwords),shape,3,2593,26.920681063122924,samosa tabala mahima natana pitali balisa sinima malumi,,5.881989973004242,96.68337832626301,52.69841655109685
+dictionary,mr (romanised headwords),spelling,1,272,5.771270952684065,mauj mag mau map mej maph maj majbut, m ma ma man mu mat,5.897058823529412,55.51470588235294,42.01842479416009
+dictionary,mr (romanised headwords),spelling,2,444,9.420751113940165,sahsa sau sap saheb saph sausay saiv samosa, s sa sa sam sar san,6.52027027027027,52.25225225225225,41.76679606826666
+dictionary,mr (romanised headwords),spelling,3,422,8.953957139826013,kalokh kalokhe kunku kac kaph koy kulup kop, k ka ka kh kh kar,6.144549763033176,58.29383886255924,40.53462302573677
+dictionary,mr (romanised headwords),spelling,4,601,12.751962656482071,une hone ugne yene utne otne lutne okne,ne ne e vne vn avn,6.37936772046589,99.50083194675541,41.47932996934661
+dictionary,mr (romanised headwords),spelling,5,1550,32.88775726713346,prayascitta prayatna raktavahinya yauvanpitika vruttapatra viksiptapana aitihasikta netrutva,a ta p ya va na,6.155483870967742,49.03225806451613,42.70759393463378
+dictionary,mr (romanised headwords),spelling,6,623,13.218756630596223,daphanvidhi dajhan dhanda uddan dhanvan dhandali dhvanipradusan dadpan, d n da an an dh,6.451043338683788,40.77046548956662,39.597337088367205
+dictionary,mr (romanised headwords),spelling,7,316,6.70485890091237,gairsoy gahu gay garmi gogalgay gappa gauvdhe gale,ga g ga nga ng gh,6.496835443037975,57.59493670886076,40.31837975667089
+dictionary,mr (romanised headwords),spelling,8,485,10.29068533842563,ucki eki loti lokokti upyogi roti hoti unci,i ti ti ri ri ni ,5.995876288659794,95.87628865979381,45.88987587441196
+dictionary,mr (romanised headwords),shape,1,1548,32.845321451304905,olakh ekvis ispik adnav adhik upvas avkas ajkal,,5.395348837209302,0.0,37.4303504778311
+dictionary,mr (romanised headwords),shape,2,946,20.07214088690855,sarvaname kulavadhu prakasanu pohocavne upaskarne manobhave ghadavane tharavane,,9.187103594080337,78.22410147991543,41.29715233052816
+dictionary,mr (romanised headwords),shape,3,221,4.689157649055803,pullinga prasanna menbatti sarhadda sampanna trepanna nispatti sampatti,,7.266968325791855,67.87330316742081,38.781484832855604
+dictionary,mr (romanised headwords),shape,4,1998,42.393380012730745,matsya mithya rundya maitri lambya drusya stutya pedhya,,5.404404404404405,100.0,46.19182674738231
+dictionary,nb (everyday frequency list),spelling,1,2868,14.34,eier duer acer naer uvaer javier jer nivaer,r er er ter ger rer,7.785913528591353,1.708507670850767,36.598455350442954
+dictionary,nb (everyday frequency list),spelling,2,2981,14.905,cut exit egypt ugift effect nivaet wait jet,t et et rt tt rt,7.467292854746729,1.6101979201610197,33.117159585248764
+dictionary,nb (everyday frequency list),spelling,3,4456,22.28,eye jackie que coffee juice zoe cafe eie,e ne ne te ene re ,7.4073159784560145,95.26481149012568,42.949083193837886
+dictionary,nb (everyday frequency list),spelling,4,7021,35.105,columbia augsburg carolina juda ciao wwf ukraina nokia,s g a ng l d ,6.674690215069078,24.341261928500213,35.592776845111175
+dictionary,nb (everyday frequency list),spelling,5,2674,13.37,juryen jomfruen naboen noen ironien duoen queen wien,n en en ten sen on ,8.025056095736725,1.5332834704562455,36.500129657969396
+dictionary,nb (everyday frequency list),shape,1,2915,14.575,hovedtrener utenforskap avgjorelser infeksjoner intensjonen elektronisk institusjon resepsjonen,,11.760205831903946,13.379073756432247,36.5709317962848
+dictionary,nb (everyday frequency list),shape,2,4340,21.7,hamlet giften german hesten finans soldat logner import,,5.960829493087558,0.5529953917050692,32.74716387043576
+dictionary,nb (everyday frequency list),shape,3,1912,9.56,byraet byasen repeat sirius logoen fabian heimen mailen,,5.559623430962343,50.36610878661087,52.618494795534545
+dictionary,nb (everyday frequency list),shape,4,1196,5.98,spania lisboa serbia borneo bosnia sophia nordea sergio,,5.474916387959866,100.0,47.24650164031435
+dictionary,nb (everyday frequency list),shape,5,3223,16.115,premiss trigger brettet grillet slippes sperrer tilgitt nattens,,7.208501396214706,9.556313993174061,31.39102563241564
+dictionary,nb (everyday frequency list),shape,6,3202,16.01,prisene saftige siterte omtalte forente brutale soteste ringebu,,7.666146158650843,100.0,41.222022130829124
+dictionary,nb (everyday frequency list),shape,7,3212,16.06,jukset vigdis solvet virker tenker brukes riktig jenter,,6.478829389788294,0.28019925280199254,32.24142105991421
+dictionary,nl (everyday frequency list),spelling,1,1383,6.915,feng oefening neiging zing aflossing afzetting navolging eng,ng in ing g ng nge,8.789587852494577,6.579898770788143,36.05423657292995
+dictionary,nl (everyday frequency list),spelling,2,3410,17.05,effe eye que nice ietsje enrique joyce filmpje,e de ie ie te de,7.595307917888563,93.98826979472142,46.31285910912511
+dictionary,nl (everyday frequency list),spelling,3,3372,16.86,zen yen zgn zyn jen filosofen kozen zoen,en n en ten den ren,8.059311981020166,0.9489916963226572,39.38203697781182
+dictionary,nl (everyday frequency list),spelling,4,1798,8.99,excuus exodus ios jus focus zeus zus jobs,s es es rs rs ers,7.013904338153504,2.2246941045606228,36.12656645847119
+dictionary,nl (everyday frequency list),spelling,5,1226,6.13,flyer flower zwoer koffer turner power officer koerier,r er er ter der ar ,7.045676998368679,2.7732463295269167,40.43348090404515
+dictionary,nl (everyday frequency list),spelling,6,2003,10.015,nut fout zult nipt absoluut kut zet eat,t st nt st rt et ,6.941587618572142,1.6974538192710935,34.54986683799811
+dictionary,nl (everyday frequency list),spelling,7,5692,28.46,donald roosendaal raadslid godsnaam tsjaad krijgsraad mcdonald ronald,d l k a el el ,7.077652846099789,22.01335207308503,39.83656146620937
+dictionary,nl (everyday frequency list),spelling,8,1116,5.58,verwerven verlof verf very verven verworven vernam verwerpt,ve ver ve v er ove,9.091397849462366,17.65232974910394,38.04462913455598
+dictionary,nl (everyday frequency list),shape,1,3596,17.98,bediende proteine pandemie reductie benoemde dementie mysterie mondiale,,7.477196885428254,99.80533926585095,47.03102298764145
+dictionary,nl (everyday frequency list),shape,2,6625,33.125,rating rudolf edmund campus ronald intern donder carmen,,5.301433962264151,0.19622641509433963,35.824857741838876
+dictionary,nl (everyday frequency list),shape,3,4547,22.735,oisterwijk hergebruik voldoening verdienden verkiezing brievenbus miljardair bloemetjes,,9.811084231361336,3.628766219485375,37.02516488910794
+dictionary,nl (everyday frequency list),shape,4,1003,5.015,studio marcia mierlo stereo bilbao sergio gambia hierna,,5.443668993020937,100.0,50.22652295084997
+dictionary,nl (everyday frequency list),shape,5,4229,21.145,ongestoord haaglanden huisnummer daartussen correcties getraceerd hooglanden paspoorten,,9.159612201466068,2.7429652400094584,39.80376691770433
+dictionary,pa (romanised headwords),spelling,1,735,9.436384645012197,seu sem sago saiv sag sagird safa sapp, s sa sa su su sat,5.900680272108843,54.5578231292517,43.06548591242469
+dictionary,pa (romanised headwords),spelling,2,688,8.832969572474001,kuk kih kiu korh ketu kaza kaju kafi, k ka ka kh kh kar,5.943313953488372,59.30232558139535,40.832536801244046
+dictionary,pa (romanised headwords),spelling,3,1977,25.381948902298113,mustati amatiliara paroltariditanasahi pilitatihri mustatil bikramajit trai mihrabani,ta p m i ma ba,5.768841679312089,59.12999494183106,42.56083048691467
+dictionary,pa (romanised headwords),spelling,4,1620,20.79856207472076,lihaz lulha jillha jhalla langha ulanbha jula jhalle,ha la l g j la,5.730864197530864,66.60493827160494,41.56806653565912
+dictionary,pa (romanised headwords),spelling,5,799,10.258056233149313,anna nanna xana namuna nana niberna ana nacorna,na na ana a  n na,6.354192740926158,83.85481852315394,43.611542060890514
+dictionary,pa (romanised headwords),spelling,6,757,9.71883425343433,yan geyan aiyan jumeyan roiyan jogeyan qafiliyan mihniyan,an n an ya iya yan,6.883751651254954,9.247027741083222,45.57577091923194
+dictionary,pa (romanised headwords),spelling,7,733,9.410707407882912,dadur dadh dubbda dadhe dadha dhundda dhidda dafa, d da da dh dh da ,6.060027285129604,63.02864938608458,40.73860683046607
+dictionary,pa (romanised headwords),spelling,8,480,6.162536911028373,vag vava vafa vago vajo visva vaj vajud,va v va ava av var,6.022916666666666,58.75,43.16066803566804
+dictionary,pa (romanised headwords),shape,1,2382,30.581589420978304,gana gali badi bihi soma nama beri cini,,5.122586062132662,99.95801847187238,50.65246291631682
+dictionary,pa (romanised headwords),shape,2,1542,19.79714982667865,phussa ghummi ghotta chatti thalla thadda ghummo chaddi,,6.367055771725032,68.09338521400778,37.168598622878775
+dictionary,pa (romanised headwords),shape,3,2683,34.44601360893568,athah insaf angan andar afsar anath ambar ungal,,5.464405516213194,5.255311218784942,38.16055233125677
+dictionary,pa (romanised headwords),shape,4,1182,15.17524714340737,chalkogia sikhaundi sikhaunda ghalvauna ghirvauna chalkania chalkauna chalkadia,,8.506768189509307,81.97969543147208,42.978882938867066
+dictionary,pl (everyday frequency list),spelling,1,1163,5.815,chcacych och chorych ubogich edukacyjnych church ich glupich,ch h ch ych yc ach,8.773860705073087,17.368873602751506,33.829692157878846
+dictionary,pl (everyday frequency list),spelling,2,8171,40.855,odczuwa samobojstwa urlopu dopuszczalne dalsza lotnictwa ludobojstwa bronislawa, z za w al cz a ,7.219801737853384,61.497980663321506,40.97557899329048
+dictionary,pl (everyday frequency list),spelling,3,3095,15.475,niewatpliwie bezwzglednie smiertelnie brednie niewielkie niezmiernie usuniete barcelonie,ie ie nie e ni wie,8.493699515347334,77.05977382875606,48.54249727178325
+dictionary,pl (everyday frequency list),spelling,4,4885,24.425,gatunku its klimatu faktu jogurt indeks aktu aids, k t ko ra cj re,6.836438075742068,65.38382804503581,41.41758194475095
+dictionary,pl (everyday frequency list),spelling,5,2686,13.43,pps pks pzpn pwn puk pdf pkb pkp, p po po pr pr prz,8.212211466865227,61.69024571854058,38.92883265999862
+dictionary,pl (everyday frequency list),shape,1,2493,12.465,bezposrednie kilkukrotnie perfekcyjnie kilkakrotnie dolnoslaskie czestochowie rownoczesnie rzeczywiscie,,11.558363417569193,60.088247091857205,43.1144394637873
+dictionary,pl (everyday frequency list),shape,2,2739,13.695,uslysze lekarzy zabawne podatku agresje wyznaje meczace powazne,,7.243519532676159,99.26980649872216,44.33335203598073
+dictionary,pl (everyday frequency list),shape,3,3413,17.065,naszych zadnych dmitrij greckim projekt styczen rynkach tlumacz,,7.558159976560211,4.277761500146498,31.67604671267139
+dictionary,pl (everyday frequency list),shape,4,537,2.685,plynnie poddane oddechu obronne poddany hillary terroru college,,6.88268156424581,65.17690875232775,43.625717599181286
+dictionary,pl (everyday frequency list),shape,5,2345,11.725,sobota mowila tenisa gotowi lewego litera romana robilo,,6.309594882729211,100.0,49.62232354236619
+dictionary,pl (everyday frequency list),shape,6,3052,15.26,latac miles games podal nalot mason tylem rabat,,5.841087811271297,0.0,38.74906384572178
+dictionary,pl (everyday frequency list),shape,7,2202,11.01,odwage utraty odnowy ubrane islamu abysmy ogolny istoty,,6.352861035422343,99.27338782924615,48.306994625114505
+dictionary,pl (everyday frequency list),shape,8,3219,16.095,szampana dlaczego poprawki slowacji zgadzaja rzeczami spotkali zmarlego,,8.132960546753651,100.0,40.333317488489904
+dictionary,pt (everyday frequency list),spelling,1,9449,47.245,juiza organismo grupo cranio golfo nilo claudio louisiana,a o do ao ao do,7.074187744734893,85.19420044449149,47.792017823899506
+dictionary,pt (everyday frequency list),spelling,2,6237,31.185,regularmente cearense consideravelmente verdadeiramente tentarem greene entenderem sinceramente,e r te en m nt,7.5661375661375665,51.0662177328844,43.653443590135446
+dictionary,pt (everyday frequency list),spelling,3,4314,21.57,jobs jus ups zeus https hqs nus keys,s os os as as es ,7.913305516921651,1.692165044042652,41.923454901702875
+dictionary,pt (everyday frequency list),shape,1,8417,42.085,aplicar urbanos october imensos alertar escuros abertos atrasos,,7.299275276226684,4.47903053344422,40.47097202460298
+dictionary,pt (everyday frequency list),shape,2,1463,7.315,impasse hillary recorre derrame parasse pudesse camille falasse,,7.762816131237184,55.43403964456596,41.4982077862541
+dictionary,pt (everyday frequency list),shape,3,10120,50.6,perdoado falencia reunindo porcaria maranhao bancaria banheira rondonia,,7.448320158102767,100.0,49.738640218703
+dictionary,si (romanised headwords),spelling,1,339,33.43195266272189,juni kinu pumci kurundu budu munubura apirisidu pni,u i ra da ta na ,5.032448377581121,87.61061946902655,46.89153439153439
+dictionary,si (romanised headwords),spelling,2,84,8.284023668639053,iya yoniya udkkiya prthiwiya kriya pocciya goniya nariya,iy iya ya ya liy riy,6.690476190476191,94.04761904761905,66.0518449804164
+dictionary,si (romanised headwords),spelling,3,75,7.396449704142012,yela ela oyala kulala kalla lla gla pallala,la la ala al lla ll,6.04,97.33333333333334,48.857383357383355
+dictionary,si (romanised headwords),spelling,4,144,14.201183431952662,jiwaya carmaya wyaghraya lokaya laya janelaya gtaya premaya,aya ay ya ya ray lay,7.194444444444445,96.52777777777779,63.11046977713644
+dictionary,si (romanised headwords),spelling,5,144,14.201183431952662,trsnawa osawanawa iranawa puccanawa neranawa monawa kiranawa helanawa,awa naw aw wa na wa,8.458333333333334,100.0,49.6295650722734
+dictionary,si (romanised headwords),spelling,6,75,7.396449704142012,mamama mama madhyama lma idama yama kma hma,ma ma ama am ma m,5.8933333333333335,92.0,47.134391534391526
+dictionary,si (romanised headwords),spelling,7,75,7.396449704142012,joduwa oluwa eluwa toduwa ruwa oppuwa tuwakkuwa kuduwa,uwa uw wa wa tuw ruw,6.92,96.0,48.09547859547859
+dictionary,si (romanised headwords),spelling,8,78,7.6923076923076925,ahasa nidahasa dahasa saha rsa prabhasamslesanaya swasa adahasa,sa sa ha ha ah aha,5.4743589743589745,92.3076923076923,45.55657305657304
+dictionary,si (romanised headwords),shape,1,945,93.19526627218934,nimiti pihita porawa weluwa wisala purusa muduna palama,,6.347089947089947,100.0,52.111318869255385
+dictionary,si (romanised headwords),shape,2,69,6.804733727810651,mudal diwul nimun patan manel gitel saban mitar,,5.2898550724637685,0.0,40.49145701319614
+dictionary,sv (everyday frequency list),spelling,1,5437,27.185,coolt juholt sjalvinsikt exklusivt outfit without originellt wait,t g et et l ng ,6.965238182821409,9.122677947397461,33.037575647374005
+dictionary,sv (everyday frequency list),spelling,2,4357,21.785,gosse goose anpassade andades case andrades associerade course,e s de de ad ade,7.108331420702318,44.66375946752352,37.420489913922424
+dictionary,sv (everyday frequency list),spelling,3,2815,14.075,eur your armeer nmr archer jour our drojer,r er ar er ar ter,7.553818827708703,2.1314387211367674,36.113886082908465
+dictionary,sv (everyday frequency list),spelling,4,3219,16.095,nja nya ewa cia yxa coca nokia oxa,a na na rna ka ra ,6.997514756135446,93.10344827586206,41.73917909185338
+dictionary,sv (everyday frequency list),spelling,5,2901,14.505,oknen csn amnen juryn donken nojen nosen oddsen,n en en an ten gen,7.7793864184763875,1.9303688383316098,36.61778618122406
+dictionary,sv (everyday frequency list),spelling,6,1271,6.355,beauty buffy bluff bnp buy buddy btw bed, b be be ba ba br,6.599527930763179,29.661683713611332,35.74636112204955
+dictionary,sv (everyday frequency list),shape,1,14161,70.805,roland regnar graham stilen mandag semlor spanar slalom,,7.227950003530824,0.6920415224913495,33.63952023947574
+dictionary,sv (everyday frequency list),shape,2,5839,29.195,ramarna tontiga sonerna antagna typerna benamna besluta polarna,,7.061311868470629,99.91436889878403,43.49682424326697
+dictionary,ta (romanised headwords),spelling,1,1808,19.942642841385396,hamsam amirtam yokam rokam istam spastam lokam etam,am m am tam kam nam,8.006637168141593,3.7057522123893807,43.82791443210479
+dictionary,ta (romanised headwords),spelling,2,841,9.276417383631149,etu eytu ettu rostu umetu untupatuttu rotu erpatuttu,tu tu u ttu atu tt,7.921521997621879,93.57907253269917,46.51759452853168
+dictionary,ta (romanised headwords),spelling,3,1492,16.457092433267153,imcai rekai uykai inmai ocai etai mejai ivai,ai ai i tai lai mai,7.590482573726542,98.59249329758714,53.821586095314814
+dictionary,ta (romanised headwords),spelling,4,1646,18.155746746084272,ivarkal evarkal molal elal talikal melal kalittal ival,l al al kal r ar ,7.3238153098420415,35.17618469015796,46.21284586267009
+dictionary,ta (romanised headwords),spelling,5,832,9.177145378336643,onan emtan stan jainan noncan anan annan enpan,an n an tan kan van,7.3233173076923075,38.46153846153847,45.675864618730486
+dictionary,ta (romanised headwords),spelling,6,560,6.176924773880432,ppu oppu jaluppu uppu eluppu puppu ucuppu pucippu,pu pu pp ppu ipp ip,8.214285714285714,88.39285714285714,45.01317874561185
+dictionary,ta (romanised headwords),spelling,7,1156,12.750937568938893,uruku meruku kkinru menruvilunku nurrukku iruku nurrukkunuru arulmiku,ku u ku ru kku ru ,7.0112456747404845,88.840830449827,47.7610127074056
+dictionary,ta (romanised headwords),spelling,8,731,8.063092874476064,aspattiri jasti eti etti iti jati jatti tti,ti ti tti i ati at,7.890560875512996,83.72093023255815,45.91577245521543
+dictionary,ta (romanised headwords),shape,1,1336,14.736377674829031,ammanam uttanam uttaram unnutan appuram illamal eppotum uriccol,,7.2043413173652695,45.43413173652694,41.85323076790142
+dictionary,ta (romanised headwords),shape,2,1665,18.365320979483787,akaram ulakam anavam ejaman arukal alavil urukol urukan,,6.5327327327327325,0.0,47.297412130745464
+dictionary,ta (romanised headwords),shape,3,1408,15.530553717185088,appappo cemmoli annacci munnani nimmati pappali mummari cirarra,,7.118607954545454,100.0,46.26754814787484
+dictionary,ta (romanised headwords),shape,4,1673,18.45356276196779,olukkam ottakam akkamar etukkal itukkan ennavan irakkam urukkam,,7.86252241482367,41.48236700537956,41.036017180667514
+dictionary,ta (romanised headwords),shape,5,1855,20.46106331347893,navarai kurulai karumai kalavai patukai tutavai varukai rakalai,,5.978975741239892,99.73045822102425,57.11863533292105
+dictionary,ta (romanised headwords),shape,6,1129,12.453121553055372,puttaikkinaru tarkolaipannu vataipparuppu kakkayvalippu verrilaipakku nulaivuttervu nalaikkalittu talaikkunivu,,12.678476527900797,70.77059344552701,46.32155559708985
+dictionary,te (romanised headwords),spelling,1,3351,17.883445405059238,ujja ojja tenka tonka toka juka rja tokka,a ta la ka na ta,7.300507311250373,96.80692330647568,47.499368213479706
+dictionary,te (romanised headwords),spelling,2,1637,8.736257871704558,bijam sirojam jham jam sneham sighram jambukam dhvajam,m am am ram nam yam,8.18142944410507,0.061087354917532075,41.44665299231437
+dictionary,te (romanised headwords),spelling,3,2733,14.585334614153059,ilu llu ollu jejelu rolu elu otlu edlu,lu lu ulu alu ul al,8.742041712403951,99.92682034394437,47.68239922098591
+dictionary,te (romanised headwords),spelling,4,2358,12.584053794428435,lemi oyi emi igi osi lki leki josi,i ti di ti di ni ,7.3893129770992365,98.64291772688719,47.19510413251599
+dictionary,te (romanised headwords),spelling,5,3916,20.89870850677767,ojamu urojamu ajamu tejamu jujamu ropamu bijamu emu,mu amu mu am u nam,9.667517875383044,99.92339121552605,47.79154539771062
+dictionary,te (romanised headwords),spelling,6,3659,19.527164051659728,punitudu acyutudu poddutirugudu guppedu purohitudu tucchudu perugudu brahmaputrudu,du du udu ud ru u ,8.25717409128177,99.42607269745832,47.51156240022807
+dictionary,te (romanised headwords),spelling,7,1084,5.7850357562173125,coppincu heccincu yocincu cupincu rucincu inkincu cumbincu dipincu,nc inc cu cu in ncu,8.816420664206642,99.44649446494465,43.16293446713188
+dictionary,te (romanised headwords),shape,1,2208,11.783541466538585,dasyata padyami maryada nyunata caudari gohatya suryuni suryula,,6.274003623188406,100.0,54.429620676223934
+dictionary,te (romanised headwords),shape,2,2556,13.640730067243036,dvarapalakudu mangalavaramu kodamasingamu angaraksakulu namakarakundu gunavanturalu pratijanakamu sakatarephamu,,12.999217527386541,98.63067292644757,46.39149210940317
+dictionary,te (romanised headwords),shape,3,3725,19.879389475931262,antistaru simantamu snehitudu todigincu tadipincu nandanamu herambamu tagilincu,,8.444563758389261,100.0,43.32578093047892
+dictionary,te (romanised headwords),shape,4,1772,9.456718966805422,adarsam umpadam agraham utsaham anandam arpanam ambaram agadham,,7.794018058690745,0.0,41.05938526296878
+dictionary,te (romanised headwords),shape,5,2945,15.716725370904046,tenillu padattu muddudu pottulu netturu dunnalu appiccu nippulu,,8.188794567062818,100.0,43.30521120079693
+dictionary,te (romanised headwords),shape,6,1741,9.291279752374853,salmali gramina mantiri pandiri nirenda bhagini pudanda padindi,,7.2837449741527855,100.0,41.644211458973096
+dictionary,te (romanised headwords),shape,7,3791,20.231614900202796,adigamu adiganu apanamu oranamu igimanu abotulu enugalu ulapamu,,7.295700342917436,100.0,53.67087468643786
+dictionary,tr (everyday frequency list),spelling,1,11769,58.845,muslumanlara mutlaka ortaklasa galatasarayda galatasarayin umutla anadoluya galatasarayi,ar la a an ma ya,7.152944175375988,47.047327725380235,46.3446055615164
+dictionary,tr (everyday frequency list),spelling,2,8231,41.155,eglence incelemelerde erkege ingiltereye enerji leke ingilterede cehennemi,er le e de en ler,7.399343943627748,49.544405297047746,45.07647185929434
+dictionary,tr (everyday frequency list),shape,1,1014,5.07,millete mahalle tuttugu cennete maddede wallace annemle siddete,,7.621301775147929,52.26824457593688,42.614194785052774
+dictionary,tr (everyday frequency list),shape,2,10341,51.705,oturmus olurlar ederdim esdeger isinden urunler almadan oldurup,,7.108886954839957,4.254907649163524,42.35230382653974
+dictionary,tr (everyday frequency list),shape,3,8645,43.225,leonardo cografya dogruysa bayramda yardimci sartiyla yapmisti paylasti,,7.385309427414691,100.0,50.350275921925636
+dictionary,ur (romanised headwords),spelling,1,882,11.14199090449722,nicorna updesdena napna nacna nana ugna apnana fitna,na na a  n na ana,7.289115646258503,80.72562358276643,43.567862174265265
+dictionary,ur (romanised headwords),spelling,2,645,8.148054573016674,sau sauq saf sax sajde sap safhe sag, s sa sa sar sah su,5.829457364341085,45.27131782945737,41.70463515812352
+dictionary,ur (romanised headwords),spelling,3,581,7.339565437089439,baje bap bacce bag baiane baig bazu babu, b ba ba bar bh bh,6.146299483648881,52.83993115318416,42.03828800315588
+dictionary,ur (romanised headwords),spelling,4,2728,34.46184941889843,aziyatpahoncaneywala vilayatibaingan apnigalatise aziyatrasan qurratulain aslihalatme aflatun atraf, a t n la at an ,5.909090909090909,38.489736070381234,44.374483587252726
+dictionary,ur (romanised headwords),spelling,5,690,8.716523496715514,majmue mez majmua meg mausua maqsud maulud mausum, m ma ma mu mu mas,6.579710144927536,43.6231884057971,42.68354993694878
+dictionary,ur (romanised headwords),spelling,6,525,6.632137443153107,tapu taj tap taxta taxne taq tapidiq taxliq, t ta ta ta tar tab,5.843809523809524,51.42857142857142,43.129900258471686
+dictionary,ur (romanised headwords),spelling,7,949,11.988377968671045,elci ubkai xunki kyuki kisori keli rikabi yogi,i  k ka ri ri ka,5.940990516332982,87.5658587987355,47.076887811872005
+dictionary,ur (romanised headwords),spelling,8,916,11.571500757958566,didar hundar udar dindar zordar dar fadar tundar,r ar da d ar da,6.165938864628821,30.021834061135372,41.04960935474036
+dictionary,ur (romanised headwords),shape,1,3312,41.83931278423446,tanhai carhai baunga faisla rausni sarsai chaoni pistai,,5.628321256038648,100.0,48.93679069856606
+dictionary,ur (romanised headwords),shape,2,3575,45.16169782718545,ahsan insaf almas atwar ahang isnan asfar asraf,,5.455664335664336,3.104895104895105,38.38805638805639
+dictionary,ur (romanised headwords),shape,3,1029,12.99898938858009,bainulmulki qaumparasti baithakxana havachorna ehsaskarna pazmurdagi ekrajkarna inkarkarna,,10.329446064139942,59.7667638483965,44.568011743633875
+accent dictionary,American,sound,1,4984,13.796921714095891,θɝtiəθ ɹisəntli lətɹiːn mʌltidɪsəplənɛɹi ətɜɹni liənɑɹdɛski ɹiəlti ɪlusəɹi,i i ɹi li iə ɛɹi,,,
+accent dictionary,American,sound,2,3350,9.27361311039752,teɪwə tədeɪ ɪsleɪ̯n neɪ̯ ɪmeɪ̯ʃieɪ̯t əweɪ ɛskəbeɪtʃeɪ teɪkəweɪ,eɪ e ɪ eɪt eɪʃ ɪʃ,,,
+accent dictionary,American,sound,3,5442,15.064776879636806,θoʊθ noʊə oʊθ əknoʊ ɹədoʊtoʊ tʰoʊ̯ɫ nisoʊ ioʊtoʊ,oʊ o ʊ oʊ ʊ ɹo,,,
+accent dictionary,American,sound,4,2515,6.962130439596944,θɔ lʌksɔɹ nɝdkɔɹ ɔ̞~ɔ lɔɹn nɔɹ əθwɔɹt ədɔɹn,ɔ ɔɹ ɹ fɔ kɔ tɔ,,,
+accent dictionary,American,sound,5,2947,8.158011294430295,ɝθɚ ðɪðɚ ʌlsɚ ðɚ ʌðɚ ʌltɪɚiɚ tʌkɚ wʊdkʌtɚ,ɚ ɚ tɚ tɚ lɚ dɚ,,,
+accent dictionary,American,sound,6,11726,32.46041412911084,ɾɫ nɑndəskɹɪpt æpɹəsdɑkɪtɑn ʌndəmɑnstɹəbl̩ ɝθə dɪmɑnstɹəbl̩ təbækɪɑːnə kɒnstæntɪnɑpəlɪs,ɑ æ s u ɑɹ ə,,,
+accent dictionary,American,sound,7,1904,5.270734137969217,əknɑlɪd͡ʒ əd͡ʒɝn nʌd͡ʒ d͡ʒəkʰaɹɾə d͡ʒɝ ɝd͡ʒ d͡ʒɪɹ d͡ʒʊɹə,d͡ ͡ʒ d͡ʒ ʒ ͡ d,,,
+accent dictionary,American,sound,8,3256,9.013398294762485,aɪθ aɪəwə naɪ aʊtkɹaɪ aɪsənaɪəzɪd daɪsaɪkləmin saɪtəkaɪn tuɹʌŋəwaɪwaɪ,a aɪ ɪ la ɹa aɪt,,,
+accent dictionary,British,sound,1,13126,35.50638389958883,ɹʌɪxskantslə lætɹətɒksɪn entʃaɪdʊŋspɹɒblɪm θɾ̪̊ɪɫ ɛndəʊkɹɪnɒlədʒɪst θʌndəstɹʌk dɛklɪnɒmətəɹ tɹʌɪhɛksɪfɛnɪdʌɪl,ɒ æ ɛ a aɪ ʌ,,,
+accent dictionary,British,sound,2,6797,18.38617182428046,smɪðəɹiːn bʌkmɪnstəfʊləɹiːn ɛːwəːði ɹiːsəntli lətɹiːn sʌbməɹiːn skiːɹiət ɛθɪnɪliːstɹədʌɪɒl,i iː i ɜ ɜː ɹi,,,
+accent dictionary,British,sound,3,5516,14.921012767799178,θəʊθ əʊθ tʰəʊ̯ɫ spʌɪɹənəʊlæktəʊn nʌləʊ ləsəʊtəʊ nɛbɪəʊləʊ alɛxəʊ,əʊ ʊ ə ɹəʊ ʊn əʊn,,,
+accent dictionary,British,sound,4,2436,6.589482795931617,uː ənjuː ətjuːn juːnɪət θjuː ədjuː njuːək tjuːdəː,u uː ju juː j ː,,,
+accent dictionary,British,sound,5,2764,7.4767366370915385,ɑː tsɑː tɑː ɑːθə ɑːtwɑː ɑːhɑː tʌlwɑː nɑːɡəsɑːki,ɑ ɑː ː ɑːt ɑːn ɑːd,,,
+accent dictionary,British,sound,6,2772,7.498376974680805,θɔː θɔː nɔːθ ɔː ɔː ɔː nɔː nɔː,ɔ ɔː ː ɔːt ɔ ɔː,,,
+accent dictionary,British,sound,7,3557,9.62183510062757,ɪsleɪ̯n ðeɪ̯ neɪ̯ əmeɪʃieɪtɪd ɪmeɪ̯ʃiːeɪ̯t sleɪ̯n əndəbeɪleɪ ʃeɪ,eɪ e ɪ eɪt eɪʃ ɪʃ,,,
+accent dictionary,Australian,sound,1,660,12.163656468853668,lʉːəʉ̯ ɹʉːfstəʉ̯n lʉːəʉ̯z lʉːə ləʉdstaːɹ tʉːfəʉld tʃʉːbɜːkjələʉsəs kʉːləɹ,ʉ əʉ ʉː jʉ jʉː j,,,
+accent dictionary,Australian,sound,2,733,13.509030593438997,ɹiːdəbɪləti ɹiːsəntli mɐltidɪsəplənəɹi kɹiːətiːn lɪtɹəsi ænsɪləɹi lɪniæɹəti ɹiːfɪləbɫ̩,i i ɹi iː ɹi li,,,
+accent dictionary,Australian,sound,3,379,6.984887578326576,ɪnklənæɪʃən eksplənæɪʃən kalmɪnæɪʃən æntɪsəpæɪʃən dɔkjʊmentæɪʃən mənɪpjəlæɪʃən ækseʃən ɹesətæɪʃən,ən ən n ʃən ʃə ʃ,,,
+accent dictionary,Australian,sound,4,278,5.123479542941393,ædɪd͡ʒ leθbrɪd͡ʒ lɪniɪd͡ʒ d͡ʒoɪ ed͡ʒ enəd͡ʒi əd͡ʒoɪn d͡ʒiɔləd͡ʒi,͡ʒ d͡ d͡ʒ ʒ ͡ d,,,
+accent dictionary,Australian,sound,5,394,7.261334316255068,oː oːθə noːθ θoː θoː woːtəfoːl loː toː,oː o ː oːt fo foː,,,
+accent dictionary,Australian,sound,6,806,14.854404718024327,tɹæɪlblæɪzə tæɪkəwæɪ sætədæɪ æsətæɪn əstɹæɪljə tæɪlə tæɪlə kælɪbɹæɪ̯t,æ æɪ ɹæ æː ɪ̯ æɪt,,,
+accent dictionary,Australian,sound,7,1278,23.553262071507557,spektɹɔmɪtə ɪkspeɹɪmentə ɪkɔnəmetɹɪks metɹəpɔlɪtən ɪnspɑeəɹ pedəlɪsts spektɹɔskəpɪst ekstɹəmetəfɪzɪkəl,e ɔ s ɑ ɪ t,,,
+accent dictionary,Australian,sound,8,898,16.549944710652415,wɔɹətɐː webənɐː tɐːkəʊ ʃɐ̃ːsõː sɐbwʊfə fʊtbɐːθ ɹɐːðə lɐksəmbɜːɡ,ɐ ɐː ɜː ɜ eː ː,,,
+accent dictionary,Canadian,sound,1,272,5.786002978089768,d͡ʒɔɪ ɝd͡ʒ əd͡ʒɔɪn nʌd͡ʒ lɪniɪd͡ʒ kɪld͡ʒɔɪ vɝd͡ʒ ɛd͡ʒ,d͡ʒ ͡ʒ d͡ ʒ ͡ d,,,
+accent dictionary,Canadian,sound,2,613,13.039778770474367,nətɔɹiəsli nɪɹli lɪniæɹəti ərɪliə mʌltidɪsəplənɛɹi klɪəɹstɔːɹi tʰɪɾi læbɹətɔɹi,i i ɹi li li ɹi ,,,
+accent dictionary,Canadian,sound,3,545,11.593278025951925,noʊə θɝoʊ hɪɹoʊ toʊ ɹoʊmioʊ toʊɡoʊ toʊp oʊts,oʊ o ʊ ʊ̯ ɹo ɹoʊ,,,
+accent dictionary,Canadian,sound,4,601,12.784513933205702,ɪŋkɔɹpəɹeɪʃən ɹeɪdieɪʃən eɪ̯vieɪ̯ʃən ɪtəɹeɪʃən fɛdəɹeɪ̯ʃən kənfɪɡjəɹeɪ̯ʃən sɪmplɪkeɪ̯ʃən əkɹɛdɪteɪʃən,e eɪ ʃən ʃə ɪʃ ən ,,,
+accent dictionary,Canadian,sound,5,313,6.658157838757711,lɪbəɹəl əplɪkəbəl pətɜɹnəl kʌlpəbəl ʌɪsəkəl ɛθəl θɝməl əkwaɪɹəbəl,l əl əl l ə bəl,,,
+accent dictionary,Canadian,sound,6,273,5.807275047862157,jɪ juθ ədjuː njut ɪsjuː ljuːt nju nju,u ju j uː u ut,,,
+accent dictionary,Canadian,sound,7,384,8.16847479259732,ɪɚ ʃɛltɚ ʃɪtɚ tʊɚ ɔldɚ nɛðɚ hɪɚ θiətɚ,ɚ ɚ tɚ tɚ dɚ ʃɚ,,,
+accent dictionary,Canadian,sound,8,1700,36.16251861306105,ɾɫ tɛndənaɪtɪs əkɝ hɔɹəʊmæzɪs θɹ̥ɪɫ maɪkɹəsɒft mɑntsəɹæt səbɔɹdɪnət,t s s ɒ t ɹ ,,,
+accent dictionary,New Zealand,sound,1,251,6.731027085009386,jʉː njʉː jʉːtʃʉːb jʉːθ tʉːtʉː vɛljʉː ɹənjʉː pjʉː,ʉː ʉ jʉ jʉː j ː,,,
+accent dictionary,New Zealand,sound,2,1136,30.4639313488871,teləmedəsən dɒktɹəneə̯ sʉːpɐkwəntəsenʃəl əksept əkɹedət əkseptəns ʌnpɹesədentəd semikəndɐktə,e ɒ øː ø ə eə,,,
+accent dictionary,New Zealand,sound,3,469,12.577098417806383,d͡ʒəpɛn mɛnəd͡ʒ d͡ʒɛn lɛŋɡwəd͡ʒ ɛnɹeɪ̯d͡ʒd ɘmɛd͡ʒɘn kɛbəd͡ʒ ɛspɐd͡ʒələm,ɛ d͡ d͡ʒ ͡ʒ ʒ ͡,,,
+accent dictionary,New Zealand,sound,4,558,14.96379726468222,ɐʉvɐkɐm ətɐːɡɐʉ ɛvəkɐːdɐʉ ɐʉvəlɐʉd vɐʉlt kɐtθɹɐʉt mɔskɐʉ nɐʉə,ɐ ɐʉ ʉ ɹɐ ɐː ʉ̯,,,
+accent dictionary,New Zealand,sound,5,348,9.332260659694288,oː θoː θoː toː loː noːθ oːts ɹoː,oː o ː oːt oːl oː ,,,
+accent dictionary,New Zealand,sound,6,442,11.853043711450791,æsətæɪn əslæɪ̯n ɹæɪn væɪn sæɪtən næɪ̯tʃə ɹæɪ̯n təɹæɪn,æ æɪ ɪ ɪ̯ ɹæ ̯,,,
+accent dictionary,New Zealand,sound,7,525,14.07884151246983,ɹiəliː ɹiːsəntli ləbɔɹətɹiː pɒstiːəɹiə niəli səɹiːn əwiə̯ɹi siːnjəɹ,i i ɹi iː iə ɹi ,,,
+accent dictionary,Scottish,sound,1,1586,63.46538615446178,kʌmbəɹnɔld kalɪfɔɾneə nɔɹθʌmbəɹlənd mɛlbəɾn ləbɔɹətɹe zoɔlədʒe kɔnflʉviəm kɔnflʉviə, b l b ɾ d e,,,
+accent dictionary,Scottish,sound,2,913,36.53461384553822,spaɪ̯nɛsənt ɪstablɪʃmənt ɛkstɹədaɪt o̝vərsaɪt sɪmplɪket θɪɹst spɛktɹɔskəpɪst ɹiəstat,t s ɪ t st s,,,
+accent dictionary,Indian / South Asian,sound,1,131,13.603322949117342,oːkoː moːnoː pʰoːʈoː skoːp oːva mɪlkʈoːst ælekʰoː kɪloː,o oː ː lo loː oː ,,,
+accent dictionary,Indian / South Asian,sound,2,150,15.576323987538942,məɦɑːbʱɑːɾət̪ə ləddɑːx sət̪jɑːɡɾəɦ bɑːd̪ɑːm xəsɾɑː d̪ʊpəʈʈɑː əhmədɑːbɑːd sɑːmʊɾɑːj,ɑ ɑː ̪ t t̪ ɑ ,,,
+accent dictionary,Indian / South Asian,sound,3,171,17.757009345794394,swɪfʈiː liɾikaliʈiː sɛnɪd͡ʒɛksʈiː hiːmaʈinik ɖekʈikiːʃiːaʈiv koːɾd͡ʒæliʈiː ɾiːbɪziː ʈiːzɪŋ,i iː i iː ʒ d,,,
+accent dictionary,Indian / South Asian,sound,4,131,13.603322949117342,laːɡva saːnaʈoːɾiːa aːpʈofɪliːa mɛʈakaːʳpaliː kaːʳɖiːofɪlaks ɾaːŋ aːmaːʳ taːna,a aː aj a ka a,,,
+accent dictionary,Indian / South Asian,sound,5,380,39.46002076843198,ərɪsʈɔʈᵻl ɖɾɪŋkʈ ləvɪŋ æʈləs eːmɔːrəl lɵkeʈɪv ɔːpəzɪʈ ɾəfnes,ɪ e ɔ ʈ ə ʈ,,,
+combined,bn,spelling,1,879,10.15128767756092,symlex sep sempu setu seb seed sune soylab, s so so sa sa sor,6.616609783845279,52.67349260523322,41.50539596223986
+combined,bn,spelling,2,609,7.033144704931285,mec megh mete meru mejh mej meye mug, m mo mo ma ma mu,6.389162561576355,50.57471264367817,42.78492238467608
+combined,bn,spelling,3,701,8.095623051160642,kek kih keu keute kene kuc kup kuu, k ko kh ka ko kh,6.313837375178316,56.34807417974322,41.730127093683365
+combined,bn,spelling,4,1373,15.856334449705509,onek oxzoh onsogrohon ogronisobhon okroni ogronayok oghoroponthi okhondoniyo, o on ok ok on og,7.686088856518572,52.00291332847778,44.30382235973933
+combined,bn,spelling,5,673,7.772260076221273,uttejito opricito tto teto ontornihito ito eto nritto,to to o it ito tt,7.766716196136701,77.56315007429421,43.29895609154415
+combined,bn,spelling,6,743,8.580667513569697,pepe pswc pec pgcb peace perek plij payu, p po po pr ph pa,6.916554508748318,55.18169582772544,40.78626565593677
+combined,bn,spelling,7,908,10.486199330176694,bnb blue benk becune bek bujh btc bytekey, b ba ba bi bi bo,6.525330396475771,55.72687224669603,42.10027334460478
+combined,bn,spelling,8,2773,32.024483196673984,asmanjominpharak amijantecai yugtex desikamila jacchetai traibbunal aijja dedicated, d j a h c n,6.019112874143527,54.52578434908042,44.8231817861395
+combined,bn,shape,1,4026,46.494976325210764,premier bhairas moithun guishap lesbian coutris saitris taiping,,6.323149528067561,4.992548435171386,39.098573567320834
+combined,bn,shape,2,4633,53.505023674789236,mondota lobongo odhormo pherano netpara habheli sotanso bhogini,,6.952514569393482,99.9136628534427,46.87599717579825
+combined,de,spelling,1,3552,17.13624083365496,cut out opt obhut okt zeugt objekt tweet,t rt rt g st  ge,7.563344594594595,5.8558558558558556,34.63790544068214
+combined,de,spelling,2,1880,9.069857197993052,europaer quer oper cooper opfer peer per euer,r er er ter der ern,7.569148936170213,2.021276595744681,37.7743379030926
+combined,de,spelling,3,4056,19.567734465457352,columbia coca amazonas nsa cap diplomat datum montags,s on a ma m io,6.691321499013807,20.537475345167653,38.08586980552147
+combined,de,spelling,4,2731,13.175414897722886,taschenbuch schriftlichen zwischendurch schulischen schriftliche chf durchschnittlichen chi,ch sc sch che he ich,9.778469425119004,23.398022702306847,31.089503035216058
+combined,de,spelling,5,3221,15.53936703975299,que zoe due cape joyce joe type nope,e te te ge el le ,7.12697919900652,84.41477801924869,43.339177481981146
+combined,de,spelling,6,3878,18.70899266692397,queen yen impfen open etappen zen typen durfen,en en n ten gen te,8.597215059308922,0.7993811242908716,38.70967186421655
+combined,de,spelling,7,1410,6.80239289849479,umgebung empfehlung impfung erzeugung drohung ubung jung hungrig,ng g ung un ng run,9.360283687943262,3.6879432624113475,34.51112526902989
+combined,de,shape,1,3830,18.477421844847548,besichtigen ostalbmobil abgerechnet obdachlosen eberspacher genetischen organischen hochgeladen,,11.945691906005221,10.078328981723237,36.90953082842416
+combined,de,shape,2,6706,32.352373600926285,geholt erholt patent corpus persil berner tatern wenden,,6.4668953176260064,0.0,35.90522303689617
+combined,de,shape,3,2702,13.035507526051717,erfahre betonte gewehre wartete seltene abhilfe hingabe impulse,,6.849740932642487,99.96299037749814,46.01897362445105
+combined,de,shape,4,849,4.09590891547665,sergio contao sophia trauma cabrio gloria herbei garcia,,5.672555948174323,100.0,49.26627553836035
+combined,de,shape,5,3376,16.28714781937476,jenseits verliert serviert vertieft kriechen zweifeln kleidern zugleich,,7.32345971563981,0.8293838862559242,33.76218066754205
+combined,de,shape,6,3265,15.75164029332304,impressum immergrun gefullten uberlasst ergriffen angriffen bewaffnet umstellen,,8.351301684532926,17.029096477794795,33.54003538574749
+combined,en,spelling,1,2200,8.903278025091057,kelty jewelry oily vaguely joyy joy zellbury quietly,y ly ly ll ry ty ,7.217727272727273,85.31818181818181,44.25172283895546
+combined,en,spelling,2,1736,7.025495750708215,judging owning occupying jumping urging jogging outgoing knowing,ng g ing ng in tin,7.962557603686636,2.5345622119815667,33.17060971222838
+combined,en,spelling,3,4709,19.05706191825172,jobs joys jews zeus eps jaws oxus offs,s es es ts ts rs ,7.316840093438097,0.6158420046719049,34.83183303447691
+combined,en,spelling,4,10488,42.44435451234318,amerisourcebergen ethiopia aspermont mediterranean cameraman konka keuka ameristop,n t r er on a ,6.772883295194508,17.267353165522504,38.715539129604785
+combined,en,spelling,5,2289,9.263456090651559,judd glued eyed urged wed weed owed judged,d ed ed ted red te,7.343818261249454,1.1795543905635648,38.42433505769023
+combined,en,spelling,6,3288,13.306353702954269,queue oakajee que joe jae uae eye zoe,e le te le ne re ,7.1237834549878345,96.59367396593674,46.34713336811876
+combined,en,shape,1,7638,30.910562525293404,histories fisheries nutrition symposium porcelain saturdays insertion guitarist,,8.445011783189317,48.520555119141136,45.86146999061144
+combined,en,shape,2,11195,45.3055443140429,higher helper tribes duncan palmer barton tumors helmet,,6.182402858418937,4.84144707458687,33.41270252748591
+combined,en,shape,3,4070,16.471064346418455,prussian grooming smoother warriors marriott choosing chatwoot missions,,7.685012285012285,22.334152334152336,37.42857299675481
+combined,en,shape,4,1807,7.312828814245245,diablo tasmea sendai sarnia piedro weirdo fiasco studio,,5.772551189817377,100.0,49.07189686658419
+combined,es,spelling,1,4007,19.8023227081789,jefa oea joya goya java goza wea yoga,a ia da ra ia ta ,7.052657848764662,94.60943349139008,48.711978895407896
+combined,es,spelling,2,4468,22.0805534964171,telescopio nucleo ombligo oleo flojo obtuvo folleto golfo,o es to to es l ,6.967099373321396,56.44583706356312,44.754160905419525
+combined,es,spelling,3,1643,8.119594761551767,joyas uvas gafas feas was fijas ovejas gas,as as s das tas ias,7.586122945830797,4.990870359099208,41.6908938089705
+combined,es,spelling,4,2338,11.554237706943415,jackson nelson nixon anexion union gibson gijon japon,n on on ion cio io,8.537639007698887,6.672369546621043,44.70947175263333
+combined,es,spelling,5,1863,9.206819866567828,jugos ojos flujos jos osos feos uruguayos hijos,os os s dos mos tos,8.144927536231885,3.972088030059045,42.165727757870414
+combined,es,spelling,6,1590,7.857672349888807,zurdo nudo oxido bautizado fijado oido golpeado avisado,do do ado o ad ndo,8.466666666666667,89.05660377358491,46.40886803622652
+combined,es,spelling,7,2485,12.280701754385966,brevemente fuertemente excesivamente sucesivamente terriblemente gerente fuente libremente,e te nte nt te ent,8.072837022132797,77.02213279678068,44.61817288270435
+combined,es,spelling,8,1841,9.098097356066221,jaguar golpear arriesgar gozar hogar nuclear negar fijar,ar r ar er tar car,7.308527973927213,26.398696360673547,41.960170088225496
+combined,es,shape,1,1287,6.360266864343958,arrugas ocurren agarren agarran errores orillas anillos acceder,,7.766122766122766,49.106449106449105,41.058595645356924
+combined,es,shape,2,9137,45.154435384235235,bancaria consegui planeaba proponia carencia gratuito manguera aprendio,,7.304695195359527,100.0,49.22618484236084
+combined,es,shape,3,9811,48.4852977514208,inducir espolon agrinar aplican ensenar alumnas apostol abarcar,,7.871572724492916,6.849454693711141,41.38487351761697
+combined,fi,spelling,1,2876,14.31415488751742,fakta irrota yota tvsta euta yosta tyosta yhta,ta ta sta a st ist,8.513908205841446,95.75799721835884,48.68484924120304
+combined,fi,spelling,2,1608,8.003185347401951,brownin niihin iin fordin groupin ryhmiin cupin facebookiin,in in n iin ii kin,7.871268656716418,13.308457711442786,45.40755241795079
+combined,fi,spelling,3,1239,6.166633485964563,forssa yossa chicagossa eussa gpssa nhlssa ovessa blogissa,sa sa ss ssa iss a ,8.789346246973366,94.18886198547214,46.215866078355674
+combined,fi,spelling,4,1722,8.570575353374478,olevilla alapuolella alueilla alkupuolella ylella leirilla billy levylla,ll la lla la le e ,7.867595818815331,87.22415795586528,46.92102513175775
+combined,fi,spelling,5,2065,10.277722476607606,aan ahvenanmaan ryan nykyaan nopeaan urban myydaan dan,an an aan n aa maa,8.030992736077481,10.605326876513317,46.910135240536896
+combined,fi,spelling,6,2230,11.098944853673103,ben zen oven yhen even when been ihmeen,en en n nen ne ine,9.151121076233183,7.085201793721973,46.58628999960443
+combined,fi,spelling,7,2211,11.004379852677683,bkt got etteivat ict erottuvat nousevat nauttivat etenivat,t at at vat et et ,7.872908186341022,18.136589778380824,44.80373608117243
+combined,fi,spelling,8,6141,30.5644037427832,artikkelia demokratia aktia byrokratia kroatia roskia ruokkii oikeudenkayntia,i ia ti si o ia,6.954404820061879,78.29343755088748,49.52977966420578
+combined,fi,shape,1,5418,26.965956599641647,tuotetta taloissa hedelmaa suomessa niinisto liigassa pidentaa mediassa,,7.116648209671466,100.0,47.32653354192668
+combined,fi,shape,2,2245,11.173601433406331,portit plugit tehnyt berner hermot sangen pistin turner,,6.1643652561247215,6.414253897550111,35.18981414527072
+combined,fi,shape,3,3192,15.88692016723074,sairas taisin hoidon huonon pahoin tayden taysin nainen,,6.517543859649122,4.761904761904762,50.35600816615855
+combined,fi,shape,4,2452,12.203862233724866,niemi suora pyora sauli surua tasoa naida tuona,,5.597879282218597,100.0,60.12202837039704
+combined,fi,shape,5,4004,19.928329683456102,uskottavuus toimittajan kiitollinen kappaleiden kehittymaan tehokkuuden kysymyksiin korostetaan,,10.197302697302698,6.893106893106893,44.921285592754224
+combined,fi,shape,6,2781,13.841329882540315,kaytannossa tapauksessa nayttavasti paatoksista sijainnista varmuudella paikkakunta maakunnissa,,11.121539014742899,100.0,47.33405853565261
+combined,fr,spelling,1,8299,41.13710716764152,nocibe jake nike noye naze noe golfe joke,e te le ai ne ie ,6.667791300156646,63.98361248343174,45.065845481735415
+combined,fr,spelling,2,1860,9.219787845742044,lucifer eriger operer uber noyer number weber hyper,er r er ier ter ser,7.156989247311828,17.043010752688172,42.207442050183985
+combined,fr,spelling,3,2270,11.252106671954,kent occupent ent augmentant jugent ignorent offrent obligent,nt nt t ent en men,8.852422907488986,10.837004405286343,37.75440548466352
+combined,fr,spelling,4,1574,7.802121542579558,coiffe cognac coca coke columbia coco cope csg, c co co con com om,7.609275730622618,42.12198221092757,39.29603071995067
+combined,fr,spelling,5,898,4.451273916922772,gothique ethnique nique unique lyrique epique hydraulique quoique,ue qu que ue iq iqu,8.622494432071269,57.57238307349666,51.36348099002035
+combined,fr,spelling,6,2667,13.21998612074948,wes yes jambes jupes eyes occupees occupes epees,es es s res tes les,7.659542557180353,1.4623172103487065,40.781018704247046
+combined,fr,spelling,7,1151,5.705363338951125,jury oeuf horreurs uruguay url heureux jeu beurk,ur eu eur ur rs rs ,7.562988705473502,28.49695916594266,47.76630696265796
+combined,fr,spelling,8,1455,7.212253395459502,option notion union oxydation eruption isolation irruption objection,on ion io on tio n ,9.429553264604811,5.70446735395189,43.410423370399116
+combined,fr,shape,1,2560,12.689600475860018,deplace grenade respire mercure horloge spotify retrace orgasme,,7.84296875,100.0,44.95850070068819
+combined,fr,shape,2,3009,14.915237434321403,signifient defenseurs infirmiers primordial promotions protection chirurgien directeurs,,9.86773014290462,0.6314390162844798,41.01676904019875
+combined,fr,shape,3,2782,13.790026767126005,detail rasoir saines degout foules paypal posait dealer,,5.554277498202731,47.59166067577282,55.08400089007566
+combined,fr,shape,4,2283,11.316546049370476,mensuelles maitresses reunissent mentionnes reunissant collectees detiennent professeur,,9.154183092422251,0.0,39.42929539733688
+combined,fr,shape,5,989,4.902349558838108,plaira faudra fleuri publia tourna fiesta choisi sophia,,5.559150657229525,100.0,49.68088913109136
+combined,fr,shape,6,3811,18.890651333399425,postal gardes mamans lances testes natifs desert manifs,,5.517449488323274,0.7084754657570191,32.81548191742366
+combined,fr,shape,7,3159,15.658768712203827,critiquer recoivent tribunaux suivirent rubriques demarquer mouvement extension,,8.18613485280152,31.750553972776196,45.26700429960025
+combined,fr,shape,8,1581,7.836819668880738,muraille partagee agressee renommee manuelle regardee hallyday delaisse,,8.10246679316888,100.0,46.88403262267533
+combined,gu,spelling,1,541,8.360377066913923,outflo odomzo oho uto eximo umbro euro ojho,o ro ro do do lo,5.9408502772643255,94.82439926062847,46.573852313223846
+combined,gu,spelling,2,815,12.594653067532066,ucu hovu ukelvu hicvu luchvu ultu unghvu vuju,u vu vu lu ru lu ,6.0478527607361965,99.75460122699387,43.439814646238325
+combined,gu,spelling,3,492,7.603152526657395,wear yar umedvar ujjar usar umar armar itbar,r ar ar kar har tar,6.57520325203252,3.861788617886179,37.66068443884082
+combined,gu,spelling,4,1827,28.2336578581363,hastamaithun realman abhiman kramadesan gabhraman brahman pratinidhimandal humusalmanchu,n an l an al ma,6.309250136836344,15.32567049808429,37.167466716122846
+combined,gu,spelling,5,888,13.722763096893834,elgi oxxi eki elci yuvti icici idli reti,i ri ri ni ni ti ,6.3175675675675675,91.21621621621621,44.18235074485074
+combined,gu,spelling,6,479,7.402256220058724,pahoc pap pec pau pusp pacmu paidu pac, p pa pa par ph pat,6.392484342379959,53.86221294363257,40.32403400357472
+combined,gu,spelling,7,945,14.603616133518775,svacalitganakyantra hrdyacikitsa anaya yuddhaksetra aksaya usnagra nrtya usnaktibandhiya,a ya ak na k ya ,7.143915343915344,63.49206349206349,45.61529503271112
+combined,gu,spelling,8,484,7.479524030288982,saiv sap sej sac sgf sahmrg sep sajh, s sa sa sam sar san,6.609504132231405,43.595041322314046,39.48188063986493
+combined,gu,shape,1,1596,24.663885025498377,jvala ramji kulta naksi khusi kholo kukri kothi,,6.035714285714286,100.0,40.07307455145801
+combined,gu,shape,2,1155,17.848864163189614,tipai layla desai dubai sosyo saybo surya maula,,5.116883116883117,96.53679653679653,55.72010144737417
+combined,gu,shape,3,2173,33.58059032607016,salant mashur corner nargis darpan insaph daphol figbig,,5.35020708697653,0.18407731247123793,35.638719055654164
+combined,gu,shape,4,1180,18.235203214340906,parivartan narikunjar kramadesak kramadesan avalmanjal ghetapalak salmubarak vimanatpal,,9.717796610169492,49.49152542372882,40.52055234664643
+combined,gu,shape,5,367,5.671457270900943,sattarmu rasgullu lellenge brillare bhanavvu samjavvu bujhavvu parnavvu,,7.877384196185286,55.858310626703,38.768972273371595
+combined,he,spelling,1,2275,16.992829399462206,zaazua efa zea optzia yeza zia ziazea zuza,a ra ra ya ya na ,6.273406593406594,91.56043956043956,47.9956572731298
+combined,he,spelling,2,1961,14.64744547355841,khakh khayenetzakh mgukhakh lfikhakh akhayekh khagsameakh khazakuvarukh hukhakh,kh ak akh kha ha kh,7.57164711881693,27.63895971443141,34.880587316696314
+combined,he,spelling,3,3972,29.66835972512698,festival efeski zesinitbishvili homoseksuali inteligenti efektivi vhiketi yisreli,i l s v el sh ,6.117321248741188,34.21450151057402,40.13570868688171
+combined,he,spelling,4,1191,8.896026292201972,imm qdm qodm izm edim amudim edimzommim izim,m im im am am em ,7.123425692695214,2.8547439126784218,40.2931477194136
+combined,he,spelling,5,1732,12.936958470271886,joynt flirtet volt obyekt liqet yogurt azbest iyet,t ut ot et ot ut,7.130484988452656,2.7136258660508084,39.33197219099002
+combined,he,spelling,6,1124,8.39557812966836,zmn ibn zqn jin zun ifnun idkun oyen,n an an on on en ,6.52491103202847,5.160142348754448,40.20445389088862
+combined,he,spelling,7,1133,8.462802509710189,febr zhr zkr zmr wrr zair ipur repertuar,r er er ar ar ir ,6.057369814651368,2.736098852603707,38.412297031821346
+combined,he,shape,1,676,5.049297878697341,halluyah adallom shasaat raashan maatsar naimmod neetsar migbaat,,7.755917159763314,35.50295857988166,47.24783588368325
+combined,he,shape,2,8889,66.39527935464595,samukh hivhev havhav jingel hirtiv shilav nirtav temekh,,6.559793002587468,1.023737203284959,37.04988858418567
+combined,he,shape,3,3823,28.555422766656708,amorfi organi olimpi islami otenti alergi enoshi apropo,,6.512163222600052,100.0,47.22915085679788
+combined,hi,spelling,1,2501,8.74659019374694,savgrh sapmukt sapeks saimpu sazis sabdkos sahsa sap, s sa sa sam san sar,7.063974410235906,50.699720111955216,41.59974040035792
+combined,hi,spelling,2,7897,27.617682031195354,vidyutabhiyanta asavdhanta antratarkiyabadal avaidhta anubhvahinta vidhanta admihoyacuha dimbagranthiya,ya a ta o iy ya ,6.802076738001773,54.28643788780549,44.53835809138613
+combined,hi,spelling,3,1939,6.781142897111282,manjul manzil manjil manhus manjh maigma mahrum muqim,ma m ma man mar mu,7.185662712738525,55.6988138215575,43.17682547752108
+combined,hi,spelling,4,2922,10.21892704763237,kirloskar kudkar koskar kuredkar kikar karzar kahkar kar,ka r ar ar k ka,6.811088295687885,32.95687885010267,40.77705663232376
+combined,hi,spelling,5,4384,15.331887808631182,uci olci hui qulfi elci uncai qaici ciregi,i gi gi eg ga ng,6.835310218978102,94.6852189781022,46.598727836895485
+combined,hi,spelling,6,3563,12.460656081695461,peraj paramprae paramprao pavitra prasnapatra prakrtikupagrah paitra pinjra, p ra pa pa pr pra,7.361212461408925,55.82374403592478,41.40818397810301
+combined,hi,spelling,7,3044,10.645589983912709,hone inhone emele ole qile isne zile qafile,e ne eva ev nev val,7.386333771353482,97.30617608409987,47.0107517409587
+combined,hi,spelling,8,2344,8.1975239560747,zina ibna xazana qaidxana nucna apnana ugna ubna,na na a ana rna rn,7.534129692832765,87.28668941979522,42.39485138460456
+combined,hi,shape,1,7722,27.005665524235855,sadikarna balatkari satarkata jalapurti vastukala nikaljana pichejana jadugarni,,9.625744625744625,88.9018389018389,43.098897092257104
+combined,hi,shape,2,11410,39.90347625375953,baindi phailo pahluo phaila bharya sabhao paudho phaili,,5.984750219106047,99.8510078878177,49.89571911679712
+combined,hi,shape,3,9462,33.09085822200462,voltas taksak maqruz nirjiv mumtaz godrej khadim mukand,,6.229127034453604,5.157471993236102,37.0758182727111
+combined,it,spelling,1,3992,19.72137140598755,nubi zuiki ebbi wiki kai huawei wii hawaii,i ti ti ni li ni,7.7131763527054105,94.56412825651303,45.84522544530797
+combined,it,spelling,2,5796,28.633534235747454,zoo yahoo who ugo quo hugo equo ufo,o to to no no ato,7.549171842650104,88.81987577639751,44.7314671564154
+combined,it,spelling,3,4381,21.643118268945756,nba qua haha hahaha equa buddha uefa nuda,a ta ta ia ra ata,7.353343985391463,94.08810773795938,46.16831962072774
+combined,it,spelling,4,6073,30.001976089319236,zoe nube eye joe blue jake ebbe ovunque,e re re te te ne ,8.039189856742961,88.24304297711181,45.1600660463667
+combined,it,shape,1,1691,8.353917597075387,coordinamento continueranno abbigliamento intellettuali nellimmediato insufficienti aggiornamento ripercussioni,,12.31224127735068,99.76345357776464,44.89934522964285
+combined,it,shape,2,3014,14.889833020452524,ciotola piaceri guidano fiducia rimedio tiberio riunita mediano,,5.982415394824154,99.86728599867286,55.791197116678205
+combined,it,shape,3,3546,17.51803181503804,arresta cassina cinelli fumetto polacca sorrisi delleta inganno,,7.889452904681331,100.0,42.49105855916348
+combined,it,shape,4,4440,21.934591443533247,imbarco carpisa bontoni risorto frenata proraso impasto sospesi,,7.486486486486487,100.0,43.66425841425842
+combined,it,shape,5,1828,9.03072818891414,hector castel edward mister sabelt merlin doping milton,,5.283916849015317,0.0,35.3608312730304
+combined,it,shape,6,1197,5.91344728781741,invadere avanzare invocare overdose invitare evidente avanzate esigenze,,8.568922305764412,99.91645781119465,48.68206888257014
+combined,it,shape,7,2213,10.932714158679973,vivibanca prevedeva dividendo divertiti ricevendo inventato pensavano ritrovata,,8.507455942159964,100.0,45.6694612060631
+combined,it,shape,8,2313,11.42673648848928,fatiche punisce pugnale poterle fareste persone pulisce morente,,7.251621271076524,99.95676610462603,45.913358150712234
+combined,ja,spelling,1,6618,10.416142029715436,zokuryukekkaku gyakuzoku gokuaku byakuroku zokuaku gedokuyaku gakusoku yakusoku,ku ku aku oku ak ok,8.64702326987005,93.83499546690844,50.92293396897152
+combined,ja,spelling,2,6120,9.632334424578191,ippozutsu ozutsu zutsu oiutsu tsutsuizutsu omutsu outsu unpitsu,ts tsu su su ats its,9.226143790849672,94.34640522875817,46.566364738290005
+combined,ja,spelling,3,16784,26.416519768320324,araigami uzagarami garami amakarai kiwamarinai onmaitareiyasowaka yamuniyamarenai tamaranai,i a ar ai ai ki ,7.369816491897045,99.38632030505244,54.769230215415924
+combined,ja,spelling,4,8866,13.954293628808864,ressuru iedesuru zessuru nessuru uruou jogesuru uru appuru,ru ru uru sur ur u ,9.656440333859688,99.87593052109182,50.40569796100806
+combined,ja,spelling,5,8773,13.807919919415765,odio ouo popo oyozuregoto aouo pao esoragoto apo,o to to ko ko yo ,7.510429727573236,98.68915992248945,51.85334138764952
+combined,ja,spelling,6,9418,14.82309242004533,shimauchi shitchi shiuchi chirashizushi shinchi botchimeshi shichi shinuchi,hi shi sh hi chi ch,8.992142705457635,92.22764918241666,45.507662755437174
+combined,ja,spelling,7,6957,10.949697809116092,anzenpin unn zannen jankenpon opun anzen zenwan wanren,n en en an an in ,7.335201954865603,15.107086387810838,43.72890879993166
+combined,ja,shape,1,7001,11.018949886678419,carenex kawajan makaron kamisan rebijin dekopin rikugun sekibun,,7.339522925296386,0.0,42.854658276383745
+combined,ja,shape,2,22843,35.95284563082347,kagiana rakurai kousagi hatazao daijima zokumei zokumyo tekisei,,6.661822002363962,99.99124458258547,57.002580211987905
+combined,ja,shape,3,15377,24.20202719717955,balmuda tsunemi hamashi senichi shigeta shigemi tetsuto tetsumi,,7.79983091630357,100.0,45.21115017229344
+combined,ja,shape,4,12151,19.12459078317804,keihatsusuru daujingusuru sashihikaeru teichakusuru haishokusuru teiketsusuru ryuketsusuru dosatsuryoku,,11.873590650975228,97.65451403176694,48.86260277408409
+combined,ja,shape,5,6164,9.701586502140518,tekkokagi kekkafuza kirowatto zebibitto makasatta niramekko rebarejji makkoruri,,9.220149253731343,94.59766385463985,46.20110524429809
+combined,kn,spelling,1,394,12.251243781094526,ymii qpiai flybi ucci fermi tili idli iti,i ti di ti ri li ,5.817258883248731,95.68527918781726,47.27514448326631
+combined,kn,spelling,2,998,31.03233830845771,employee flooresense welcome customique glossysphere centapure conference xtreme,e le re te s le ,6.7044088176352705,54.30861723446894,41.870122760064405
+combined,kn,spelling,3,1215,37.77985074626866,ganakayantra lovcia ajja apaharana antahkarana finsamudra vaiyakarana vyakarana,a ra na ra na an,6.487242798353909,89.05349794238683,46.520923520923525
+combined,kn,spelling,4,609,18.936567164179106,ujju iju jompu ivu uppu jogu kusuvu juju,u lu lu su su du,5.901477832512315,97.04433497536947,48.75252962691387
+combined,kn,shape,1,431,13.401741293532337,tinnisu arsassu sirassu madattu toppige dattisu ginnilu hittale,,6.396751740139211,100.0,43.195511629386345
+combined,kn,shape,2,636,19.776119402985074,kirana goloka jivana savara hijada nikira vivaha cilaka,,5.584905660377358,100.0,49.2941998602376
+combined,kn,shape,3,667,20.74004975124378,haudu baigu sobay neyge railu pyade daily hatye,,4.856071964017991,99.55022488755623,55.52812879274648
+combined,kn,shape,4,253,7.866915422885572,bowring blusync cogcons gluster gutgard melting singing repbots,,5.782608695652174,1.185770750988142,26.085985819187396
+combined,kn,shape,5,363,11.287313432835822,eroplen estalon edutris elastic ocibest ituring infosys insugen,,7.333333333333333,0.0,41.60915760089314
+combined,kn,shape,6,401,12.468905472636816,echoplexai naisargika dhanyavada ankanakara ankaganita amlajanaka ankaganaka angadikara,,9.87281795511222,98.00498753117208,47.83759052627323
+combined,kn,shape,7,465,14.458955223880597,bridgei conga tanti fermi citra natha flybi prema,,6.079569892473118,100.0,40.28733572281959
+combined,ml,spelling,1,2691,27.30593607305936,udajam jadam gajam dimbam rogam yogam gudam bimbam,am m am nam ram ana,8.471200297287254,2.6012634708286884,41.69757962108884
+combined,ml,spelling,2,4042,41.014713343480466,mrtasanjivani kristyanpalli tolilalisanghatana sancaradurabhasini sitikarani jivitapankali suriyani pharmasi,i n an l ti ta ,7.0482434438396835,69.4458189015339,44.8862016044803
+combined,ml,spelling,3,1386,14.06392694063927,ekuka mokuka ukkuka okkuka ekkuka orkkuka olukuka itukkuka,ka uk uka ka a kuk,9.081529581529582,97.25829725829726,47.522764786571024
+combined,ml,spelling,4,1736,17.615423642820904,jju ijju ophu imeju rju redu lodu rodu,u tu tu ku pu ru ,7.157258064516129,96.83179723502305,45.952054970420384
+combined,ml,shape,1,1524,15.464231354642314,plotein rebound sathyam campyan dantyam nyutron bhagyam matsyam,,6.315616797900263,18.635170603674542,43.928197422291916
+combined,ml,shape,2,1082,10.979198376458651,dvipasamuham karincirakam kolivelampal jivacaritram bharanakutam cempakaraman bahulagrivam pariskaranam,,11.88724584103512,20.055452865064698,42.1452465628055
+combined,ml,shape,3,1683,17.077625570776256,maulika sainika vairagi vanijya vaidika vyapari kanyaka paijama,,5.994058229352347,99.76232917409388,55.9942836591678
+combined,ml,shape,4,1161,11.780821917808218,avarkal akbamax oksijan isvaran ankusam ajnanam ankanam ambujam,,7.073212747631352,8.785529715762273,42.35925142901887
+combined,ml,shape,5,1172,11.89244038559107,praudhi chagala dustata calgari dhirata cempuli bharana susrusa,,6.205631399317406,100.0,40.922068072238716
+combined,ml,shape,6,1729,17.54439370877727,kutruseytti kaitaccakka bhagyakkuri kutunnuka cirikkuka kutikkuka katukkuka kutukkuka,,10.057258530942741,100.0,44.464154762688516
+combined,ml,shape,7,1504,15.26128868594622,turappan maruttan entennal natattam purattal mulappal ampittan tatassam,,7.212765957446808,48.0718085106383,38.87842137177243
+combined,mr,spelling,1,3303,44.246483590087074,ardenia anivarya havamansastradnya pratinidhitva aksharyatra pratidhvani raktavahinya ainra, a a ra va ha i ,6.314562518922192,54.76839237057221,42.670111959795136
+combined,mr,spelling,2,525,7.032819825853985,maxgrip mazapic maxflow magic mahyco maxfresh multimax max, m ma ma man me mu,6.291428571428572,50.095238095238095,40.56648800934516
+combined,mr,spelling,3,691,9.256530475552578,une ugne one hone otne yene okne lutne,ne ne e vne vn avn,6.578871201157742,96.67149059334298,41.622186705399436
+combined,mr,spelling,4,693,9.28332217012726,safecup saperix safety saiv sau saph saphed sap, s sa sa su su sam,6.31024531024531,54.54545454545454,41.05277994506413
+combined,mr,spelling,5,597,7.997320830542532,kalokh kalokhe kac kncpp kaitlib kau kaph kautuk, k ka ka kh kh kar,6.180904522613066,59.12897822445561,40.79617874215864
+combined,mr,spelling,6,1656,22.18352310783657,intelligencenode ocusorb finolex ecologico economic electrorush wecfo ofemro,re er te in en c,6.965579710144928,34.54106280193236,40.05038750323277
+combined,mr,shape,1,1697,22.732752846617547,mulaksare tharavane prakasanu xcelerate patkarane jhurakane ghadavane manobhave,,9.017088980553918,75.07365939893931,41.934132941403554
+combined,mr,shape,2,2908,38.95512391158741,aptech saphed dhanin mangat sadhan gabhan sulabh nirodh,,5.65302613480055,8.631361760660248,36.4082798410515
+combined,mr,shape,3,2205,29.537843268586737,tambya grahya nyunta stutya ladhai surmai mhaisa pandya,,5.330612244897959,99.9092970521542,48.42239858906526
+combined,mr,shape,4,655,8.774279973208305,baaslab seagull canteen farmees mehboob passion nourrir freedom,,7.341984732824428,48.091603053435115,40.178875831547586
+combined,nb,spelling,1,2700,13.438853217858743,noyer eier duer jer javier acer naboer your,r er er ter rer ker,7.628148148148148,1.7777777777777777,36.75844739609789
+combined,nb,spelling,2,2936,14.61350853616047,exit cut autoritet ugift wait giftet eit fakultet,t et et rt tt rt,7.4717302452316074,1.5667574931880108,33.136240842502545
+combined,nb,spelling,3,4282,21.313025732915236,juice jackie que eye zoe cafe eie nye,e ne ne te re ene,7.408687529191966,96.66043904717422,43.154485287093095
+combined,nb,spelling,4,2485,12.368722313473695,naboen juryen jomfruen noen dusjen queen wien duoen,n en en on ten on,7.872032193158954,1.488933601609658,36.70585234790279
+combined,nb,spelling,5,6343,31.571350355880742,eia columbia wwf juda ciao way nokia uefa,s a l d k es ,6.425981396815387,26.249408797099168,35.99035395128355
+combined,nb,spelling,6,1345,6.694539843711114,fjerning engineering ingenting fengsling going gjerning gaming fucking,ng ing in ng g nge,8.973234200743494,13.159851301115241,33.45731072419472
+combined,nb,shape,1,3244,16.146533273605097,bennett stammet premiss smittet griffin frosset terreng fremmet,,7.39272503082614,7.737361282367447,31.138862250915274
+combined,nb,shape,2,3833,19.07819421631576,forvist solvang skyldes forsokt fjernet jenkins folkens hjernen,,6.647273675971824,1.9566918862509786,31.15821948003007
+combined,nb,shape,3,4865,24.214822557363995,monter hesten soldat logner testen utsagn irland ringen,,5.906680369989722,0.041109969167523124,36.82554364671528
+combined,nb,shape,4,3239,16.12164650838684,redaksjonen resepsjonen bokstavelig norskehavet enkeltsaker ekspedisjon avgjorelsen katastrofen,,11.65050941648657,27.138005557270763,37.67747730844308
+combined,nb,shape,5,3703,18.431138320641082,taperne gregory montere scenene forfore lengere martine turisme,,6.5112071293545775,99.86497434512557,45.15332328726874
+combined,nb,shape,6,1207,6.007665123687223,garcia borneo gambia lisboa spania sergio sophia bosnia,,5.471416735708368,100.0,47.21123348712412
+combined,nl,spelling,1,7084,34.968901174844504,catalogus functionaris database cats cause nsa nationalisme televisieprogrammas,s e ie c a ti,6.775691699604743,44.28289102202146,41.69688957564286
+combined,nl,spelling,2,9089,44.866225688616844,goldberg dertig eerbetoon werelderfgoedlijst feliciteert symboliseert fungeert oerwoud,t er d r g er ,7.8294641874793705,19.34206183298493,38.32671508465906
+combined,nl,spelling,3,4085,20.164873136538652,yen frozen fatsoen jen zen turnen adyen zgn,en n en ten den gen,8.239902080783354,1.6401468788249693,39.193727276933984
+combined,nl,shape,1,3673,18.1311086977984,groenleven verdienden vuilnisbak bouwkundig buitenwijk buitenkant interviews convention,,9.477811053634632,0.2722570106180234,38.603610897376214
+combined,nl,shape,2,3912,19.310889525125877,limburg growind fryslan renmans tendens winters handelt spencer,,5.892126789366054,0.7157464212678937,27.515000833635806
+combined,nl,shape,3,3530,17.425214729983217,mywheels fungeert bestuurt dossiers beeldend spoorweg winnaars stoornis,,8.06770538243626,1.189801699716714,39.36968634135772
+combined,nl,shape,4,1793,8.850824365682692,uitdrukkingen ontwikkelaars striptekenaar verantwoorden levensverhaal gelijkwaardig overgeplaatst onverantwoord,,12.747908533184606,38.315672058003344,40.449915311008674
+combined,nl,shape,5,3156,15.579030506466582,andere online opname opende oplage iphone agency almere,,6.8776932826362485,100.0,47.35526373359073
+combined,nl,shape,6,1039,5.128837989929904,sophia trauma garcia puerto murcia bilbao mierlo marcia,,5.479307025986525,100.0,50.139096813784015
+combined,nl,shape,7,3155,15.574094185013328,manen genot loten merel tirol weber basel begaf,,5.142313787638669,0.0,44.8049078057002
+combined,pa,spelling,1,787,9.216535894132802,sem saiv sauio sep seu softsway sauo sagird, s sa sa su su sar,5.944091486658196,53.87547649301143,42.31873660717371
+combined,pa,spelling,2,1151,13.479330132333997,karxana kaihna kanuna hickana kana kanna karna lurhkana,na na ka ka k ana,6.095569070373588,74.71763683753258,43.19512204177712
+combined,pa,spelling,3,2861,33.505094273334116,braverdale airblue dahistagarad isqo diragh zico behudgi ridervibe, b da ba ba v l,5.608528486543166,60.398462076197134,42.68338930692451
+combined,pa,spelling,4,569,6.663543740484834,poof ptv poztev pairo parlo parso pappa prosec, p pa pa par ph ph,6.186291739894552,60.80843585237259,40.464189121806356
+combined,pa,spelling,5,840,9.837217472771988,yan geyan jumeyan jogeyan aiyan lulheyan roiyan cihreyan,n an an ya iya iy,6.860714285714286,9.404761904761905,45.22265588595475
+combined,pa,spelling,6,1020,11.945192645508842,zilha olha iha ajiha uha oha tharha ojha,ha kha ha har ha h,6.419607843137255,64.41176470588236,39.00520327423442
+combined,pa,spelling,7,597,6.991450989577234,maximus maf mazid mim mom magro maph mail, m ma ma man mar mas,6.067001675041876,53.43383584589615,42.22810690147374
+combined,pa,spelling,8,714,8.36163485185619,tarbiata taitho tatta totta tabiata tattu tarjih taxt,ta t ta tar tt tta,6.182072829131653,58.96358543417367,42.28786269752656
+combined,pa,shape,1,3290,38.52910176835695,malech munhon flycam fatbit prapat sadhan dahsat filhal,,5.806990881458966,5.288753799392097,38.108562157194385
+combined,pa,shape,2,3516,41.17578170745989,bandio bandia lainda laindi bahria tandua ghauna tainda,,5.87514220705347,100.0,48.53616534537588
+combined,pa,shape,3,1733,20.29511652418316,bhullio bhullia phussa chatti challi bhulla chaddo bhanna,,6.834968263127524,66.01269474899019,37.685780043839486
+combined,pl,spelling,1,12931,64.29175160344056,niedopuszczalne niewiarygodne podobienstwa powszechnie sredniowiecza przypuszczalnie zwyciestwa niemozliwa,ie p ni z po za,7.926455803882144,59.90255974015931,41.444689327920415
+combined,pl,spelling,2,7182,35.70824839655944,gatunku klimatu uniwersytetu filmu jogurt helikopter betonu ilu, k i ra m ko re,6.856307435254804,66.37426900584795,41.75619153092183
+combined,pl,shape,1,4059,20.180977477253517,bratem resort shadow butach dowcip stolem manewr lasach,,5.4210396649421035,10.914018231091402,35.01521212903327
+combined,pl,shape,2,3704,18.415949883160145,oknoplast kolporter pojemnosc zaznaczyl prezentem koncertow rozmowach prezydent,,9.232991360691145,0.0,36.77101460932868
+combined,pl,shape,3,4334,21.548252374086413,niezbedne dzialacze dokladnie zachodnie zdarzeniu zolnierze kreatywne dzialaczy,,8.50507614213198,100.0,43.27561785931313
+combined,pl,shape,4,547,2.71963406751852,plynnie hillary oddechu poddane poddany obronne terroru college,,6.888482632541133,65.08226691042047,43.5169946344535
+combined,pl,shape,5,4065,20.210808929548055,spelniaja slaskiego zachodnia zolnierza bliskiego nierzadko zatrudnia wojciecha,,8.684624846248463,100.0,41.58719724711693
+combined,pl,shape,6,3404,16.92437726843335,powoli hahaha gitara celowo lidera wypada natura dorota,,5.759106933019977,97.38542890716803,52.019794492620576
+combined,pt,spelling,1,3636,17.996436349237776,nua zika nba xuxa oba yoga fuga julga,a ia da ia ra da,6.987073707370737,95.59955995599559,49.12579742406475
+combined,pt,spelling,2,3581,17.72421302712334,zoo woo kiko uno juizo hbo julgo nuno,o do do ao ao ndo,7.635855906171461,96.34180396537279,49.014831936501864
+combined,pt,spelling,3,1732,8.572559889130865,bear efetuar nuclear fear year gozar jaguar war,r ar ar er or tar,6.982678983833718,14.203233256351039,41.41224201126049
+combined,pt,spelling,4,1641,8.122154028905168,gentilmente urgentemente eventualmente aumente imensamente plenamente frequentemente novamente,nt ent en nte te te ,9.13893967093236,72.8823887873248,43.131744113704535
+combined,pt,spelling,5,1651,8.171649178380518,jogos nos oculos nucleos noturnos olhos tumulos fluxos,os os s dos mos tos,7.963658388855239,7.7528770442156265,42.216628263720935
+combined,pt,spelling,6,1654,8.186497723223123,nuas was luas boas urnas has nas blusas,as as s das tas cas,7.473397823458283,7.496977025392987,41.57661841383123
+combined,pt,spelling,7,4578,22.65887942981588,zumbi television need netflix guillermo belem olhe luxemburgo,m e am l u em ,6.557667103538663,48.995194408038444,44.40100889232606
+combined,pt,spelling,8,1731,8.56761037418333,eyes japoneses espioes hughes nunes unesp japones juizes,es es res s oes oe,8.265164644714039,31.600231080300407,43.34441467278658
+combined,pt,shape,1,10939,54.14274401108691,continua coisinha cardiaca porcaria cardapio birmania maldicao caldeira,,7.496480482676661,100.0,49.49655815732669
+combined,pt,shape,2,9265,45.85725598891309,adminer inserir adaptar apanhar enganar estilos afirmam amantes,,7.3041554236373445,5.083648138154344,40.14789409575289
+combined,si,spelling,1,168,13.907284768211921,sahodara issara sayura rakusa ryzera impra sukra sikurada,ra ra sa da sa da,5.660714285714286,91.66666666666666,45.37226001511715
+combined,si,spelling,2,342,28.311258278145694,makuluwa maduruwa kuhumbuwa pihatuwa kuduwa amaruwa unuhuma maluwa,uwa uw u ma ma na ,5.538011695906433,89.47368421052632,46.68708646778823
+combined,si,spelling,3,147,12.168874172185431,jiwaya wyaghraya yuropaya gtaya carmaya laya snehaya premaya,aya ay ya ya ray lay,7.26530612244898,97.95918367346938,63.23676512452021
+combined,si,spelling,4,86,7.119205298013245,iya yoniya kriya udkkiya niliya prthiwiya idiriya swamiya,iy iya ya ya liy riy,6.813953488372093,94.18604651162791,65.99718111346019
+combined,si,spelling,5,104,8.609271523178808,oyala yela lla ela kulala pallala kalla demala,la la al ala ll lla,6.144230769230769,87.5,47.60662948162949
+combined,si,spelling,6,215,17.79801324503311,field rooster ceypetco fiero cocomi sltmobitel airtel ceylinco,i s l n on te,5.7627906976744185,46.04651162790698,42.275090542532396
+combined,si,spelling,7,146,12.086092715231787,trsnawa osawanawa puccanawa iranawa neranawa kiranawa iccawa pinanawa,awa aw naw wa wa na,8.404109589041095,100.0,49.43350884275541
+combined,si,shape,1,1018,84.27152317880795,dahama pahala sumuwa demala cocomi wehera bohoma mudali,,6.3388998035363455,100.0,51.87831255734007
+combined,si,shape,2,190,15.728476821192054,dilmah carson cancer dilmah singer salfar aprel almar,,6.057894736842106,1.5789473684210527,36.87625970520707
+combined,sv,spelling,1,6378,31.62278744608062,columbia dolja nokia cia nobia olympia olja coca,a na l na ka k ,6.556914393226717,57.55722797115082,38.06053753203555
+combined,sv,spelling,2,2867,14.214884228271108,effect cut outfit njut wait out njot exklusivt,t et et at at gt ,7.4004185559818625,2.127659574468085,32.63168114970168
+combined,sv,spelling,3,2714,13.456294313054688,alingsas casino nils avvisas cookies tvingas niclas ukrainas,s as ng as ng g ,7.120486366985999,6.595431098010317,32.255374829048264
+combined,sv,spelling,4,2857,14.165303188060886,oknen nojen ugnen amnen donken csn nosen juryn,n en en an on ten,7.783339166958348,2.135106755337767,36.76069894759854
+combined,sv,spelling,5,2882,14.289255788586445,eur your nmr armeer jfr our jour noir,r er ar er ar ter,7.524635669673837,2.1512838306731434,36.149158825241074
+combined,sv,spelling,6,2471,12.251475035946255,rymde rusade regnade cafe due code jude vrede,e de de ad ade re ,7.58761634965601,78.87494941319304,41.90061445300233
+combined,sv,shape,1,5885,29.178442163716596,scalado profoto interna absurda forenta rimliga bitarna biltema,,7.057434154630417,99.91503823279524,43.51632701139568
+combined,sv,shape,2,14284,70.8215578362834,tronen random ungern carter genrer ginger hector tranad,,7.245939512741529,0.7210865303836461,33.6387742929497
+combined,ta,spelling,1,1042,10.625063729988783,real hmdglobal elal ikal molal kelvikal health ivarkal,l al al kal tal yal,7.718809980806142,15.834932821497121,44.40383160653107
+combined,ta,spelling,2,1912,19.496278168655042,hamsam steam sazm gem freedom boom esim webamigo,am m am tam kam ram,8.085774058577407,3.8179916317991633,43.699373712523915
+combined,ta,spelling,3,2130,21.71918017742429,bluu orzu iklu icupetu elumpukkutu ecu ippolutu lucu,u tu tu pu pu ru,7.446478873239436,94.41314553990611,46.86719727999761
+combined,ta,spelling,4,2434,24.819006831854797,eri stri hijiri risi moolgiri sri sri civapujaiyilkarati,ti ti i r ar a ,6.880854560394413,71.89811010682004,45.7783024934715
+combined,ta,spelling,5,1024,10.44152136229224,wangs indian onan bahwan annan banyan emtan anan,an n an tan kan ank,7.4794921875,42.28515625,44.93597217132525
+combined,ta,spelling,6,1265,12.898949729784848,siphai etai rekai uykai imcai otai ikai mejai,ai ai i tai lai mai,8.162055335968379,97.31225296442688,55.281342995693386
+combined,ta,shape,1,1383,14.102171918017742,cotanai culurai menilai nerimai taymoli pacumai cutalai mulumai,,6.000723065798987,100.0,58.275853254161284
+combined,ta,shape,2,1171,11.940450698480676,maison cisyan sasyam salyam teynir notion tailor tailam,,6.098206660973527,26.558497011101622,51.50819836772015
+combined,ta,shape,3,1088,11.094116447435505,tennatu natippu patuttu talattu nallatu ceruppu pinnale pucippu,,7.440257352941177,100.0,44.53808701510907
+combined,ta,shape,4,1080,11.012542061792598,tarkolaipannu vataipparuppu nalaikkalittu verrilaipakku puttaikkinaru nulaivuttervu kakkayvalippu tailamirakku,,12.803703703703704,70.92592592592592,45.92026529016983
+combined,ta,shape,5,710,7.239726725808096,calash caplin cinedb tintum nampal cultan corpam pimpam,,5.649295774647888,11.408450704225352,33.79483974554397
+combined,ta,shape,6,1134,11.563169164882227,mannavan mavattam viruppam nerukkam kutikkal tikkatal kummalam vemmanal,,8.339506172839506,0.0,39.498554062046125
+combined,ta,shape,7,1749,17.834200061180788,kulumam kavatam coconiq katinam novynix kavarin kutikal kuripar,,7.284734133790738,30.98913664951401,46.13186143632114
+combined,ta,shape,8,1492,15.213622922402365,temmati appappo tattiri pinnani tirutti munnani cammati rattiri,,7.053619302949062,100.0,45.96889761266437
+combined,te,spelling,1,1645,8.49426830527729,iam sighram sirojam ghoram jham hiram hemam iham,m am am ram nam yam,8.167173252279635,0.060790273556231005,41.429952996972865
+combined,te,spelling,2,3908,20.179696375090366,ojamu urojamu emu lodhramu ropamu amramu sirojamu sighramu,mu amu mu am u nam,9.65353121801433,99.84646878198568,47.786201711600036
+combined,te,spelling,3,3480,17.969637509036456,etyqa libiza tea iclevia teevea tonka tenka tailapayika,a ta la ka na ra ,7.214080459770115,94.51149425287356,47.254394996928625
+combined,te,spelling,4,2464,12.723329546628111,icfai emi lemi oyi igi lki osi leki,i ti di ti di ni ,7.3664772727272725,96.38798701298701,47.04225864983657
+combined,te,spelling,5,2716,14.024579159351442,ilu ollu llu jejelu otlu rolu elu rodlu,lu lu ulu alu ul al,8.724594992636229,99.37407952871871,47.626617136071495
+combined,te,spelling,6,1805,9.320458535577817,odu yeedu ledu idu edu umedu jiddu redu,du du udu ud ndu adu,9.193351800554016,99.39058171745152,47.211055985457165
+combined,te,spelling,7,1109,5.7265310337705255,yocincu coppincu heccincu rucincu cupincu inkincu cumbincu chedincu,inc nc cu in cu ncu,8.804328223624887,96.75383228133454,42.976448834203566
+combined,te,spelling,8,2239,11.561499535267995,turutu urukonu turu nitturupu ennuru gurutu tirugubotu turupu,ru tu tu ru vu vu,7.445288075033497,92.85395265743635,47.080535890815106
+combined,te,shape,1,982,5.070742538469482,sosalijam kujavaram lalajalam rucikaram bidarikam pedarikam gurukulam nudikaram,,8.824847250509166,0.0,47.05203655814654
+combined,te,shape,2,2862,14.778477744500671,fidoncy imrupty mathamu hastamu catralu gantulu pranalu nandulu,,7.520265548567435,100.0,41.72827260091411
+combined,te,shape,3,1831,9.454714448001653,kurupi varada venuka varata vivana vivena varuni padavi,,7.03003823047515,100.0,48.98031227222926
+combined,te,shape,4,3311,17.096974078281523,caneose goalify nanyamu paibadu saucamu sunyamu sisyudu satyamu,,6.528843249773482,100.0,54.8565107331341
+combined,te,shape,5,3175,16.394712382526077,palukulu rajaraju tatakulu natakidu vepanune kokilalu mukulamu malikalu,,7.986456692913386,100.0,49.10365059262698
+combined,te,shape,6,2980,15.38779303934731,afirmelle pippalamu serebelle intiguttu marammatu topipettu cuttamulu gaddagoru,,8.193959731543623,100.0,43.372036986130944
+combined,te,shape,7,1147,5.922751213466901,silpam bharat sirsam dandam dantam singam bismat pitham,,6.75588491717524,0.0,34.56745811584521
+combined,te,shape,8,3078,15.893834555406382,caitrasakhudu bhagyavantudu vyabhicarincu madhyavartulu prajasvamyamu maikrolitarlu vidyadharundu sasisekharudu,,12.650747238466536,99.18778427550357,45.85974934455462
+combined,tr,spelling,1,8304,41.32371236626027,ingiltereye eglence ingiltere ingilterede incelemelerde erciyes erkege mercedes,er le e de en ler,7.389330443159923,49.85549132947977,45.13797429854893
+combined,tr,spelling,2,11791,58.67628763373973,muslumanlara ortaklasa mutlaka galatasarayda naruto carrefoursa anadoluya kaynaklardan,ar la a an ma ya,7.154524637435332,46.64574675600034,46.287158432338956
+combined,tr,shape,1,9143,45.49888031848719,leonardo paylasti yagmurda bayramda yardimci cografya yanginda yaptirdi,,7.4125560538116595,99.98906267089576,50.208940303483864
+combined,tr,shape,2,10952,54.50111968151281,iltifat isdemir ogrenir unluler ulasmis ogretir alemdar oldurup,,7.117147552958364,4.547114682249817,42.14182637473576
+combined,ur,spelling,1,738,8.798283261802576,hae happy hauz hatdharm hajj hajv hans haftv,ha h ha han dh dha,6.5257452574525745,58.80758807588076,40.962111612172016
+combined,ur,spelling,2,725,8.643299952312828,sauq sau sajde sax sag saffroy sky safhe, s sa sa su sar su,5.88,48.137931034482754,42.135902794523474
+combined,ur,spelling,3,3561,42.453505007153076,aiskirim dairatulmaarif alaihdagi firdaus apnigalatise praimriiskul ablagerasmi vilayatibaingan, a k p r da d,5.873350182532996,50.26677899466442,45.15600751101571
+combined,ur,spelling,4,584,6.962327134000954,baje bag babu bap baig bacce baba baqi, b ba ba bar ban bad,6.13013698630137,51.369863013698634,42.198674361496685
+combined,ur,spelling,5,564,6.723891273247497,taj tapu tapidiq trp taq taxliq taye taus, t ta ta ta tar tab,5.897163120567376,53.191489361702125,43.36548498782541
+combined,ur,spelling,6,555,6.61659513590844,outwear litswear umr olper aehqar oscar buxar nuclear,r ar ar dar ir tar,6.09009009009009,0.36036036036036034,39.398310148310145
+combined,ur,spelling,7,743,8.85789222699094,meg mdj majmua mez moby majmue moxpic mauqa, m ma ma mu mu mas,6.545087483176312,45.356662180349936,42.886119780258674
+combined,ur,spelling,8,918,10.944206008583691,nicorna napna nana nacna nabina updesdena ugna apnana,na na  n na a ana,7.19281045751634,78.10457516339869,43.66247961139349
+combined,ur,shape,1,955,11.385312350977587,qaumparasti bainulmulki baithakxana bankislami ehsaskarna hargiznahi inkarkarna agrahkarna,,10.362303664921466,67.32984293193718,44.8958000829364
+combined,ur,shape,2,3658,43.60991893180734,atlas anmol afsar ilham udham antim insan ahsan,,5.452159650082012,3.253143794423182,38.13723326366848
+combined,ur,shape,3,3160,37.67286599904626,tendua baunga surmai falsai mitrai bahnoi nandoi bhaina,,5.537974683544304,100.0,49.28766073940125
+combined,ur,shape,4,615,7.331902718168813,ittihad ittisal anannas ittiham dopatte nihatte mahalle badmaas,,7.164227642276423,49.91869918699187,42.86728312338069
+combined accents,all accents with 800+ words,sound,1,3883,14.439238435222371,tɝkmən tɝdʌkən ɪntɚkənɛkʃən ɪntɚækʃən kɛtənən θən lʌntʃən lʌntʃən,ən n n ən ʃən ʃə,,,
+combined accents,all accents with 800+ words,sound,2,5572,20.719916703852448,əsitl̩sɪstəin sənskrɪt̪ əstɪr spɑtlɪs sɒsnɒvjɛts sʈəʋ pɚsɪstəns pɚsɪstəns,s s s st əs ɪs,,,
+combined accents,all accents with 800+ words,sound,3,11311,42.060835936337945,ɝθ θɒ ɪlektɹəʉmæɡnətɪzm̩ wiːlbæɹəʉ θɹɪlə θɹɪlə heliːkɔptəɹ mɑɪkɹəʉɡəmiːtəfɑɪt,b b ʉ l ɡ d ,,,
+combined accents,all accents with 800+ words,sound,4,2316,8.612226684515841,naɪðə naɪ namacɪra laɪx əplaɪ aɪonə aɪdl̩ laɪnʌp,a aɪ ɪ la ɹa aʊ,,,
+combined accents,all accents with 800+ words,sound,5,2514,9.348505131637662,ɖo ɖo moʊːsioʊːn əknoʊ oko θɝoʊ noʊə no,o oʊ oː ʊ ɹo ʊ ,,,
+combined accents,all accents with 800+ words,sound,6,1296,4.819277108433735,əd͡ʒɝn d͡ʒɪə nʌd͡ʒ ɝd͡ʒ vɝd͡ʒ d͡ʒiɹ d͡ʒɔɾd͡ʒə nɐd͡ʒ,͡ʒ d͡ d͡ʒ ʒ ͡ d,,,
+combined accents,"same words, American and British",sound,1,2191,18.258333333333333,niːthɜːɹd səluːtətɔːɹiːən tiːspuːn səljuːtətɔːɹiːən ɹiːəsɜːt fuːtənɑːɹi liːənɔːɹə ɹɪsɜːpiːn,ː ɑː ɔː iː uː ɜː,,,
+combined accents,"same words, American and British",sound,2,1097,9.141666666666667,tʊənɪkeɪ ðeɪ̯ ðeɪ̯ əteɪn əteɪn eɪ̯vieɪ̯ʃən teɪlə vleɪ,e eɪ ɪ eɪt ɪʃə ɪʃ,,,
+combined accents,"same words, American and British",sound,3,6128,51.06666666666667,lɛmnɪskət ɒksɪtɛtɹəsʌɪkliːn ɛkstɹəmatɹɪməʊnɪəli ɑksɪtɛtɹəsaɪklin θʌndəstɹʌk skɛlɪtən ɹikəndʌkt ʌmbɪləkəplæsti,æ ɛ ɚ ɹ ɒ ʌ,,,
+combined accents,"same words, American and British",sound,4,1989,16.575,təʊdpoʊl soʊləɹpʌnk ɹɛbləʃoʊn tɛləfoʊn ənkloʊzd ɹoʊməntoʊpiə nʊroʊfoʊbiə zoʊtəɹoʊlɪməs,ʊ o oʊ əʊ ʊn ʊ ,,,
+combined accents,"same words, American and British",sound,5,595,4.958333333333333,əd͡ʒɝn vɝd͡ʒ d͡ʒiɑləd͡ʒi d͡ʒɔɹd͡ʒə d͡ʒɪnd͡ʒɚli əd͡ʒʊə lɛd͡ʒə d͡ʒid,͡ʒ d͡ʒ d͡ ʒ ͡ d,,,

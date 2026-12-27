@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>BrandLex: BRANDABILITY RULES</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>body{max-width:60rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1c1d21;background:#f7f6f2}a{color:#000080}table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #dddbd3;padding:.35rem .6rem;text-align:left;vertical-align:top}pre,code{background:#efede6}pre{padding:.7rem;overflow-x:auto}img{max-width:100%}header{display:none}</style>
+</head>
+<body>
+<p><a href="../index.html">BrandLex home</a></p>
+<h1 id="brandability-rules-reward-fit-not-magic">Brandability rules
+reward fit, not magic</h1>
+<p>No published rule makes a name brandable in general, and no validated
+composite score turned up in this research. The firmest rules are legal
+(avoid generic and descriptive words, avoid confusing similarity) and
+perceptual (names that are easy to say earn more first-impression liking
+and trust). Sound symbolism works as a matching rule: it helps when a
+name's sounds suit the attribute you want to signal. Memorability often
+pulls against likeability, so a checker needs separate scores for
+liking, memory, meaning fit and legal risk. The rules below carry IDs
+and checks for matching against stored names, but their numeric
+thresholds are proposals for this project, not published cut-offs. Most
+academic sources were read as abstracts or search summaries, and the
+strength grades are a judgement, not a formal appraisal.</p>
+<h2 id="how-to-read-the-rules">How to read the rules</h2>
+<p><strong>Strong</strong> means law, statute, large registry data or
+repeated controlled experiments. <strong>Moderate</strong> means several
+experiments or a large correlational study with boundary conditions.
+<strong>Weak</strong> means one study, pseudoword or non-brand evidence,
+or imitation data. Grades apply only to the outcome listed.</p>
+<p>Checks use CMUdict-style ARPABET with stress digits (the stored
+<code>phones</code> column). A vowel is any phone ending in 0, 1 or 2,
+and syllables equal the vowel count. FRONT = IY IH EY EH AE. BACK = UW
+UH OW AO AA. STOPS = P T K B D G. FRICATIVES = F V TH DH S Z SH ZH HH.
+VOICED_OBS = B D G V DH Z ZH JH. VOICELESS_OBS = P T K F TH S SH CH.
+Strip stress digits before matching vowel sets. Pronunciations of coined
+names are machine guesses, so their sound checks inherit those errors.
+CMUdict is American English, so vowel and stress results can misread
+Indian English.</p>
+<h2 id="sound-rules-match-meaning-rather-than-make-names-better">Sound
+rules match meaning rather than make names better</h2>
+<p>The best-supported sound effect is vowel fit. <strong>People
+preferred front-vowel names for a convertible and a knife, and
+back-vowel names for an SUV and a hammer</strong> (<a
+href="https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20Shrum%202007%20JCR%20Phonetic.pdf?id=101104">Lowrey
+&amp; Shrum 2007</a>), and the preference held across French, Spanish
+and Chinese bilinguals (<a
+href="https://consensus.app/papers/details/w:5df68826-9763-4cfd-9353-99ec8517da7e/?utm_source=claude_code">Shrum
+et al. 2012</a>). Voiced consonants read as harsher than voiceless ones
+(<a
+href="https://consensus.app/papers/details/w:8537f123-dd9d-4ef9-9ef2-039aaeef1f05/?utm_source=claude_code">Pathak
+et al. 2020</a>). Letter shape is a real confound: changing the visuals
+reversed a sound effect in one study (<a
+href="https://consensus.app/papers/details/w:ba1427e6-b89c-4faf-9d6f-482891c371b8/?utm_source=claude_code">Doyle
+et al. 2011</a>).</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Rule (outcome)</th>
+<th>Strength</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1</td>
+<td>Front vowels suggest small, light, fast; back vowels big, heavy,
+strong (attribute fit)</td>
+<td>Moderate</td>
+<td>front_share = FRONT/(FRONT+BACK). Front if &gt;0.5, back if &lt;0.5,
+else neutral. Report the primary-stress vowel too. N/A if no FRONT or
+BACK vowel</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>Voiced obstruents sound harsh, strong; voiceless sound mild
+(attribute fit)</td>
+<td>Moderate</td>
+<td>voiced_share = VOICED_OBS/(VOICED_OBS+VOICELESS_OBS). Harsh if
+&gt;0.5, mild if &lt;0.5</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>Fricatives sound smaller, faster, softer than stops (attribute
+fit)</td>
+<td>Weak (original not read)</td>
+<td>Compare fricative count with stop count</td>
+</tr>
+<tr>
+<td>S4</td>
+<td>Round versus angular sound ("bouba/kiki") (shape fit)</td>
+<td>Moderate as perception, weak for brands</td>
+<td>round = count(UW UH OW AO B D G M N L); spiky = count(P T K IY IH).
+Larger wins (heuristic composite)</td>
+</tr>
+<tr>
+<td>S5</td>
+<td>Repetition heard aloud raises liking and choice</td>
+<td>Moderate</td>
+<td>Pass if a consonant phone repeats at two syllable onsets, two
+syllables share a stressed vowel plus following phones, or adjacent
+syllables differ by at most one phone</td>
+</tr>
+<tr>
+<td>S6</td>
+<td>Feminine-form names raise warmth and attitudes; weaker for
+utilitarian or male-targeted products</td>
+<td>Moderate</td>
+<td>Score +1 for 2+ syllables, +1 for primary stress after syllable 1,
++1 for vowel ending, -1 for stop ending</td>
+</tr>
+<tr>
+<td>S7</td>
+<td>Consonant onset and vowel ending raise liking</td>
+<td>Weak (pseudowords)</td>
+<td>First phone is a consonant; last letter is a, e, i, o or u (score
+each separately)</td>
+</tr>
+<tr>
+<td>S8</td>
+<td>Nasal endings sound masculine and lower warmth</td>
+<td>Weak</td>
+<td>Last phone is M, N or NG</td>
+</tr>
+<tr>
+<td>S9</td>
+<td>Initial plosive aids memory of unfamiliar brands</td>
+<td>Weak, small</td>
+<td>First phone is in STOPS</td>
+</tr>
+</tbody>
+</table>
+<p>The evidence behind S5 to S8 has clear limits. Repetition needs the
+name spoken aloud and backfires when the form feels unnatural (<a
+href="https://consensus.app/papers/details/w:2d572807-7769-46c1-aaf8-691eebe9d9a7/?utm_source=claude_code">Argo
+et al. 2010</a>). Feminine-form names performed better across six
+studies (<a
+href="https://consensus.app/papers/details/w:81343b86-553e-4555-89c3-6c2e4a71bfca/?utm_source=claude_code">Pogacar
+et al. 2021</a>); the S6 score is a simplified proxy for their cues. S7
+and S8 come from pseudoword and pronunciation studies (<a
+href="https://consensus.app/papers/details/w:fddddcd5-c021-4b1d-af00-6d085802ab91/?utm_source=claude_code">Maschmann
+et al. 2024</a>, <a
+href="https://www.emerald.com/jpbm/article-abstract/doi/10.1108/JPBM-12-2024-5637/1361512/Nasal-codas-reduce-brand-warmth-and-preference-a?redirectedFrom=fulltext">nasal-coda
+study</a>). S3 rests on secondary summaries (<a
+href="https://ora.ox.ac.uk/objects/uuid:39ccf1b1-1b79-497f-944c-a7e3f815ecbc/files/rpn89d721s">Oxford
+review</a>), and S4 on shape matching across 25 languages (<a
+href="https://consensus.app/papers/details/w:16b79b5c-349d-41d9-8f79-905551b2a929/?utm_source=claude_code">Cwiek
+et al. 2021</a>). S9 is the popular "start with K" advice in its
+defensible form: a study of 480 brands found <strong>no overall plosive
+effect</strong>, only a small one for less familiar brands (<a
+href="https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20et%20al%202003%20JA%20Phonetic.pdf?id=101109">Lowrey
+et al. 2003</a>).</p>
+<h2 id="easy-names-win-trust-unusual-names-sometimes-win-memory">Easy
+names win trust, unusual names sometimes win memory</h2>
+<p>Pronounceability is the best-replicated fluency effect. <strong>Six
+experiments with 1,183 people found it raised liking and trust
+regardless of mood</strong> (<a
+href="https://consensus.app/papers/details/w:2f4ceac5-f80e-46d1-bc8a-ef0b9b90529b/?utm_source=claude_code">Löffler
+et al. 2024</a>). Short names also help: research covering 7,775 real
+brands links them to warmth and brand equity, but not to better
+memorability (<a
+href="https://consensus.app/papers/details/w:fced7bfb-2f0a-4904-83ee-31490e270c74/?utm_source=claude_code">Mahmood
+et al. 2026</a>). A readable policy brief on invented names found
+recognition improved with length (<a
+href="https://smit.research.vub.be/en/policy-brief-94-rightsizing-brand-names-the-effects-of-brand-name-length-on-brand-name-attitude-and">Zee
+et al. 2026</a>).</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Rule (outcome)</th>
+<th>Strength</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F1</td>
+<td>Easy to pronounce (liking, trust)</td>
+<td>Strong in lab</td>
+<td>Proposal: all onset and coda clusters occur in CMUdict, and one
+agreed pronunciation exists. Confirm with 3+ readers</td>
+</tr>
+<tr>
+<td>F2</td>
+<td>Short (warmth, trust; not memory)</td>
+<td>Moderate</td>
+<td>Store letters, syllables, phonemes. Proposal for "short": at most 7
+letters and 3 syllables</td>
+</tr>
+<tr>
+<td>F3</td>
+<td>Familiar word (liking; memory depends on the task)</td>
+<td>Weak</td>
+<td>Zipf of whole name: 0 coined, &lt;3 rare, 3-4.5 mid, &gt;4.5
+common</td>
+</tr>
+<tr>
+<td>F4</td>
+<td>Respelled words lower support for unfamiliar brands</td>
+<td>Moderate</td>
+<td>Not a dictionary word but sounds like one with Zipf &gt;=3.5. Edit
+distance 1 = minor, 2+ = severe</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>Unusual spelling aids memory</td>
+<td>Weak</td>
+<td>F4 match, or a letter pattern unseen in a reference lexicon</td>
+</tr>
+<tr>
+<td>F6</td>
+<td>Blended names hurt memory</td>
+<td>Weak</td>
+<td>Name is tagged as a blend of two overlapping or clipped words</td>
+</tr>
+<tr>
+<td>F7</td>
+<td>Distinctive form (few look-alikes, rare letters) aids
+recognition</td>
+<td>Weak (ordinary words)</td>
+<td>OLD20 (mean edit distance to 20 nearest words) in the top quartile,
+or contains j, q, x, z, k, v</td>
+</tr>
+<tr>
+<td>F8</td>
+<td>Concrete, imageable words aid memory</td>
+<td>Weak to moderate</td>
+<td>Concreteness &gt;=4 of 5; coined names get "no rating", not
+zero</td>
+</tr>
+</tbody>
+</table>
+<p>F4 and F5 are a genuine trade-off. Unconventional spellings read as a
+persuasion attempt and reduced support across eight studies (<a
+href="https://consensus.app/papers/details/w:f8967fe7-38d6-434e-be51-2178806df3de/?utm_source=claude_code">Costello
+et al. 2023</a>), although minor misspellings can match correct ones (<a
+href="https://consensus.app/papers/details/w:186513ec-88e9-46ea-be86-b043c199df27/?utm_source=claude_code">Smith
+et al. 2025</a>). The same 2003 brand study that deflated plosives found
+<strong>unusual spelling helped memory (beta .16) and blending hurt it
+(beta -.14)</strong> (<a
+href="https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20et%20al%202003%20JA%20Phonetic.pdf?id=101109">Lowrey
+et al. 2003</a>). F7 draws on word-memory experiments on rare letters
+(<a
+href="https://consensus.app/papers/details/w:1fedcb3b-2ff4-432e-b600-9a83d90fb192/?utm_source=claude_code">Malmberg
+et al. 2002</a>) and fewer neighbours (<a
+href="https://consensus.app/papers/details/w:74320c3e-a423-41ca-9194-8a3ada2d5cf7/?utm_source=claude_code">Justi
+et al. 2017</a>). F8 rests on older brand evidence (<a
+href="https://zendy.io/title/10.1002/mar.4220040103">Robertson
+1987</a>).</p>
+<h2
+id="suggestive-meaning-helps-and-name-type-does-not-predict-survival">Suggestive
+meaning helps, and name type does not predict survival</h2>
+<p>A benefit-suggesting name improves recall of the matching claim and
+<strong>hurts recall of a later, unrelated one</strong> (<a
+href="https://consensus.app/papers/details/w:7c6d2e56-6008-49f5-9d38-2298c017a661/?utm_source=claude_code">Keller
+et al. 1998</a>). Descriptive and suggestive names were also liked and
+recalled more than arbitrary or coined ones (<a
+href="https://consensus.app/papers/details/w:723f2c82-9739-4467-a64f-4a7f00c98e7b/?utm_source=claude_code">Kohli
+et al. 2000</a>). Established non-word brands such as KIA beat real-word
+brands in free recall (<a
+href="https://consensus.app/papers/details/w:f4827c69-39c8-48fe-8ea4-ef1665f2abe4/?utm_source=claude_code">Coane
+et al. 2015</a>), but prior familiarity confounds that result.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Rule (outcome)</th>
+<th>Strength</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>Suggest a benefit (early recall, liking)</td>
+<td>Moderate</td>
+<td>Name or root relates to a stated benefit without naming the product;
+needs a human label</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>Do not lock the name to one narrow benefit (flexibility)</td>
+<td>Weak</td>
+<td>Parts match only one sector word list</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>Neutral-to-positive words</td>
+<td>Weak (imitation data)</td>
+<td>Valence of name or parts &gt;=4 on the 1-9 Warriner scale; no extra
+credit above 5.5</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>Name type is not a survival predictor</td>
+<td>Moderate null</td>
+<td>Label coined, dictionary, compound, multiword or person; apply no
+survival bonus</td>
+</tr>
+<tr>
+<td>M5</td>
+<td>Check meaning in target languages</td>
+<td>Weak (advice, little experiment)</td>
+<td>Phonetic and exact match against offensive or vulgar terms,
+including Hindi; native-speaker review</td>
+</tr>
+</tbody>
+</table>
+<p>In the project's stored YC analysis of 1,989 companies, <strong>no
+name type differed significantly from coined names in adjusted
+inactivity</strong> (dictionary odds ratio 1.13, compound 1.21;
+<code>legacy/brandkit/results/yc_outcomes.csv</code>). The stored
+valence, concreteness and frequency results measure which dictionary
+words real brands adopted, not which names succeeded
+(<code>legacy/brandkit/results/dictword_logit.csv</code>). Outside
+evidence on eponymous names conflicts across outcomes: lower acquisition
+odds in US startups (<a href="https://www.nber.org/papers/w20954">Guzman
+&amp; Stern</a>) but higher profitability in small European firms (<a
+href="https://www.fuqua.duke.edu/duke-fuqua-insights/chatterji-eponymy">Belenzon
+et al. summary</a>).</p>
+<h2 id="legal-distinctiveness-is-the-hard-filter">Legal distinctiveness
+is the hard filter</h2>
+<p>The USPTO treats <strong>fanciful, arbitrary and suggestive marks as
+strong, descriptive marks as weak, and generic terms as
+unregistrable</strong> (<a
+href="https://www.uspto.gov/trademarks/basics/strong-trademarks">USPTO</a>).
+Good words are scarce: 997 of the 1,000 most frequent English words
+appear in active US registrations (<a
+href="https://law.nyu.edu/news/ideas/Barton-Beebe-Jeanne-Fromer-running-out-of-trademarks">Beebe
+&amp; Fromer summary</a>). India's draft manual also rejects laudatory
+words, treats common surnames as non-distinctive and bars religiously
+offensive or legally protected names (<a
+href="https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/manual_of_trade_marks_201503_en.pdf">IP
+India draft, 2015 copy</a>). Indian courts weigh phonetic similarity
+even where spellings differ (<a
+href="https://www.mondaq.com/india/trademark/1113710/how-much-do-phonetic-similarities-matter-in-trademark-disputes">Cadila
+commentary</a>).</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Rule</th>
+<th>Strength</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1</td>
+<td>No generic term for the goods</td>
+<td>Strong</td>
+<td>Fail if name equals the category noun or a synonym</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>No descriptive, place or laudatory words</td>
+<td>Strong</td>
+<td>Flag sector descriptors, place names, good, best, ultra, perfect,
+quality</td>
+</tr>
+<tr>
+<td>L3</td>
+<td>Prefer invented or arbitrary words</td>
+<td>Strong</td>
+<td>Not a dictionary word, or a dictionary word unrelated to the
+category</td>
+</tr>
+<tr>
+<td>L4</td>
+<td>Avoid crowded words and surnames</td>
+<td>Strong</td>
+<td>Flag common words (proposal: Zipf &gt;=4) and surname-list
+matches</td>
+</tr>
+<tr>
+<td>L5</td>
+<td>No confusing look-alike or sound-alike</td>
+<td>Strong</td>
+<td>Proposal: flag stored <code>nearest_brand_sim</code> &gt;=80 or an
+identical phonetic key; then search registers by class and country</td>
+</tr>
+<tr>
+<td>L6</td>
+<td>No deity, religious, emblem or official names (India)</td>
+<td>Strong</td>
+<td>Blocklist match</td>
+</tr>
+</tbody>
+</table>
+<p>Every L check is a screen, not clearance. L1 to L3 depend on the
+goods, so a string alone cannot pass them.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>The practical design is a filter followed by a profile. L1, L2, L5,
+L6 and F1 can reject or flag a name. Everything else should report a
+feature against a stated goal, such as "small and fast", "trusted at
+first sight" or "remembered later". Adding the scores together would
+double-count and cancel: S6 rewards more syllables while F2 rewards
+fewer, and F5 rewards the respelling that F4 penalises.</p>
+<p>For example matching, the stored <code>outputs/ranked_pool.csv</code>
+already has fields for phonemes, syllables, letters, frequency, OLD20,
+dictionary status, concreteness, valence and nearest brand. S1 to S9,
+F2, F3, F7 and F8 can run on those fields. F1, F4, F5, F6 and L6 need
+extra lexicons or tags. M1, M5 and the category-dependent L checks need
+a stated product category and human review, and the stored trademark
+status is unchecked. A matched example shows that a name has the
+feature, not that the feature made it succeed. No "under three
+syllables" ceiling has support, and nothing here replaces testing recall
+and pronunciation with the intended Indian or international
+audience.</p>
+</body>
+</html>

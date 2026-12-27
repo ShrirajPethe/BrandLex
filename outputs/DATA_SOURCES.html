@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>BrandLex: DATA SOURCES</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>body{max-width:60rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1c1d21;background:#f7f6f2}a{color:#000080}table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #dddbd3;padding:.35rem .6rem;text-align:left;vertical-align:top}pre,code{background:#efede6}pre{padding:.7rem;overflow-x:auto}img{max-width:100%}header{display:none}</style>
+</head>
+<body>
+<p><a href="../index.html">BrandLex home</a></p>
+<h1 id="brandlex-data-sources-status-as-of-2026-12-18">BrandLex data
+sources (status as of 2026-12-18)</h1>
+<p>"Licence" is what the source states or what I believe it to be;
+<strong>verify before redistributing</strong>. Nothing here is a
+purchase, scrape of a restricted portal, or private data.</p>
+<h2 id="used-real-brand--company-names">Used: real brand / company
+names</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>What</th>
+<th>Size used</th>
+<th>Licence / note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simple Icons (GitHub)</td>
+<td>recognisable brand names</td>
+<td>3,477</td>
+<td>CC0 data list; logos have separate brand rights</td>
+</tr>
+<tr>
+<td>Y Combinator directory (yc-oss API)</td>
+<td>start-up names, batch, status</td>
+<td>6,417</td>
+<td>public API; unclear data licence</td>
+</tr>
+<tr>
+<td>S&amp;P 500 list; Fortune 500 (2019); US exchange listings (GitHub
+datasets)</td>
+<td>listed US company names</td>
+<td>6,456 rows</td>
+<td>public datasets</td>
+</tr>
+<tr>
+<td><strong>Wikipedia "List of companies of <country>"</strong> (172
+countries)</td>
+<td>company names by country, section "Notable firms"</td>
+<td>12,210 rows</td>
+<td>CC BY-SA 4.0, attribution required</td>
+</tr>
+<tr>
+<td><strong>Wikipedia "Category: Lists of brands"</strong> (product-type
+lists)</td>
+<td>brand names by product type (cars, shoes, ...)</td>
+<td>6,906 rows</td>
+<td>CC BY-SA 4.0</td>
+</tr>
+<tr>
+<td>Wikipedia index pages (NIFTY 50, FTSE 100, DAX, ...)</td>
+<td>headline stock index constituents, 27 countries</td>
+<td>915 rows</td>
+<td>CC BY-SA 4.0</td>
+</tr>
+<tr>
+<td>Wikidata sitelink counts</td>
+<td>notability proxy (number of Wikipedia language editions)</td>
+<td>17,694 titles</td>
+<td>CC0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="used-dictionary--linguistics">Used: dictionary /
+linguistics</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>What</th>
+<th>Licence / note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WordNet (via nltk)</td>
+<td>senses, part of speech, semantic category</td>
+<td>Princeton WordNet licence, attribution</td>
+</tr>
+<tr>
+<td>CMUdict, g2p_en</td>
+<td>pronunciation</td>
+<td>CMUdict BSD-style</td>
+</tr>
+<tr>
+<td>wordfreq</td>
+<td>word frequency (Zipf)</td>
+<td>Apache 2.0 code; data mixes sources (check)</td>
+</tr>
+<tr>
+<td>Warriner VAD, Brysbaert concreteness, Kuperman age of acquisition,
+Winter iconicity, Engelthaler humour</td>
+<td>psycholinguistic norms</td>
+<td>research licences; cite originals</td>
+</tr>
+<tr>
+<td>LDNOOBW lists (7 languages)</td>
+<td>offensive-word knock-out</td>
+<td>CC BY-SA 4.0</td>
+</tr>
+<tr>
+<td>US Census surnames, SSA baby names</td>
+<td>person-name overlap</td>
+<td>US public data</td>
+</tr>
+<tr>
+<td>Wiktionary via kaikki.org (<code>kaikki-English.jsonl</code>, 3.4
+GB)</td>
+<td>etymology, origin, senses for 63,281 matched words</td>
+<td>CC BY-SA 4.0 + GFDL, attribution required</td>
+</tr>
+</tbody>
+</table>
+<h2 id="used-checks">Used: checks</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>What</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verisign RDAP (rdap.verisign.com)</td>
+<td>.com registered / no-record for 100 names</td>
+<td>"no RDAP record" is not "available"</td>
+</tr>
+</tbody>
+</table>
+<h2 id="not-yet-used-candidates">Not yet used (candidates)</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>What it would add</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>USPTO Trademark Case Files dataset</td>
+<td>US trademark filings, owners, classes, descriptive-vs-distinctive
+flags</td>
+<td>page reachable; bulk-file host did not respond; not downloaded</td>
+</tr>
+<tr>
+<td>UK IPO / IP Australia open data</td>
+<td>trademark bulk data</td>
+<td>portals reachable; usable bulk file not confirmed</td>
+</tr>
+<tr>
+<td>EUIPO open data</td>
+<td>EU trademarks</td>
+<td>request returned HTTP 403; not used</td>
+</tr>
+<tr>
+<td>IP India</td>
+<td>Indian marks</td>
+<td>no known bulk source</td>
+</tr>
+<tr>
+<td>WIPO Global Brand Database</td>
+<td>worldwide marks</td>
+<td>restricted; not scraped</td>
+</tr>
+<tr>
+<td>Tranco top sites</td>
+<td>most-visited sites, by domain ending</td>
+<td>not downloaded</td>
+</tr>
+<tr>
+<td>Brand rankings (Interbrand, Kantar BrandZ, Brand Finance)</td>
+<td>brand value</td>
+<td>copyrighted; not machine-readable freely</td>
+</tr>
+<tr>
+<td>ICANN CZDS .com zone file</td>
+<td>registered .com names</td>
+<td>needs approval</td>
+</tr>
+</tbody>
+</table>
+<h2 id="known-gaps">Known gaps</h2>
+<ul>
+<li>Index lists missing for: Japan, Poland, Brazil, Mexico, Turkey,
+Israel, Taiwan, Thailand, Indonesia, Philippines, Egypt, Saudi Arabia,
+Russia, Argentina, Chile, UAE; South Korea has 10 of 50.</li>
+<li>Country company lists are Wikipedia "notable firms": editor-chosen,
+uneven by country. Ranking is by Wikipedia language-edition count
+(notability), not revenue or brand value.</li>
+<li>Stock-index constituents are companies, not necessarily brandable
+names; kept in a separate table
+(<code>data/countries/index_constituents.csv</code>).</li>
+<li>Trademark top 100 per country: built for the US register only
+(<code>outputs/countries/top_trademarks_by_owner_country.csv</code>, 217
+owner countries, 91 with a full 100). Ranking is a heuristic (classes
+covered), marks include person and entertainment names.</li>
+</ul>
+<hr />
+<h1 id="added-from-your-two-research-write-ups-2026-12-18">Added from
+your two research write-ups (2026-12-18)</h1>
+<p>Status key: <strong>probed-OK</strong> = I confirmed it responds from
+here; <strong>in progress</strong> = job running;
+<strong>listed</strong> = taken from your text, not verified by me;
+<strong>restricted</strong> = terms forbid bulk/scraping, not used.
+Facts below marked "probed" are my own measurements; everything else is
+as stated in your pasted notes (several figures there, such as 2026
+record counts, I have not verified).</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Source</th>
+<th>Status</th>
+<th>Size / note (probed unless stated)</th>
+<th>Licence caution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>USPTO case files, Hugging Face rebuild</strong>
+<code>illeatmyhat/uspto-trademarks</code></td>
+<td>probed-OK, ungated; done on Colab (4.88M live word marks; downloaded
+case_file, owner, intl_class ~1.5 GB to Colab disk)</td>
+<td>4.75 GB total, 13 tables, last modified 2026-12-02; case_file ~730
+MB, owner ~750 MB; status lookup confirms 700/702/800 =
+Live/Registered</td>
+<td>card says US-government work; unofficial mirror, not the USPTO's own
+file</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Automating Abercrombie labels (Zenodo 13846292)</td>
+<td>listed</td>
+<td>data.zip 5 GB (per your notes)</td>
+<td><strong>CC BY-NC</strong>: non-commercial only</td>
+</tr>
+<tr>
+<td>3</td>
+<td>NameBio sales</td>
+<td>restricted</td>
+<td>free keyword stats only</td>
+<td>ToS bans systematic extraction; do not scrape</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Open Food Facts (HF parquet)</td>
+<td>probed-OK</td>
+<td>food.parquet 7.9 GB (+ beauty, petfood), updated 2026-12-18</td>
+<td>ODbL, attribution + share-alike; query remotely, avoid full
+download</td>
+</tr>
+<tr>
+<td>5</td>
+<td>USDA FoodData Central branded foods</td>
+<td>page reachable</td>
+<td>CSV zip ~432 MB (per your notes)</td>
+<td>public domain</td>
+</tr>
+<tr>
+<td>6</td>
+<td>IP Australia (IP RAPID / IPGOD)</td>
+<td>data.gov.au reachable</td>
+<td>weekly CSV (per notes)</td>
+<td>CC BY</td>
+</tr>
+<tr>
+<td>7</td>
+<td>CIPO / Sheff Canada dataset (Zenodo 4999655)</td>
+<td>Zenodo reachable</td>
+<td>CSV zip ~560 MB (per notes)</td>
+<td>CC BY 4.0</td>
+</tr>
+<tr>
+<td>8</td>
+<td>UK Companies House free snapshot</td>
+<td>listed</td>
+<td>~2.7 GB, live companies only</td>
+<td>OGL v3.0</td>
+</tr>
+<tr>
+<td>9</td>
+<td>SEC EDGAR submissions.zip</td>
+<td>listed</td>
+<td>~1.5 GB, <code>formerNames</code></td>
+<td>10 requests/s limit</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Crunchbase 2013 snapshot</td>
+<td>listed</td>
+<td>needs free registration</td>
+<td>CC-BY</td>
+</tr>
+<tr>
+<td>11</td>
+<td>OSM Name Suggestion Index</td>
+<td>GitHub reachable</td>
+<td>JSON</td>
+<td>BSD-3</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Wikidata (SPARQL)</td>
+<td>probed-OK, but sparse (market cap for India only 12 firms; brand
+items thin)</td>
+<td></td>
+<td>CC0</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Tranco 1M</td>
+<td>not fetched</td>
+<td></td>
+<td>free</td>
+</tr>
+<tr>
+<td>14</td>
+<td>PseudoLex, ELP/BLP, Glasgow, ASJP/Blasi, WikiPron, Epitran,
+HurtLex</td>
+<td>listed</td>
+<td>small</td>
+<td>check each</td>
+</tr>
+<tr>
+<td>15</td>
+<td>GLEIF LEI + ISIN, OpenFIGI</td>
+<td>GLEIF reachable; OpenFIGI root 404 (use documented endpoint)</td>
+<td>for linking brand owner to listed ticker</td>
+<td>free</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Y Combinator OSS</td>
+<td>probed-OK (2.3 MB JSON)</td>
+<td>already used</td>
+<td></td>
+</tr>
+<tr>
+<td>17</td>
+<td>Amazon Reviews 2023</td>
+<td>probed-OK, ungated</td>
+<td>912 files, large; metadata only needed</td>
+<td>research use</td>
+</tr>
+<tr>
+<td>18</td>
+<td>FDA NDC / Drugs@FDA</td>
+<td>my URL returned 404; use openFDA download</td>
+<td>coined drug names</td>
+<td>public domain</td>
+</tr>
+<tr>
+<td>19</td>
+<td>FuelEconomy vehicles.csv</td>
+<td>returned 503 at probe time, retry</td>
+<td>~22 MB</td>
+<td>public domain</td>
+</tr>
+<tr>
+<td>—</td>
+<td>WIPO Global Brand DB, EUIPO TMview, Madrid Monitor</td>
+<td>restricted</td>
+<td></td>
+<td>bulk/automated use prohibited or ID-gated; not used</td>
+</tr>
+<tr>
+<td>—</td>
+<td>UK IPO bulk</td>
+<td>returned 410; your notes say bulk stopped 2018</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>—</td>
+<td>Brand Genome guideline PDFs (HF)</td>
+<td>gated (auto-approve), cc-by-nc-nd</td>
+<td></td>
+<td>needs login/terms; not used</td>
+</tr>
+<tr>
+<td>—</td>
+<td>BrandBucket, Atom (Squadhelp), Kantar, Interbrand, Brand
+Finance</td>
+<td>restricted/copyright</td>
+<td></td>
+<td>do not scrape</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Your own rating study (Prolific)</td>
+<td>not started</td>
+<td></td>
+<td>the only causal test; needs your approval and budget</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-these-add-that-the-current-work-lacks">What these add that
+the current work lacks</h2>
+<ul>
+<li><strong>Outcome labels</strong> (your ranking points 1-3): legal
+distinctiveness (USPTO flags <code>supp_reg_in</code>,
+<code>acq_dist_in</code>), survival (renewal, cancellation), prices
+(NameBio, restricted), human ratings (not run). So far we only show what
+companies chose.</li>
+<li>Our "coined" and "dictionary" classes remain rule-based until
+validated against these.</li>
+</ul>
+<h2
+id="pulled-2026-12-18-on-colab-raw-on-drive-raw_next-summaries-in-outputscountriesnext_sources">Pulled
+2026-12-18 on Colab (raw on Drive <code>raw_next/</code>, summaries in
+<code>outputs/countries/next_sources/</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Result</th>
+<th>Licence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>USDA FoodData Central branded foods</td>
+<td>35,744 distinct brand names
+(<code>brand_summary_usda.csv</code>)</td>
+<td>public domain</td>
+</tr>
+<tr>
+<td>Open Food Facts (HF parquet)</td>
+<td>410,764 distinct brand strings, noisy, user-entered
+(<code>brand_summary_off.csv</code>)</td>
+<td>ODbL (attribution, share-alike)</td>
+</tr>
+<tr>
+<td>Canada Trademarks Dataset (Zenodo 4999655)</td>
+<td>14 CSVs downloaded (CA_TM_main etc.), 559 MB zip on Drive; not yet
+analysed</td>
+<td>CC BY 4.0 + CIPO attribution</td>
+</tr>
+<tr>
+<td>IP Australia IPGOD2021 trade-mark-application</td>
+<td>Downloaded, but columns are statistical (no mark text); superseded
+release. Needs the newer IP RAPID release for names</td>
+<td>CC BY</td>
+</tr>
+</tbody>
+</table>
+<h2 id="merged-corpus-and-more-sources-2026-12-18-run-2">Merged corpus
+and more sources (2026-12-18, run 2)</h2>
+<ul>
+<li><strong>Merged corpus</strong>
+(<code>G:\My Drive\BrandLex_persist\corpus\</code>, script
+<code>scripts/build_brand_corpus.py</code>):
+<code>brand_corpus_union.parquet</code> has every source row with the
+raw name untouched, plus source, country, licence and provenance
+(5,799,627 rows from 9 sources). <code>brand_corpus_clean.parquet</code>
+has one row per normalised key (2,645,888), with source/country lists,
+trademark counts and kind flags. Inputs are read-only. Stock-index rows
+stay separate (<code>in_stock_index</code>).</li>
+<li>Wikidata brands (CC0): 7,880 rows. Wikidata South Asia organisations
+(CC0): 5,322 rows (India 3,737). Wikidata queries with property paths
+time out, so I used light queries
+(<code>scripts/wikidata_brands.py</code>).</li>
+<li>Tranco top-1M: downloaded to Drive <code>raw_more/</code>; brand
+tokens not derived yet.</li>
+<li>Companies House basic data (OGL v3): 5,693,357 UK legal-entity names
+in a parquet (company names, not brands). Not yet merged into the brand
+corpus.</li>
+<li>SEC EDGAR: <code>company_tickers.json</code> returns 403 for a
+generic user-agent. SEC requires a contact in the user-agent, so it is
+skipped until you say which contact to use.</li>
+<li><strong>Defunct brands:</strong> kept, flagged
+<code>defunct_flag</code> (<code>top_brands_by_country_v2.csv</code>:
+171 countries, 187 defunct rows). Non-brand entities (agencies, football
+clubs, films and similar) are excluded.</li>
+<li><strong>Visualiser:</strong> <code>tools/BrandLex_Viz.html</code>
+(also on Drive). <code>scripts/viz.py</code> embeds a CSV or parquet
+into it; examples in <code>outputs/viz/</code>. It loads Chart.js and
+PapaParse from a CDN, so it needs internet.</li>
+<li><strong>Corpus v3 (Tranco and Companies House merged):</strong>
+union 12,492,984 rows, 8,657,294 normalised names. Tranco gives one
+domain label per top-1M domain (<code>.co.uk</code>-style suffixes
+handled). Companies House names are flagged <code>in_legal_entity</code>
+and are legal names, not brands. Use <code>in_brand_list</code>,
+<code>in_trademark_register</code> or <code>in_domain_list</code> to
+filter, and don't treat <code>in_legal_entity</code> alone as a
+brand.</li>
+</ul>
+<h2
+id="anglo-world-broadening--accent-dictionaries-dec-18-2026">Anglo-world
+broadening + accent dictionaries (Dec 18 2026)</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>What</th>
+<th>Licence</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OSM name-suggestion-index v6 (jsDelivr dist/nsi.min.json, sha256
+17d78139...523f)</td>
+<td>48,483 brand/operator items (31,451 unique names), with location
+scope (AU 641, NZ 434, IE 414, GB 1,538, ZA 433, CA 1,071, US 3,160, IN
+412, SG 180; 1,919 world-wide). Chains/retail brands, not legal
+names</td>
+<td>CC0</td>
+<td>outputs/countries/anglo_sources/nsi_brands.csv (+Drive
+countries/)</td>
+</tr>
+<tr>
+<td>ASX listed companies CSV (asx.com.au, 2,066 rows, retrieved
+2026-12-18)</td>
+<td>AU stock-exchange full list; treated as stock-index kind, kept
+separate from brand lists</td>
+<td>public listing, check ASX terms before redistribution</td>
+<td>anglo_sources/asx_listed_companies.csv</td>
+</tr>
+<tr>
+<td>Wiktionary English (kaikki, already on Drive) via
+scripts/accent_dict.py</td>
+<td>accent-tagged IPA (US/UK/RP/AU/CA/IE/NZ/ZA/IN etc.),
+regional/dialect word senses, regional spelling variants</td>
+<td>CC BY-SA 4.0</td>
+<td>Drive lexicons_accent/</td>
+</tr>
+<tr>
+<td>Wiktionary Indic + Mandarin/Persian/Hebrew/Swahili (kaikki) and
+wordfreq lists via scripts/world_lexicon.py</td>
+<td>world-language lexicon with romanization</td>
+<td>CC BY-SA 4.0 / wordfreq</td>
+<td>Drive lexicons/ (written at job end)</td>
+</tr>
+</tbody>
+</table>
+<p>Not merged into the corpus yet. Not found/skipped: BEEP and Unisyn
+(licence not FOSS-clear), IP Australia IP RAPID (URL not located).</p>
+<h3 id="status-2026-12-19">Status 2026-12-19</h3>
+<ul>
+<li>Accent dictionary built (Drive lexicons_accent/):
+accent_pronunciations.parquet (316,266 rows; General-American 33k,
+Received-Pronunciation 31k, US 18k, UK 18k, Australia 7k, Canada 7k,
+New-Zealand 5k, Scotland 3k; no Ireland/South Africa/India tags in the
+top set), dialect_words.parquet (raw, noisy),
+dialect_words_clean.parquet (171,076 rows; still contains some category
+noise such as "Villages in Australia"), spelling_variants.parquet
+(8,629).</li>
+<li>World lexicon download resumable (scripts/world_lexicon.py,
+per-language shards in Drive lexicons/shards/); wordfreq lists are
+written only at the end of that job.</li>
+<li>FUTURE TODO (user, 2026-12-19): define cultural and state regions
+for the Indian subcontinent, then attach each region's language
+dictionary.</li>
+</ul>
+<h3 id="world-lexicon-finished-2026-12-19-drive-lexicons">World lexicon
+finished 2026-12-19 (Drive lexicons/)</h3>
+<p>world_lexicon.parquet: 292,178 Wiktionary entries for 17 languages
+(hi 39,513; zh 75,844; sw 21,723; fa 20,350; he 18,182; sa 15,065; ta
+13,878; te 23,342; bn 11,376; ml 11,688; ur 10,507; pa 10,749; gu 7,626;
+mr 5,970; kn 2,747; ne 2,337; si 1,281). Romanization present for
+~99-100% of Indic/Persian/Hebrew entries; Mandarin and Swahili have none
+(the Latin key is empty for Mandarin; Swahili is already Latin).
+Per-language shards + manifests (url, bytes, sha256) in lexicons/shards
+and world_lexicon_manifest_*.csv. wordfreq_lexicon.parquet: 1,722,996
+top-frequency words for 39 languages (ja, ko, zh skipped: need
+MeCab/other tokenizers). Wiktionary CC BY-SA 4.0, wordfreq data per its
+licence.</p>
+<h3 id="corpus-v4-2026-12-19-anglo-sources-merged">Corpus v4
+(2026-12-19): Anglo sources merged</h3>
+<p>scripts/build_brand_corpus.py now adds osm_nsi (63,657 rows after
+exploding location scopes, kind brand_list) and ASX_all (2,066 rows,
+kind stock_index_constituent). Union 12,558,707 rows (was 12,492,984);
+clean keys 8,733,641 (was 8,705,416); multi-source keys 378,819 (was
+374,408); trademark-and-brand-list 18,917 (was 14,279). The union file
+keeps the raw <code>country</code> column untouched and adds
+<code>country_iso</code> (ISO-2 via pycountry, 194 spelled-out names
+mapped); the clean file's <code>countries</code> now uses ISO-2.
+Previous parquet files kept on Drive in corpus_prev/. Analysis tables
+built before this (country_features, nlp_study, indic_study, viz pages)
+were computed on the previous corpus and are not yet rerun.</p>
+<h3 id="regions-2026-12-19">Regions (2026-12-19)</h3>
+<p>Wikidata headquarters (P159) and admin parents (P131) for 5,324 South
+Asian organisations/brands:
+outputs/countries/more_sources/wikidata_hq_locations.csv (3,190 rows).
+Canadian trademark owner addresses for 479 South Asian-owned marks:
+outputs/countries/ca_south_asia_owner_addresses.parquet. Taxonomy and
+aliases: scripts/subcontinent_regions.py (my own definition, 48
+regions). Study outputs: outputs/regions/ (README to be written; key
+result: 54.4% of Indic-word matches fall in the owner's own regional
+language vs 41.1% under 1000 label shuffles). Explorer:
+outputs/viz/BrandLex_Explorer.html (Drive outputs_viz/).</p>
+<h3 id="owner-locations-v2-2026-12-19">Owner locations v2
+(2026-12-19)</h3>
+<p>USPTO trademark owner addresses (public domain; Hugging Face
+illeatmyhat/uspto-trademarks, owner + case_file tables, streamed,
+filtered to owner country IN/PK/BD/LK/NP/BT/MV/AF):
+outputs/countries/uspto_south_asia_owners.parquet, 141,872 rows, 80,727
+standard-character marks used (69% placed in a region by script
+subcontinent_regions.py). Wikidata P740/P131 second pass:
+outputs/countries/more_sources/wikidata_loc2.csv (277 rows). Region
+study rerun on ~13k located records: own-language share 45.4% vs 35.9%
+shuffled (p&lt;0.001). Previous-run tables kept as
+outputs/regions/prev_*.csv.</p>
+<h3 id="latin-script-lexicons-2026-12-19">Latin-script lexicons
+(2026-12-19)</h3>
+<p>22 Wiktionary extracts via kaikki.org (CC BY-SA), single-token
+headwords only, streamed (raw not kept): af ms cy id vi da ga tl cs ca
+nl sv ro tr fr pt it hu pl de es la; 3.0M headwords. Shards Drive
+lexicons/shards_latin/, per-language url/size/sha256 in
+lexicons/latin_manifest_*.csv. Script scripts/latin_lexicon.py; study
+scripts/latin_study.py -&gt; outputs/latin_study/. Not downloaded:
+Finnish (4.6 GB), Norwegian (no file). Latin first attempt hit a DNS
+error, retried once successfully.</p>
+<h3 id="arabic-japanese-korean-2026-12-19">Arabic, Japanese, Korean
+(2026-12-19)</h3>
+<p>kaikki.org Wiktionary extracts (CC BY-SA), streamed: Arabic 231,120
+entries (868 MB, romanised 100%), Japanese 182,055 (388 MB, romaji for
+59%), Korean 52,985 (208 MB, 99.7%). Shards in Drive
+lexicons/shards/{ar,ja,ko}.parquet; world_lexicon.parquet re-merged
+(777,138 rows, 30 languages). Script scripts/arabic_cjk_lexicon.py.
+Study: scripts/latin_study.py now includes them.</p>
+<h3 id="study-suite-2026-12-24">Study suite (2026-12-24)</h3>
+<p>No new downloads. scripts/study/ (run_study.py reruns S1-S5 and the
+report) uses held data only, including Nice classes parsed from
+raw_next/canada_trademarks_csv.zip (cached in
+outputs/study/cache/ca_mark_classes.parquet). Report:
+outputs/study/BrandLex_Study_Report.html. Ratings:
+outputs/study/rating_sheet.html -&gt; put downloaded CSVs in
+outputs/study/ratings/.</p>
+<h3 id="us-renewal-test-2026-12-24">US renewal test (2026-12-24)</h3>
+<p>USPTO case_file and owner tables (public domain; Hugging Face
+illeatmyhat/uspto-trademarks), needed columns only,
+typed/standard-character marks. Source holds most cases twice;
+deduplicated to 9,724,303 serial numbers. Cache
+outputs/study/cache/us_word_marks.parquet (local, regenerable, not
+copied to Drive). Script scripts/study/s7_us_survival.py.</p>
+<h3 id="preference-proxies-s8-2026-12-24">Preference proxies, S8
+(2026-12-24)</h3>
+<p>No new downloads. Uses human word-rating norms already in
+processed/lexicon.csv (check each norm's licence before any commercial
+use) with the S6/S7 mark caches. Script
+scripts/study/s8_preference_proxies.py.</p>
+<h3 id="letter-group-meaning-and-origin-patterns-s9-2026-12-24">Letter,
+group, meaning and origin patterns, S9 (2026-12-24)</h3>
+<p>No new downloads: names_with_subgroups, brand_corpus_union raw names
+(Open Food Facts and OSM name-suggestion-index for native scripts),
+wordfreq, lexicon, etymology. Script scripts/study/s9_patterns.py.</p>
+<h2 id="s12-s14-2026-12-25">S12-S14 (2026-12-25)</h2>
+<p>No new data downloaded. Uses the US and Canada mark caches, curated
+name lists, word lists and ratings listed above. Literature pointers
+came from Consensus searches (abstracts only); links are in the
+report.</p>
+<p>Milestone v1.0 (2026-12-25): no new data was collected for the
+quality review. Rude-word lists (seven languages) now only flag names;
+an exact rude word alone excludes.</p>
+</body>
+</html>

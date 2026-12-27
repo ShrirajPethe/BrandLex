@@ -1,0 +1,45 @@
+{
+  "generated_utc": "2026-12-18T07:12:58+00:00",
+  "run_dir": "outputs/run",
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "pandas": "2.3.2",
+    "numpy": "2.5.4",
+    "nbformat": "5.10.4",
+    "pyarrow": "17.0.0"
+  },
+  "seed": 42,
+  "seed_source": "config/discovery.json",
+  "generation_counts_file_present": true,
+  "generation_counts": {
+    "attempted": 200000,
+    "deduped": 83255,
+    "filtered": null,
+    "scored": null,
+    "published": null
+  },
+  "output_row_counts": {
+    "candidates.csv": 83255,
+    "ranked_pool.csv": 73787,
+    "screening_queue.csv": 200,
+    "shortlist.csv": 1000,
+    "top_100.csv": 100,
+    "top_30.csv": 30,
+    "top_affix.csv": 500,
+    "top_blend.csv": 500,
+    "top_by_sector.csv": 240,
+    "top_coined.csv": 500,
+    "top_compound.csv": 500,
+    "top_dictionary.csv": 500
+  },
+  "rdap": null,
+  "sources_manifest_rows": {
+    "registry_entries": 25,
+    "local_files": 51
+  },
+  "expected_run_files_missing": [
+    "domain_checks.csv"
+  ],
+  "null_meaning": "null means the producing stage did not write the value; it is not estimated"
+}

@@ -1,0 +1,3 @@
+data,n,accents,k,verdict,v_cluster_vs_accent,p,pct_words_same_cluster
+all accents with 800+ words,26892,7,6,no natural groups,0.11267013082763035,0.0,
+"same words, American and British",12000,2,5,no natural groups,0.3291423331167391,3.301230748444876e-280,68.85

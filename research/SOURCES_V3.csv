@@ -1,0 +1,110 @@
+n,origin,kind,title,url,rules
+1,own data,this project,"Study S10, held-out model comparison",outputs/study/s10_names_models.csv,B1
+2,own data,this project,"Study S1, brand and word features by language",outputs/study/s1_features.csv,B2
+3,own data,this project,"Study S9, letter sequences",outputs/study/s9_ngram_top.csv,B3
+4,own data,this project,"Study S9, word categories",outputs/study/s9_word_categories.csv,B4
+5,own data,this project,"Study S8, preference proxies",outputs/study/s8_effects.csv,B5
+6,own data,this project,"Study S7, US renewal",outputs/study/s7_by_kind.csv,B6 B7
+7,own data,this project,"Study S6, crowding",outputs/study/s6_crowding.csv,B7
+8,research pass,"university page, thesis or repository","Beebe & Fromer, running out of trademarks",https://law.nyu.edu/news/ideas/Barton-Beebe-Jeanne-Fromer-running-out-of-trademarks,B7 L4
+9,research pass,"firm, trade or blog page","Lowrey & Shrum 2007, phonetic symbolism and brand preference",https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20Shrum%202007%20JCR%20Phonetic.pdf?id=101104,S1
+10,research pass,research paper or listing,"Shrum et al. 2012, replication with bilinguals",https://consensus.app/papers/details/w:5df68826-9763-4cfd-9353-99ec8517da7e/?utm_source=claude_code,S1
+11,Source 1,research paper or listing,"Yorkston & Menon 2004, A Sound Idea",https://academic.oup.com/jcr/article-abstract/31/1/43/1812051,S1
+12,research pass,research paper or listing,"Doyle et al. 2011, letter shape as a rival explanation",https://consensus.app/papers/details/w:ba1427e6-b89c-4faf-9d6f-482891c371b8/?utm_source=claude_code,S1
+13,Source 1,supplied report,"Source 1: ""Rules of Brand"" (research report supplied by the project owner)",research/originals/Source1_Rules_of_Brand.md,S1 S10 F9 M2 L1 L7
+14,Source 2,"firm, trade or blog page",Phonetic sound patterns in top brand names - Squarespace,https://static1.squarespace.com/static/586d3b8c579fb3b92bfadb89/t/58725a088419c2902d0983f7/1483889162049/Sounds+good_Phonetic+sound+patterns+in+top+brand+names+2015.pdf,S1 S13
+15,Source 2,research paper or listing,(PDF) Sounds good: Phonetic sound patterns in top brand names,https://www.researchgate.net/publication/285416618_Sounds_good_Phonetic_sound_patterns_in_top_brand_names,S1 S13
+16,research pass,research paper or listing,"Pathak et al. 2020, voiced and voiceless consonants",https://consensus.app/papers/details/w:8537f123-dd9d-4ef9-9ef2-039aaeef1f05/?utm_source=claude_code,S2
+17,Source 2,research paper or listing,Creating effective brand names with sound symbolic mappings,https://scindeks-clanci.ceon.rs/data/pdf/1821-3448/2023/1821-34482302078T.pdf,S2
+18,Source 2,"university page, thesis or repository",Oxford review summarising Klink 2000,https://ora.ox.ac.uk/objects/uuid:39ccf1b1-1b79-497f-944c-a7e3f815ecbc/files/rpn89d721s,S3
+19,research pass,research paper or listing,"Cwiek et al. 2021, round and spiky across 25 languages",https://consensus.app/papers/details/w:16b79b5c-349d-41d9-8f79-905551b2a929/?utm_source=claude_code,S4
+20,research pass,research paper or listing,Letter curvature as the dominant cue for literate readers,https://consensus.app/papers/details/w:6af7e1cc-e88a-4b49-a92f-1d0d975c1ed9/?utm_source=claude_code,S4
+21,research pass,research paper or listing,"Argo et al. 2010, repeated sounds spoken aloud",https://consensus.app/papers/details/w:2d572807-7769-46c1-aaf8-691eebe9d9a7/?utm_source=claude_code,S5
+22,research pass,research paper or listing,Reduplication and expectations,https://consensus.app/papers/details/w:db9861d4-61b9-499b-bcfb-01cf5dc36867/?utm_source=claude_code,S5
+23,Source 2,unofficial copy or listing,17 MARKETING LANGUAGE IMPACT ON BRAND ATTITUDES,https://www.studocu.vn/vn/document/truong-dai-hoc-an-giang/kinh-te-hoc-dai-cuong/17-marketing-language-impact-on-brand-attitudes-choice-pogacar-et-al-2017/180355176,S5
+24,Source 2,research paper or listing,Sounds Sweet: Sound Reduplication in Brand Names Enhances,https://www.researchgate.net/publication/400290477_Sounds_Sweet_Sound_Reduplication_in_Brand_Names_Enhances_Sweet_Taste_Expectations,S5
+25,Source 2,research paper or listing,Rhetorical Repetition: A Fluency Perspective on Brand Slogans,https://search.proquest.com/openview/de9dff85bfb65fb654d447ca84530a9f/1?pq-origsite=gscholar&cbl=30304,S5
+26,research pass,research paper or listing,"Pogacar et al. 2021, feminine-form names",https://consensus.app/papers/details/w:81343b86-553e-4555-89c3-6c2e4a71bfca/?utm_source=claude_code,S6
+27,research pass,research paper or listing,"Maschmann et al. 2024, consonant onsets",https://consensus.app/papers/details/w:fddddcd5-c021-4b1d-af00-6d085802ab91/?utm_source=claude_code,S7
+28,research pass,research paper or listing,"Nasal codas and brand warmth, J. Product & Brand Management",https://www.emerald.com/jpbm/article-abstract/doi/10.1108/JPBM-12-2024-5637/1361512/Nasal-codas-reduce-brand-warmth-and-preference-a?redirectedFrom=fulltext,S8
+29,research pass,"firm, trade or blog page","Lowrey, Shrum & Dubitsky 2003, 480 brands (copy of the paper)",https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20et%20al%202003%20JA%20Phonetic.pdf?id=101109,S9 F5 F6 F9
+30,Source 1,research paper or listing,Relation between brand-name linguistics and memory (journal page of the 2003 study),https://www.tandfonline.com/doi/abs/10.1080/00913367.2003.10639137,S9 F5 F6 F9
+31,research pass,research paper or listing,Re-analysis of the initial-K claim,https://consensus.app/papers/details/w:89e1f330-914e-4bde-9d76-277c9f0dedc9/?utm_source=claude_code,S9
+32,Source 1,research paper or listing,"Phonesthemes give non-words meaning, J. Consumer Psychology",https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1396,S10
+33,Source 2,research paper or listing,View of Creating effective brand names with sound symbolic mappings,https://www.smjournal.rs/index.php/home/article/view/296/158,S11
+34,Source 2,research paper or listing,The connotative meanings of sound symbolism in brand names,https://www.researchgate.net/publication/361103185_The_connotative_meanings_of_sound_symbolism_in_brand_names_A_conceptual_framework,S11
+35,Source 2,research paper or listing,Creating luxury brand names in the hospitality and tourism sector,https://www.researchgate.net/publication/373014531_Creating_luxury_brand_names_in_the_hospitality_and_tourism_sector_The_role_of_sound_symbolism_in_destination_branding,S12
+36,Source 2,research paper or listing,(PDF) Implicit and explicit preferences for brand name sounds,https://www.researchgate.net/publication/325087239_Implicit_and_explicit_preferences_for_brand_name_sounds,S12 S13
+37,research pass,research paper or listing,"Loeffler et al. 2024, pronounceability, 1,183 people",https://consensus.app/papers/details/w:2f4ceac5-f80e-46d1-bc8a-ef0b9b90529b/?utm_source=claude_code,F1
+38,research pass,research paper or listing,"Silva et al. 2017, eBay usernames and trust",https://consensus.app/papers/details/w:5b9d5107-658c-4bd9-9e1f-9585ed9ba27c/?utm_source=claude_code,F1 F2
+39,Source 1,research paper or listing,"Meaning or sound? Fluency, recall and willingness to buy",https://www.tandfonline.com/doi/abs/10.1080/10496491.2014.946203,F1
+40,research pass,research paper or listing,"Bahnik & Vranka 2017, failed generalisation of fluency and risk",https://www.psychologicalscience.org/journals/psychological-science/0956797616685770/,F1
+41,Source 2,research paper or listing,Predicting short-term stock fluctuations by using processing fluency,https://www.pnas.org/doi/10.1073/pnas.0601071103,F1
+42,Source 2,"university page, thesis or repository",The effect of ticker pronounceability on trading volume in the US,https://aaltodoc.aalto.fi/bitstreams/b3c1b172-5e5e-4612-83de-5af650ea72ad/download,F1
+43,Source 2,research paper or listing,"Company name fluency, investor recognition, and firm value",https://ideas.repec.org/a/eee/jfinec/v109y2013i3p813-834.html,F1
+44,research pass,research paper or listing,"Mahmood et al. 2026, name length, 7,775 brands",https://consensus.app/papers/details/w:fced7bfb-2f0a-4904-83ee-31490e270c74/?utm_source=claude_code,F2
+45,research pass,"firm, trade or blog page","Zee et al. 2026, policy brief on name length",https://smit.research.vub.be/en/policy-brief-94-rightsizing-brand-names-the-effects-of-brand-name-length-on-brand-name-attitude-and,F2
+46,Source 1,research paper or listing,"Intel Inside: linguistic properties of slogans (slogans, not names)",https://academic.oup.com/jcr/article-abstract/50/5/865/7162691,F3 F8
+47,research pass,research paper or listing,Word frequency helps or harms memory by task,https://consensus.app/papers/details/w:011d58ef-8fe2-40f0-969e-8098ba570597/?utm_source=claude_code,F3
+48,research pass,research paper or listing,No frequency effect with tightly controlled words,https://consensus.app/papers/details/w:9ed4a6b5-75dc-46b1-a73f-efcd75cb1a0f/?utm_source=claude_code,F3
+49,Source 1,research paper or listing,"Costello et al., ""Choozing"" the best spelling",https://journals.sagepub.com/doi/10.1177/00222429231162367,F4
+50,research pass,research paper or listing,"Smith et al. 2025, minor misspellings",https://consensus.app/papers/details/w:186513ec-88e9-46ea-be86-b043c199df27/?utm_source=claude_code,F4 F5
+51,Source 2,research paper or listing,"Hello, My Name Is Awesome: How to Create Brand Names That Stick",https://www.researchgate.net/publication/328946285_Hello_My_Name_Is_Awesome_How_to_Create_Brand_Names_That_Stick,F4
+52,research pass,research paper or listing,"Malmberg et al. 2002, rare letters and recognition",https://consensus.app/papers/details/w:1fedcb3b-2ff4-432e-b600-9a83d90fb192/?utm_source=claude_code,F7
+53,research pass,research paper or listing,"Justi et al. 2017, fewer word neighbours",https://consensus.app/papers/details/w:74320c3e-a423-41ca-9194-8a3ada2d5cf7/?utm_source=claude_code,F7
+54,research pass,research paper or listing,"Coane et al. 2015, non-word and word brands in recall",https://consensus.app/papers/details/w:f4827c69-39c8-48fe-8ea4-ef1665f2abe4/?utm_source=claude_code,F7
+55,research pass,"firm, trade or blog page","Robertson 1987, imagery and brand memory",https://zendy.io/title/10.1002/mar.4220040103,F8
+56,Source 2,"firm, trade or blog page",Choosing Brand Elements to Build Brand Equity - Ngo Viet Liem,https://ngovietliem.com/wp-content/uploads/2022/11/Reading-1.6-Choosing-brand-elements-to-build-brand-equity.pdf,F10
+57,Source 2,unofficial copy or listing,Syllable Structure and Types Explained | PDF - Scribd,https://www.scribd.com/document/564171890/Chapter-v-Syllables,F11
+58,Source 2,"firm, trade or blog page",Phonotactics: The Rules of Sound Placement - Possible Words,https://possiblewords.co.uk/structures-and-perspectives/relevant-areas-of-linguistics/phonotactics/,F11
+59,Source 2,"firm, trade or blog page",Brandable Domains: How to Spot One Worth Buying (2026),https://pouncedomains.com/blog/pronounceable-brandable-domains,F11
+60,Source 2,"firm, trade or blog page",The Science of Sound Symbolism and the Importance of Your Brand,https://www.brandingmag.com/david-placek/the-science-of-sound-symbolism-and-the-importance-of-your-brand-name/,F12
+61,Source 1,research paper or listing,"Keller et al. 1998, suggestive names and recall",https://journals.sagepub.com/doi/abs/10.1177/002224299806200105,M1 M2
+62,research pass,research paper or listing,"Kohli et al. 2000, meaningful names",https://consensus.app/papers/details/w:723f2c82-9739-4467-a64f-4a7f00c98e7b/?utm_source=claude_code,M1
+63,Source 1,research paper or listing,Creating brand identity: meaningful names over repeated exposure,https://www.sciencedirect.com/science/article/pii/S0148296304001602,M1
+64,Source 1,official or court text,"WIPO, Making a Mark (India guide)",https://www.wipo.int/documents/d/business/docs-en-guides-customization-making_a_mark_in.pdf#page=21,M1 L3
+65,Source 1,research paper or listing,"Keller 1993, customer-based brand equity",https://journals.sagepub.com/doi/abs/10.1177/002224299305700101?journalCode=jmxa&source=post_page---------------------------,M2
+66,Source 2,unofficial copy or listing,Brand Name Suggestiveness in Ads | PDF | Recall (Memory) - Scribd,https://www.scribd.com/document/38582347/The-Effects-of-Brand-Name-Suggestiveness-on-Advertising-Recall,M2
+67,own data,this project,"Earlier kit, which dictionary words became names",legacy/brandkit/results/dictword_logit.csv,M3
+68,Source 1,research paper or listing,Characteristics of memory associations and brand equity (1996),https://www.sciencedirect.com/science/article/pii/S0167811696000213,M3
+69,own data,this project,"Earlier kit, Y Combinator outcomes",legacy/brandkit/results/yc_outcomes.csv,M4
+70,research pass,official or court text,"Guzman & Stern, NBER w20954, eponymous startups",https://www.nber.org/papers/w20954,M4
+71,research pass,"university page, thesis or repository","Belenzon et al. summary, eponymous small firms",https://www.fuqua.duke.edu/duke-fuqua-insights/chatterji-eponymy,M4
+72,Source 1,official or court text,"USPTO, strong trademarks",https://www.uspto.gov/trademarks/basics/strong-trademarks,M5 L1 L2 L3
+73,research pass,"firm, trade or blog page","TMEP 1207.01(b)(vi), foreign equivalents",https://www.bitlaw.com/source/tmep/1207-01-b-vi-B.html,M5
+74,own data,this project,"Study S12, scoring and meaning screen",scripts/study/s12_candidates.py,M5
+75,Source 2,"firm, trade or blog page","Famous Translation Fails: Myths, Facts and Real Lessons",https://easternwest.net/post/top-translation-fails-from-big-brands-and-how-to-avoid-them-a-strategic-guide-for-global-expansion/,M5
+76,Source 2,"firm, trade or blog page",Brand Name Fails Abroad That Never Happened - DomainMagpie,https://domainmagpie.com/resources/brand-name-translation-myths,M5
+77,Source 2,encyclopedia,Brand blunder - Wikipedia,https://en.wikipedia.org/wiki/Brand_blunder,M5
+78,Source 2,research paper or listing,Naming as one of the most important elements of brand management,https://www.researchgate.net/publication/357083058_Naming_as_one_of_the_most_important_elements_of_brand_management,M6
+79,Source 2,"firm, trade or blog page",Free Domain Appraisal Tool: Instant Domain Value Estimator,https://instantdomainsearch.com/domain-appraisal,M7 D2
+80,"Source 1, Source 2",official or court text,"USPTO TMEP 1200, distinctiveness",https://tmep.uspto.gov/RDMS/TMEP/print?href=TMEP-1200d1e6993.html&version=current,L1 L3
+81,Source 1,official or court text,"India, Trade Marks Act 1999",https://upload.indiacode.nic.in/showfile?actid=AC_CEN_11_60_00004_199947_1517807323972&filename=a1999-47.pdf&type=actfile#page=13,L1 L2 L5 L6
+82,Source 1,official or court text,"USPTO v. Booking.com, US Supreme Court 2020",https://www.law.cornell.edu/supremecourt/text/19-46,L1
+83,Source 2,official or court text,Examination Guide 3-20 - USPTO,https://www.uspto.gov/sites/default/files/documents/TM-ExamGuide-3-20.pdf,L1
+84,Source 2,official or court text,19-46 Patent And Trademark Office v. Booking.com B. V. (06/30/2020),https://www.supremecourt.gov/opinions/19pdf/19-46_8n59.pdf,L1
+85,research pass,"firm, trade or blog page","IP India draft Manual of Trade Marks, 2015 copy",https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/manual_of_trade_marks_201503_en.pdf,L2 L4 L6
+86,Source 1,official or court text,IP India examination record (Source 1: Bombay Food Company refusal),https://tmrsearch.ipindia.gov.in/eregister/ShowCorrespondence/ShowCorrespondence.aspx?CRS_NO=WFlaW1xdKC4pLCsqLC51S0k9WFlaW1xd,L2
+87,Source 1,official or court text,"USPTO, Basic Facts About Trademarks",https://www.uspto.gov/sites/default/files/documents/Basic-Facts-Booklet.pdf#page=11,L3 L5
+88,research pass,"firm, trade or blog page",Commentary on phonetic similarity in Indian courts (Cadila),https://www.mondaq.com/india/trademark/1113710/how-much-do-phonetic-similarities-matter-in-trademark-disputes,L5
+89,Source 2,"firm, trade or blog page",Sound Advice: Navigating Phonetic Similarity in Indian Trademark Law,https://www.obhanandassociates.com/blog/sound-advice-navigating-phonetic-similarity-in-indian-trademark-law/,L5 L8
+90,Source 1,official or court text,"Elliott v. Google, 9th Cir. 2017",https://law.justia.com/cases/federal/appellate-courts/ca9/15-15809/15-15809-2017-06-14.html,L7
+91,Source 1,"university page, thesis or repository","Going Generic, BYU Law Review 50(1)",https://digitalcommons.law.byu.edu/lawreview/vol50/iss1/8/,L7
+92,Source 1,official or court text,"Moke America v. Moke International, 4th Cir. 2025",https://law.justia.com/cases/federal/appellate-courts/ca4/23-1634/23-1634-2025-01-15.html,L7
+93,Source 2,"firm, trade or blog page",Genericide and the Trademarks That Won Too Well - Firefish Branding,https://firefish.com/genericide-trademarks-too-successful/,L7
+94,Source 2,"firm, trade or blog page",Trademark Genericide in India: When a Brand Becomes Generic,https://filetrademark.co.in/pages/blog/trademark-genericide-risk-india/,L7
+95,Source 2,"university page, thesis or repository","Elliot v. Google, Inc., 860 F.3d 1151 (9th Cir. 2017)",https://via.library.depaul.edu/cgi/viewcontent.cgi?article=1585&context=jatip,L7
+96,Source 2,"firm, trade or blog page",Distinctive vs Descriptive Trademarks: India Section 9 Guide - Intepat,https://www.intepat.com/blog/distinctiveness-vs-descriptiveness-of-trademarks,L8
+97,Source 2,"firm, trade or blog page",SkyKick v Sky: UK Supreme Court Confronts Bad Faith in Trade,https://www.jonesday.com/en/insights/2024/12/skykick-v-sky-uk-supreme-court-confronts-bad-faith-in-trade-mark-applications,L9
+98,Source 2,official or court text,"PAN 1/25: Required behaviour, and the impact on examination",https://www.gov.uk/government/publications/practice-amendment-notice-125/pan-125-required-behaviour-and-the-impact-on-examination-practice-following-the-supreme-courts-judgment-in-skykick-uk-ltd-and-another-v-sky-ltd-a,L9
+99,Source 2,"firm, trade or blog page",SkyKick v Sky – The Supreme Court's ruling on bad faith,https://www.traverssmith.com/knowledge/knowledge-container/skykick-v-sky-the-supreme-courts-ruling-on-bad-faith,L9
+100,Source 2,official or court text,METROPOLITAN UNIVERSITY PRAGUE - WIPO,https://www.wipo.int/edocs/mdocs/mdocs/en/wipo_ipl_ge_16/wipo_ipl_ge_16_z1.pdf,L10
+101,Source 2,"firm, trade or blog page",New EUIPO Examination Guidelines on the Assessment of Acquired,https://legalblogs.wolterskluwer.com/trademark-blog/new-euipo-examination-guidelines-on-the-assessment-of-acquired-distinctiveness/,L10
+102,Source 2,"firm, trade or blog page",Ambiguous Brand Name? How to Stop AI Engines From Confusing,https://getrefine.ai/blog/ambiguous-brand-name-ai-search-visibility,D1
+103,Source 2,"firm, trade or blog page",Disambiguation: Fixing Brand Name Collisions in LLMs | Cubitrek,https://cubitrek.com/blog/disambiguation-engineering-resolving-brand-name-collisions-in-llms,D1
+104,Source 2,"firm, trade or blog page",Entity Disambiguation in Practice: When Your Brand Shares a Name,https://www.mlforseo.com/machine-learning-tutorials/entity-analysis/entity-disambiguation-in-practice/,D1
+105,Source 2,"firm, trade or blog page",Brandable Domain Names - BrandBucket,https://www.brandbucket.com/brandable-domain-names,D2
+106,Source 2,"firm, trade or blog page",List it as a brandable | DevelopedDomains.com,https://www.developeddomains.com/brandable-marketplace/,D2
+107,Source 2,supplied report,"Source 2: ""What Makes a Word Brandable"" (research report supplied by the project owner)",research/originals/Source2_What_Makes_a_Word_Brandable.md,
+108,Source 2,unofficial copy or listing,Keller K. L. 2013 - Criteria for Selecting Brand Elements in,https://www.studocu.vn/vn/document/swinburne-university-of-technology-vietnam/innovative-branding/keller-kevin-lane-2013-criteria-for-choosing-br-strategic-brand-managem/106801335,
+109,Source 1,research paper or listing,Brand names as multimodal constructions,https://www.degruyterbrill.com/document/doi/10.1515/lingvan-2020-0058/html,

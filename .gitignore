@@ -1,0 +1,15 @@
+# local run output
+runtime/
+legacy/brandkit/data/
+outputs/study/cache/
+outputs/apply/ratings/
+outputs/apply/human/
+outputs/study/ratings/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+*.err
+*.pkl
+*.zip
+.env
+*.key

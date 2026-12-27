@@ -1,0 +1,2173 @@
+{
+ "rules": [
+  {
+   "id": "B1",
+   "section": "Found in this study",
+   "title": "Brand names use less ordinary letter sequences than English words (AUC 0.78; 0.50 is guessing)",
+   "evidence": "Tested in this study",
+   "groups": [
+    {
+     "label": "Candidates scoring most brand-like",
+     "names": "finumet, sonetil, cervix, palabus, stredigi, bulantab"
+    },
+    {
+     "label": "Candidates scoring most word-like",
+     "names": "hissing, ranting, gassing, surging, hitting, beating"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "B2",
+   "section": "Found in this study",
+   "title": "US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41) more than English words",
+   "evidence": "Tested; differs by language",
+   "groups": [
+    {
+     "label": "Ends a, o, i: listed US brands",
+     "names": "davita, crayola, funko, pepsi, aquafina, chata"
+    },
+    {
+     "label": "Rare letters: listed US brands",
+     "names": "clorox, qualcomm, davita, sandisk, zoetis, ametek"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    2
+   ]
+  },
+  {
+   "id": "B3",
+   "section": "Found in this study",
+   "title": "Some letter pairs are much more common in brand names",
+   "evidence": "Tested in this study (^ is the start, $ the end)",
+   "groups": [
+    {
+     "label": "a$: 12.0% of brands, 4.8% of words",
+     "names": "cipla, agora, nova, puma, aqua"
+    },
+    {
+     "label": "o$: 7.9% of brands, 2.6% of words",
+     "names": "isro, lenovo, wipro, argo, bento"
+    },
+    {
+     "label": "x$: 3.1% of brands, 0.5% of words",
+     "names": "amartex, phoenix, netflix, alex, clorox"
+    },
+    {
+     "label": "i$: 4.8% of brands, 1.7% of words",
+     "names": "bisleri, maxi, audi, bianchi, mitsubishi"
+    },
+    {
+     "label": "k$: 3.4% of brands, 1.5% of words",
+     "names": "zoracook, blink, block, autodesk, brunswick"
+    },
+    {
+     "label": "ko: 1.5% of brands, 0.3% of words",
+     "names": "celkon, dakota, koala, kodak, nikon"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    3
+   ]
+  },
+  {
+   "id": "B4",
+   "section": "Found in this study",
+   "title": "Thing words become brands more often (1.42x); adjectives less (0.65x)",
+   "evidence": "Tested in this study",
+   "groups": [
+    {
+     "label": "Object words used by companies",
+     "names": "china, box, mine, station, trump, block"
+    },
+    {
+     "label": "Adjectives used by companies",
+     "names": "open, general, united, black"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    4
+   ]
+  },
+  {
+   "id": "B5",
+   "section": "Found in this study",
+   "title": "Pleasant words are chosen by more trademark owners (+53% per step of one standard deviation)",
+   "evidence": "Tested in this study; association only",
+   "groups": [
+    {
+     "label": "Most chosen words (US)",
+     "names": "sidewinder, sentinel, eclipse, millennium, titan, guardian, revolution, pinnacle"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "B6",
+   "section": "Found in this study",
+   "title": "US renewal differs a little by name type: one dictionary word 39%, one invented word 34%, phrases 29%",
+   "evidence": "Tested; after adjustment the gaps are small",
+   "groups": [
+    {
+     "label": "One dictionary word: listed brands",
+     "names": "lotus, marathon, max, nova"
+    },
+    {
+     "label": "One invented word: listed brands",
+     "names": "havells, itc, ktm, starbucks"
+    }
+   ],
+   "notes": [
+    "These are examples of each type, not marks known to have been renewed. After adjustment, one invented word renews slightly more often than one dictionary word."
+   ],
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "B7",
+   "section": "Found in this study",
+   "title": "Text that is filed or listed less often is less crowded",
+   "evidence": "Tested (renewal effect small)",
+   "groups": [
+    {
+     "label": "No identical US or Canada filing: candidates",
+     "names": "sealant, videlit, omprode, sonetil, flanta, stimet"
+    },
+    {
+     "label": "Filed many times: candidates",
+     "names": "fusion, genesis, apex, impact, halo, sentinel"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    7,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "S1",
+   "section": "Sound",
+   "title": "Front vowels suggest small, light, fast; back vowels big, heavy, strong",
+   "evidence": "Moderate",
+   "groups": [
+    {
+     "label": "Front: listed brands",
+     "names": "algorithms, intel, caterpillar, maxi, nvidia"
+    },
+    {
+     "label": "Front: candidates",
+     "names": "kradek, privis, fintenta, intecta"
+    },
+    {
+     "label": "Back: listed brands",
+     "names": "microsoft, walmart, vodafone, argo, concord"
+    },
+    {
+     "label": "Back: candidates",
+     "names": "postro, cogrol, carmare, cortisone"
+    }
+   ],
+   "notes": [
+    "**Source 2 adds:** The \"ee\" sound is common in top brands but the short \"i\" of Intel is not. The \"oo\" sound can evoke disgust."
+   ],
+   "sources": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "S2",
+   "section": "Sound",
+   "title": "Voiced consonants sound strong or harsh; voiceless sound mild",
+   "evidence": "Moderate",
+   "groups": [
+    {
+     "label": "Voiced: listed brands",
+     "names": "godrej, indigo, jumbo, nvidia, vivo"
+    },
+    {
+     "label": "Voiced: candidates",
+     "names": "vermend, bromide, drivel, boredom"
+    },
+    {
+     "label": "Voiceless: listed brands",
+     "names": "tesla, microsoft, smart, titan, cactus"
+    },
+    {
+     "label": "Voiceless: candidates",
+     "names": "clanta, sustel, prelark, finumet"
+    }
+   ],
+   "notes": [
+    "**Source 2 adds:** Mouth position also scales size: t, d, n smaller than p, b, m, smaller than k, g (a 1933 finding)."
+   ],
+   "sources": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "S3",
+   "section": "Sound",
+   "title": "Fricatives sound smaller, faster and softer than stops",
+   "evidence": "Weak",
+   "groups": [
+    {
+     "label": "Fricative: listed brands",
+     "names": "hermes, samsung, siemens, southern, sunrise"
+    },
+    {
+     "label": "Fricative: candidates",
+     "names": "finsang, fiviver, finsen, vivelven"
+    },
+    {
+     "label": "Stop: listed brands",
+     "names": "target, caterpillar, continental, concord, patagonia"
+    },
+    {
+     "label": "Stop: candidates",
+     "names": "tectre, kradek, intecta, coterd"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    18
+   ]
+  },
+  {
+   "id": "S4",
+   "section": "Sound",
+   "title": "Round or spiky sound should match the product shape",
+   "evidence": "Moderate as perception, weak for brands",
+   "groups": [
+    {
+     "label": "Round: listed brands",
+     "names": "jumbo, rainbow, vodafone, admiral, ball"
+    },
+    {
+     "label": "Round: candidates",
+     "names": "vermend, mensema, soluble, bromide"
+    },
+    {
+     "label": "Spiky: listed brands",
+     "names": "cactus, cartier, capri, epic, express"
+    },
+    {
+     "label": "Spiky: candidates",
+     "names": "tectre, privis, stitra, ticti"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "S5",
+   "section": "Sound",
+   "title": "A consonant or rhyme repeated aloud raises liking",
+   "evidence": "Moderate",
+   "groups": [
+    {
+     "label": "Repeated onset: listed brands",
+     "names": "titan, continental, samsung, vivo, adidas"
+    },
+    {
+     "label": "Repeated onset: candidates",
+     "names": "stanta, stinta, mensema, fintenta"
+    }
+   ],
+   "notes": [
+    "Only repeated syllable onsets are checked here, not rhyme.",
+    "**Source 2 adds:** The liking came from emotion and disappeared when emotion was suppressed. Full repetition suited mass-market but not luxury goods. Repeating the brand name inside a slogan lowered liking of the slogan."
+   ],
+   "sources": [
+    21,
+    22,
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "S6",
+   "section": "Sound",
+   "title": "Feminine form (2+ syllables, later stress, vowel ending) raises warmth",
+   "evidence": "Moderate",
+   "groups": [
+    {
+     "label": "Matches all three: listed brands",
+     "names": "ferrari, diana, accenture, adobe, apache"
+    },
+    {
+     "label": "Matches all three: candidates",
+     "names": "femanta, retrara, calastra, fiviver"
+    }
+   ],
+   "notes": [
+    "Weaker for practical or male-targeted products. Conflicts with F2 (short)."
+   ],
+   "sources": [
+    26
+   ]
+  },
+  {
+   "id": "S7",
+   "section": "Sound",
+   "title": "Consonant onset and vowel ending raise liking",
+   "evidence": "Weak (pseudowords)",
+   "groups": [
+    {
+     "label": "Both: listed brands",
+     "names": "godrej, metro, delta, nike, tesla"
+    },
+    {
+     "label": "Both: candidates",
+     "names": "clanta, postro, bantro, stanta"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    27
+   ]
+  },
+  {
+   "id": "S8",
+   "section": "Sound",
+   "title": "A nasal ending sounds masculine and less warm",
+   "evidence": "Weak",
+   "groups": [
+    {
+     "label": "Ends in M, N or NG: listed brands",
+     "names": "orion, amazon, blackstone, elan, marathon"
+    },
+    {
+     "label": "Ends in M, N or NG: candidates",
+     "names": "bitumen, frion, flogeon, kualken"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    28
+   ]
+  },
+  {
+   "id": "S9",
+   "section": "Sound",
+   "title": "An initial plosive helps memory of unfamiliar brands",
+   "evidence": "Weak, small",
+   "groups": [
+    {
+     "label": "Starts with a stop: listed brands",
+     "names": "delta, target, blackstone, bosch, diana"
+    },
+    {
+     "label": "Starts with a stop: candidates",
+     "names": "prelark, bantro, testro, cogrol"
+    }
+   ],
+   "notes": [
+    "A study of 480 brands found no overall effect."
+   ],
+   "sources": [
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "S10",
+   "section": "Sound",
+   "title": "A sound cluster that already carries a meaning can lend it to an invented name, if it suits the product",
+   "evidence": "Moderate (experiments on invented names)",
+   "groups": [
+    {
+     "label": "gl- (light): listed brands",
+     "names": "globe, glencore, globus, glade"
+    },
+    {
+     "label": "gl- (light): candidates",
+     "names": "gliont, globular, glib, glycol"
+    },
+    {
+     "label": "fl- (movement): listed brands",
+     "names": "flex, flow, flower, flux"
+    },
+    {
+     "label": "fl- (movement): candidates",
+     "names": "flanta, flogeon, flione, flowchart"
+    },
+    {
+     "label": "sn- (nose and mouth): listed brands",
+     "names": "snap, snickers, snowflake, snam"
+    },
+    {
+     "label": "sn- (nose and mouth): candidates",
+     "names": "snobby, snotty, snowmobile, sneeze"
+    },
+    {
+     "label": "sw- (sweeping movement): listed brands",
+     "names": "swarovski, swerve, swift, swiss"
+    },
+    {
+     "label": "sw- (sweeping movement): candidates",
+     "names": "swadind, swinta, swini, swiri"
+    }
+   ],
+   "notes": [
+    "The meanings given for each cluster are the usual linguistics description. Matching is by spelling only."
+   ],
+   "sources": [
+    32,
+    13
+   ]
+  },
+  {
+   "id": "S11",
+   "section": "Sound",
+   "title": "Hissing sounds (f, v, s, z) suggest smaller, lighter and faster than stops (p, t, k, b, d, g)",
+   "evidence": "Weak to moderate",
+   "groups": [
+    {
+     "label": "Starts with f, v, s or z: listed brands",
+     "names": "ferrari, smart, phoenix, samsung, siemens"
+    },
+    {
+     "label": "Starts with a stop: listed brands",
+     "names": "delta, tesla, target, titan, blackstone"
+    },
+    {
+     "label": "Starts with f, v, s or z: candidates",
+     "names": "sustel, finumet, sealant, stanta, videlit"
+    },
+    {
+     "label": "Starts with a stop: candidates",
+     "names": "prelark, tectre, postro, bantro, testro"
+    }
+   ],
+   "notes": [
+    "Listed brands are matched by pronunciation, candidates by first letter. It suggests a feeling; it does not rank names."
+   ],
+   "sources": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "S12",
+   "section": "Sound",
+   "title": "Later-learned sounds (sh, th, s, z) are rated better suited to luxury goods",
+   "evidence": "Weak (few studies)",
+   "groups": [
+    {
+     "label": "With sh or th: listed brands",
+     "names": "bosch, marathon, chevron, mitsubishi, national"
+    },
+    {
+     "label": "With sh or th: candidates",
+     "names": "potash, shorten, asthma, twelfth, thinfora"
+    }
+   ],
+   "notes": [
+    "The same source notes that \"th\" is the rarest hissing sound among top brands, so suiting luxury and being common are different things."
+   ],
+   "sources": [
+    35,
+    36
+   ]
+  },
+  {
+   "id": "S13",
+   "section": "Sound",
+   "title": "Some sounds are more common in top brands than in brand names generally: s, m, l, the \"o\" of posh, \"ee\"",
+   "evidence": "Correlation only (100 top brands)",
+   "groups": [
+    {
+     "label": "Listed brands with two or more of s, m, l",
+     "names": "tesla, microsoft, smart, walmart, blackstone"
+    },
+    {
+     "label": "Listed brands with \"ee\"",
+     "names": "nike, ferrari, elan, hermes, maxi"
+    }
+   ],
+   "notes": [
+    "Under-represented in the same study: r, w, short \"i\" (Intel), \"a\" (Amazon). Adding non-English brands reversed the pattern for starting stops, and managers may pick fashionable sounds. See S9."
+   ],
+   "sources": [
+    14,
+    15,
+    36
+   ]
+  },
+  {
+   "id": "F1",
+   "section": "Spelling and fluency",
+   "title": "Easy to pronounce: more liking and trust",
+   "evidence": "Strong in lab",
+   "groups": [
+    {
+     "label": "Familiar sound pattern, rated easy: candidates",
+     "names": "sustel, sealant, stinta, omprode, testro"
+    },
+    {
+     "label": "Unusual start or end cluster (check aloud): candidates",
+     "names": "none: no stored name has this"
+    }
+   ],
+   "notes": [
+    "A proxy. Confirm with three or more readers.",
+    "**Source 2 adds:** In two markets, stocks with pronounceable ticker codes did better on the first day (13.45% against 9.67%), and the difference faded after that. A separate thesis found no effect on trading volume."
+   ],
+   "sources": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "F2",
+   "section": "Spelling and fluency",
+   "title": "Short (at most 7 letters and 3 syllables): more warmth and trust, not memory",
+   "evidence": "Moderate",
+   "groups": [
+    {
+     "label": "Short: listed brands",
+     "names": "arvind, metro, apple, nike, everest"
+    },
+    {
+     "label": "Long: listed brands",
+     "names": "blackberrys, arcelormittal, progressive, blockbuster, astrazeneca"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    44,
+    45,
+    38
+   ]
+  },
+  {
+   "id": "F3",
+   "section": "Spelling and fluency",
+   "title": "Familiar words are liked more; the memory effect depends on the task",
+   "evidence": "Weak",
+   "groups": [
+    {
+     "label": "Common word (Zipf above 4.5): listed brands",
+     "names": "apple, smart, amazon, man, max"
+    },
+    {
+     "label": "Invented or unseen (Zipf 0): listed brands",
+     "names": "cyient, unipro, yesway, aptiv, arcor"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "id": "F4",
+   "section": "Spelling and fluency",
+   "title": "Respelled words reduce support for unfamiliar brands",
+   "evidence": "Moderate",
+   "groups": [
+    {
+     "label": "Respelled: listed brands (nearest word)",
+     "names": "klass (class), dealz (deals), kastle (castle), kross (cross), krystal (crystal), lynk (link)"
+    }
+   ],
+   "notes": [
+    "Found by one spelling change, so some are coincidences or other languages.",
+    "**Source 2 adds:** A review names Flickr as a success despite a dropped vowel, so treat spelling lists as friction warnings, not bans."
+   ],
+   "sources": [
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "id": "F5",
+   "section": "Spelling and fluency",
+   "title": "Unusual spelling helps memory",
+   "evidence": "Weak",
+   "groups": [
+    {
+     "label": "Respelled: listed brands (nearest word)",
+     "names": "quik (quick), ryde (ride), tryp (trip), clik (click), fokus (focus)"
+    }
+   ],
+   "notes": [
+    "Trade-off with F4: the same feature can cost liking and add memory."
+   ],
+   "sources": [
+    29,
+    30,
+    50
+   ]
+  },
+  {
+   "id": "F6",
+   "section": "Spelling and fluency",
+   "title": "Blended names are remembered less well",
+   "evidence": "Weak",
+   "groups": [
+    {
+     "label": "Blends among listed brands (tagged by hand)",
+     "names": "groupon (group + coupon), pinterest (pin + interest), microsoft (microcomputer + software), intel (integrated + electronics), netflix (internet + flicks), fedex (federal + express)"
+    }
+   ],
+   "notes": [
+    "The stored data has no blend tag, so these origins are hand-written from general knowledge. Famous blends show the effect is small or can be overcome."
+   ],
+   "sources": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "F7",
+   "section": "Spelling and fluency",
+   "title": "Distinctive form (few look-alikes, rare letters) helps recognition",
+   "evidence": "Weak",
+   "groups": [
+    {
+     "label": "Rare letters j q x z k v: listed brands",
+     "names": "kirloskar, jazz, volkswagen, vox, aviva"
+    },
+    {
+     "label": "Few look-alike words: candidates",
+     "names": "videlit, stredigi, bulantab, clicopt, metikil"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    52,
+    53,
+    54
+   ]
+  },
+  {
+   "id": "F8",
+   "section": "Spelling and fluency",
+   "title": "Concrete, imageable words aid memory",
+   "evidence": "Weak to moderate",
+   "groups": [
+    {
+     "label": "Concreteness 4.5 or more: listed brands",
+     "names": "man, penny, puma, rainbow, sunrise"
+    },
+    {
+     "label": "Abstract (2 or less): listed brands",
+     "names": "progressive, pure, true, aspire, best"
+    }
+   ],
+   "notes": [
+    "Invented names have no rating."
+   ],
+   "sources": [
+    55,
+    46
+   ]
+  },
+  {
+   "id": "F9",
+   "section": "Spelling and fluency",
+   "title": "Wordplay or a pun helps memory of less familiar brands",
+   "evidence": "Weak (one study)",
+   "groups": [
+    {
+     "label": "Puns among listed brands (tagged by hand)",
+     "names": "sunkist (sun-kissed), kleenex (clean + -ex)"
+    }
+   ],
+   "notes": [
+    "Hand-tagged from general knowledge; the stored data has no wordplay tag."
+   ],
+   "sources": [
+    29,
+    30,
+    13
+   ]
+  },
+  {
+   "id": "F10",
+   "section": "Spelling and fluency",
+   "title": "Sound devices make a name easier to hold: alliteration, rhyme, repetition, clipping, sound-imitating words",
+   "evidence": "Textbook list; tested mainly for repetition (S5)",
+   "groups": [
+    {
+     "label": "Repetition or rhyme (tagged by hand)",
+     "names": "lululemon (repeated lu), tiktok (tick-tock), bonbon (full repeat)"
+    },
+    {
+     "label": "Clipped forms (tagged by hand)",
+     "names": "fedex (Federal Express), intel (integrated electronics), cisco (San Francisco)"
+    },
+    {
+     "label": "Sound-imitating (tagged by hand)",
+     "names": "wisk (whisk), zoom (fast movement)"
+    }
+   ],
+   "notes": [
+    "Hand-tagged from general knowledge; the stored data has no sound-device tag."
+   ],
+   "sources": [
+    56
+   ]
+  },
+  {
+   "id": "F11",
+   "section": "Spelling and fluency",
+   "title": "Alternating consonant and vowel is sayable in every language; long consonant clusters are not",
+   "evidence": "Linguistic description; not tested on brand success",
+   "groups": [
+    {
+     "label": "Alternating throughout: listed brands",
+     "names": "nike, lenovo, maxi, nova, puma"
+    },
+    {
+     "label": "Alternating throughout: candidates",
+     "names": "terode, kinase, venote, senile, denote"
+    },
+    {
+     "label": "Four or more consonant letters together: listed brands",
+     "names": "blackstone, allstate, hsbc, volkswagen"
+    }
+   ],
+   "notes": [
+    "Well-known brands in the last group show that a cluster does not stop a name succeeding."
+   ],
+   "sources": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "id": "F12",
+   "section": "Spelling and fluency",
+   "title": "A name that reads the same backwards has a visual rhythm",
+   "evidence": "Practitioner opinion only",
+   "groups": [
+    {
+     "label": "Palindromes: listed brands",
+     "names": "level, otto, aviva, oppo, radar"
+    },
+    {
+     "label": "Palindromes: candidates",
+     "names": "refer, rotor, cinic, cipic, poop"
+    }
+   ],
+   "notes": [
+    "No study of brand outcomes was given."
+   ],
+   "sources": [
+    60
+   ]
+  },
+  {
+   "id": "M1",
+   "section": "Meaning",
+   "title": "A name that suggests a benefit is recalled and liked early on",
+   "evidence": "Moderate",
+   "groups": [
+    {
+     "label": "Suggestive, my judgement: listed brands",
+     "names": "paytm (pay), spicejet (flying), easemytrip (easy travel), lenskart (lens shopping), razorpay (payments), netflix (films online), facebook (faces, directory)"
+    }
+   ],
+   "notes": [
+    "Two limits added in V2: the advantage over meaningless names shrinks with repeated exposure, and WIPO's India guide warns that a suggestive mark may be treated as descriptive there."
+   ],
+   "sources": [
+    61,
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "id": "M2",
+   "section": "Meaning",
+   "title": "Do not tie the name to one narrow benefit",
+   "evidence": "Weak",
+   "groups": [
+    {
+     "label": "Open meaning, my judgement",
+     "names": "apple (not about computers), amazon (not about books), titan (not about watches), orion (open)"
+    },
+    {
+     "label": "Narrow, my judgement",
+     "names": "lenskart (lenses), spicejet (flights), toolsvilla (tools), autozone (car parts)"
+    }
+   ],
+   "notes": [
+    "Added in V2: a benefit-suggesting name helped recall of matching claims and hurt recall of later, unrelated ones.",
+    "**Source 2 adds:** This rests on the same 1998 experiment as Source 1, so it is not a second confirmation."
+   ],
+   "sources": [
+    61,
+    65,
+    13,
+    66
+   ]
+  },
+  {
+   "id": "M3",
+   "section": "Meaning",
+   "title": "Neutral-to-positive words",
+   "evidence": "Weak (imitation data)",
+   "groups": [
+    {
+     "label": "Rated 7 or more of 9: dictionary words used by companies",
+     "names": "party, hope, million, couple, star, wish"
+    },
+    {
+     "label": "Rated 4 or less: dictionary words used by companies",
+     "names": "bill, attack, battle, surgery"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    67,
+    68
+   ]
+  },
+  {
+   "id": "M4",
+   "section": "Meaning",
+   "title": "Name type does not predict survival",
+   "evidence": "Moderate null",
+   "groups": [
+    {
+     "label": "Invented: listed brands",
+     "names": "cipla, intel, walmart, lenovo"
+    },
+    {
+     "label": "Dictionary: listed brands",
+     "names": "agora, elan, indigo, lotus"
+    },
+    {
+     "label": "Compound: listed brands",
+     "names": "razorpay, everest, allstate, autozone"
+    },
+    {
+     "label": "Person name: listed brands",
+     "names": "emami, ferrari, merck, orion"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "id": "M5",
+   "section": "Meaning",
+   "title": "Check the meaning in every target language",
+   "evidence": "Weak (advice)",
+   "groups": [
+    {
+     "label": "Flagged by the stored screen: candidates",
+     "names": "cervix (rated below neutral in pleasantness | body, state or feeling word), stupor (body, state or feeling word), bromide (rated below neutral in pleasantness), venter (body, state or feeling word), chattel (contains the string \"chatte\" (check))"
+    }
+   ],
+   "notes": [
+    "A flag means look it up. It is not a verdict.",
+    "**Source 2 adds:** Several famous translation failures are myths (Chevy Nova sold well); others are documented (Honda renamed \"Fitta\" before launch). Screen by spoken sound and local script with native speakers."
+   ],
+   "sources": [
+    72,
+    73,
+    74,
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "id": "M6",
+   "section": "Meaning",
+   "title": "Avoid trendy boosters (hyper, super, extra, ultra, luxe) and long strings of words",
+   "evidence": "Practitioner and small-business studies",
+   "groups": [
+    {
+     "label": "Uses a booster: listed brands",
+     "names": "superior, supervalu, hyperx, superdry, supernova"
+    },
+    {
+     "label": "Uses a booster: candidates",
+     "names": "ultrante, extradite, supervise, superbly, hypertext"
+    }
+   ],
+   "notes": [
+    "The concern is that boosters are shared by many names and add little difference."
+   ],
+   "sources": [
+    78
+   ]
+  },
+  {
+   "id": "M7",
+   "section": "Meaning",
+   "title": "Concrete nouns and action verbs read as more brandable than abstract words",
+   "evidence": "Vendor claim (domain appraisal tool)",
+   "groups": [
+    {
+     "label": "Words the source gives",
+     "names": "clay (in stored names), voice (in stored names), grow (not in stored names), deploy (not in stored names)"
+    },
+    {
+     "label": "The abstract contrast it gives",
+     "names": "durable (not in stored names)"
+    }
+   ],
+   "notes": [
+    "This is a domain seller describing its own price model. It fits F8 and B4 but does not prove them."
+   ],
+   "sources": [
+    79
+   ]
+  },
+  {
+   "id": "L1",
+   "section": "Legal screens",
+   "title": "A generic word for the goods cannot be registered",
+   "evidence": "Strong",
+   "groups": [
+    {
+     "label": "Would fail IF sold as that thing",
+     "names": "coffee, bank, foods, software"
+    }
+   ],
+   "notes": [
+    "Depends on the product.",
+    "Added in V2: a generic word plus \".com\" is not automatically generic in the US; the test is what consumers understand (Booking.com).",
+    "**Source 2 adds:** US examiners still refuse most \"generic.com\" names at first; five years of use is usually not enough."
+   ],
+   "sources": [
+    72,
+    80,
+    81,
+    82,
+    13,
+    83,
+    84
+   ]
+  },
+  {
+   "id": "L2",
+   "section": "Legal screens",
+   "title": "Descriptive, place and praising words are weak",
+   "evidence": "Strong",
+   "groups": [
+    {
+     "label": "Praise or description: listed brands",
+     "names": "best, ultra, super, smart, premier, royal"
+    },
+    {
+     "label": "Place names: listed brands",
+     "names": "india, bombay, canada, pacific, everest"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    81,
+    85,
+    72,
+    86
+   ]
+  },
+  {
+   "id": "L3",
+   "section": "Legal screens",
+   "title": "Invented or unrelated words are strongest",
+   "evidence": "Strong",
+   "groups": [
+    {
+     "label": "Invented: listed brands",
+     "names": "kodak, xerox, wipro, sony, exxon, accenture"
+    },
+    {
+     "label": "Real word unrelated to the goods: listed brands",
+     "names": "apple, puma, orion, indigo, lotus"
+    }
+   ],
+   "notes": [
+    "Added in V2: a real word unrelated to the goods (apple for computers) is legally strong; a coined word is strong too but may cost more to explain."
+   ],
+   "sources": [
+    72,
+    80,
+    64,
+    87
+   ]
+  },
+  {
+   "id": "L4",
+   "section": "Legal screens",
+   "title": "Avoid crowded words and surnames",
+   "evidence": "Strong",
+   "groups": [
+    {
+     "label": "Very common words: listed brands",
+     "names": "post, ball, club, level, match"
+    },
+    {
+     "label": "Surnames or person names: listed brands",
+     "names": "emami, apa, merck, abb, bosch"
+    }
+   ],
+   "notes": [],
+   "sources": [
+    8,
+    85
+   ]
+  },
+  {
+   "id": "L5",
+   "section": "Legal screens",
+   "title": "No confusing look-alike or sound-alike",
+   "evidence": "Strong",
+   "groups": [
+    {
+     "label": "Too close: candidate (nearest listed name)",
+     "names": "clanta (anta), sustel (suse), postro (aposto), stanta (astana), stinta (stilta), testro (tesoro), flanta (anta), stimet (sitime)"
+    }
+   ],
+   "notes": [
+    "Also search the official registers.",
+    "**Source 2 adds:** Indian courts compare by ear: JENYA was held too close to ZEGNA, while IBUFEN and MEBUFEN were not."
+   ],
+   "sources": [
+    88,
+    81,
+    87,
+    89
+   ]
+  },
+  {
+   "id": "L6",
+   "section": "Legal screens",
+   "title": "No deity, religious, emblem or official names (India)",
+   "evidence": "Strong",
+   "groups": [
+    {
+     "label": "Would need review: listed brands",
+     "names": "shiva"
+    }
+   ],
+   "notes": [
+    "A short hand-made list; a real check needs the official one."
+   ],
+   "sources": [
+    85,
+    81
+   ]
+  },
+  {
+   "id": "L7",
+   "section": "Legal screens",
+   "title": "Keep the name from becoming the word for the product itself (genericide)",
+   "evidence": "Strong (law)",
+   "groups": [
+    {
+     "label": "Former marks the sources describe as becoming generic",
+     "names": "aspirin, escalator, cellophane, thermos (also in stored names), trampoline"
+    },
+    {
+     "label": "Brand names now used as verbs, still brands: a warning sign, not a loss (examples from the project owner)",
+     "names": "google (\"let's google this\"), whatsapp (\"WhatsApp that\")"
+    }
+   ],
+   "notes": [
+    "A launch check cannot predict this. It is about use after launch: write the brand as a name beside a product noun. People using a name as a verb does not by itself make it generic.",
+    "**Source 2 adds:** Use the mark as an adjective before a plain noun. Loss is country by country: Aspirin and Thermos are still protected in some places."
+   ],
+   "sources": [
+    90,
+    91,
+    92,
+    13,
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "id": "L8",
+   "section": "Legal screens",
+   "title": "Respelling a descriptive word does not make it yours (PhonePe: \"Pe\" sounds like \"Pay\")",
+   "evidence": "Law (India, Delhi High Court 2021)",
+   "groups": [
+    {
+     "label": "Case example",
+     "names": "phonepe (in stored names)"
+    }
+   ],
+   "notes": [
+    "The court gave no monopoly over the descriptive part. Sales volume alone also does not prove a descriptive name has become distinctive."
+   ],
+   "sources": [
+    96,
+    89
+   ]
+  },
+  {
+   "id": "L9",
+   "section": "Legal screens",
+   "title": "Apply only for the goods and services you really plan to sell",
+   "evidence": "Law (UK Supreme Court 2024)",
+   "groups": [
+    {
+     "label": "Case example (SkyKick v Sky)",
+     "names": "sky (in stored names)"
+    }
+   ],
+   "notes": [
+    "Very broad wording such as \"computer software\" can be struck out as bad faith. This is about the filing, not the name."
+   ],
+   "sources": [
+    97,
+    98,
+    99
+   ]
+  },
+  {
+   "id": "L10",
+   "section": "Legal screens",
+   "title": "In the EU, a word that describes the goods in any member language can be refused",
+   "evidence": "Law",
+   "groups": [
+    {
+     "label": "Case example (German for \"fruit\", refused for food)",
+     "names": "obst (not in stored names)"
+    }
+   ],
+   "notes": [
+    "Check the meaning in every language of the markets you file in, not only English."
+   ],
+   "sources": [
+    100,
+    101
+   ]
+  },
+  {
+   "id": "D1",
+   "section": "Online",
+   "title": "A name shared with a common word or a bigger namesake is easily confused by AI answer engines",
+   "evidence": "Practitioner reports, not peer reviewed",
+   "groups": [
+    {
+     "label": "Dictionary-word brands that need context",
+     "names": "apple (in stored names), amazon (in stored names), shell (in stored names), target (in stored names), subway (in stored names)"
+    }
+   ],
+   "notes": [
+    "Suggested remedy: one exact spelling everywhere, a short category label beside it, and matching facts on independent sites. The same sources advise against renaming only for this."
+   ],
+   "sources": [
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "id": "D2",
+   "section": "Online",
+   "title": "For a web address: short enough to type (about 6 to 14 letters), no hyphens or ambiguous digits",
+   "evidence": "Domain-trade practice",
+   "groups": [
+    {
+     "label": "6 to 14 letters: candidates",
+     "names": "clanta, sustel, prelark, finumet, tectre"
+    },
+    {
+     "label": "Over 14 letters: listed brands",
+     "names": "globalfoundries, wienerschnitzel, aarhuskarlshamn, assuredpartners"
+    }
+   ],
+   "notes": [
+    "A keyword in the address gives no search advantage, according to the source's quotations from Google staff. Availability was not checked for any name here."
+   ],
+   "sources": [
+    105,
+    79,
+    106
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Study S10, held-out model comparison",
+   "url": "outputs/study/s10_names_models.csv",
+   "rules": "B1"
+  },
+  {
+   "n": 2,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Study S1, brand and word features by language",
+   "url": "outputs/study/s1_features.csv",
+   "rules": "B2"
+  },
+  {
+   "n": 3,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Study S9, letter sequences",
+   "url": "outputs/study/s9_ngram_top.csv",
+   "rules": "B3"
+  },
+  {
+   "n": 4,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Study S9, word categories",
+   "url": "outputs/study/s9_word_categories.csv",
+   "rules": "B4"
+  },
+  {
+   "n": 5,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Study S8, preference proxies",
+   "url": "outputs/study/s8_effects.csv",
+   "rules": "B5"
+  },
+  {
+   "n": 6,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Study S7, US renewal",
+   "url": "outputs/study/s7_by_kind.csv",
+   "rules": "B6 B7"
+  },
+  {
+   "n": 7,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Study S6, crowding",
+   "url": "outputs/study/s6_crowding.csv",
+   "rules": "B7"
+  },
+  {
+   "n": 8,
+   "origin": "research pass",
+   "kind": "university page, thesis or repository",
+   "title": "Beebe & Fromer, running out of trademarks",
+   "url": "https://law.nyu.edu/news/ideas/Barton-Beebe-Jeanne-Fromer-running-out-of-trademarks",
+   "rules": "B7 L4"
+  },
+  {
+   "n": 9,
+   "origin": "research pass",
+   "kind": "firm, trade or blog page",
+   "title": "Lowrey & Shrum 2007, phonetic symbolism and brand preference",
+   "url": "https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20Shrum%202007%20JCR%20Phonetic.pdf?id=101104",
+   "rules": "S1"
+  },
+  {
+   "n": 10,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Shrum et al. 2012, replication with bilinguals",
+   "url": "https://consensus.app/papers/details/w:5df68826-9763-4cfd-9353-99ec8517da7e/?utm_source=claude_code",
+   "rules": "S1"
+  },
+  {
+   "n": 11,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Yorkston & Menon 2004, A Sound Idea",
+   "url": "https://academic.oup.com/jcr/article-abstract/31/1/43/1812051",
+   "rules": "S1"
+  },
+  {
+   "n": 12,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Doyle et al. 2011, letter shape as a rival explanation",
+   "url": "https://consensus.app/papers/details/w:ba1427e6-b89c-4faf-9d6f-482891c371b8/?utm_source=claude_code",
+   "rules": "S1"
+  },
+  {
+   "n": 13,
+   "origin": "Source 1",
+   "kind": "supplied report",
+   "title": "Source 1: \"Rules of Brand\" (research report supplied by the project owner)",
+   "url": "research/originals/Source1_Rules_of_Brand.md",
+   "rules": "S1 S10 F9 M2 L1 L7"
+  },
+  {
+   "n": 14,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Phonetic sound patterns in top brand names - Squarespace",
+   "url": "https://static1.squarespace.com/static/586d3b8c579fb3b92bfadb89/t/58725a088419c2902d0983f7/1483889162049/Sounds+good_Phonetic+sound+patterns+in+top+brand+names+2015.pdf",
+   "rules": "S1 S13"
+  },
+  {
+   "n": 15,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "(PDF) Sounds good: Phonetic sound patterns in top brand names",
+   "url": "https://www.researchgate.net/publication/285416618_Sounds_good_Phonetic_sound_patterns_in_top_brand_names",
+   "rules": "S1 S13"
+  },
+  {
+   "n": 16,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Pathak et al. 2020, voiced and voiceless consonants",
+   "url": "https://consensus.app/papers/details/w:8537f123-dd9d-4ef9-9ef2-039aaeef1f05/?utm_source=claude_code",
+   "rules": "S2"
+  },
+  {
+   "n": 17,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "Creating effective brand names with sound symbolic mappings",
+   "url": "https://scindeks-clanci.ceon.rs/data/pdf/1821-3448/2023/1821-34482302078T.pdf",
+   "rules": "S2"
+  },
+  {
+   "n": 18,
+   "origin": "Source 2",
+   "kind": "university page, thesis or repository",
+   "title": "Oxford review summarising Klink 2000",
+   "url": "https://ora.ox.ac.uk/objects/uuid:39ccf1b1-1b79-497f-944c-a7e3f815ecbc/files/rpn89d721s",
+   "rules": "S3"
+  },
+  {
+   "n": 19,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Cwiek et al. 2021, round and spiky across 25 languages",
+   "url": "https://consensus.app/papers/details/w:16b79b5c-349d-41d9-8f79-905551b2a929/?utm_source=claude_code",
+   "rules": "S4"
+  },
+  {
+   "n": 20,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Letter curvature as the dominant cue for literate readers",
+   "url": "https://consensus.app/papers/details/w:6af7e1cc-e88a-4b49-a92f-1d0d975c1ed9/?utm_source=claude_code",
+   "rules": "S4"
+  },
+  {
+   "n": 21,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Argo et al. 2010, repeated sounds spoken aloud",
+   "url": "https://consensus.app/papers/details/w:2d572807-7769-46c1-aaf8-691eebe9d9a7/?utm_source=claude_code",
+   "rules": "S5"
+  },
+  {
+   "n": 22,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Reduplication and expectations",
+   "url": "https://consensus.app/papers/details/w:db9861d4-61b9-499b-bcfb-01cf5dc36867/?utm_source=claude_code",
+   "rules": "S5"
+  },
+  {
+   "n": 23,
+   "origin": "Source 2",
+   "kind": "unofficial copy or listing",
+   "title": "17 MARKETING LANGUAGE IMPACT ON BRAND ATTITUDES",
+   "url": "https://www.studocu.vn/vn/document/truong-dai-hoc-an-giang/kinh-te-hoc-dai-cuong/17-marketing-language-impact-on-brand-attitudes-choice-pogacar-et-al-2017/180355176",
+   "rules": "S5"
+  },
+  {
+   "n": 24,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "Sounds Sweet: Sound Reduplication in Brand Names Enhances",
+   "url": "https://www.researchgate.net/publication/400290477_Sounds_Sweet_Sound_Reduplication_in_Brand_Names_Enhances_Sweet_Taste_Expectations",
+   "rules": "S5"
+  },
+  {
+   "n": 25,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "Rhetorical Repetition: A Fluency Perspective on Brand Slogans",
+   "url": "https://search.proquest.com/openview/de9dff85bfb65fb654d447ca84530a9f/1?pq-origsite=gscholar&cbl=30304",
+   "rules": "S5"
+  },
+  {
+   "n": 26,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Pogacar et al. 2021, feminine-form names",
+   "url": "https://consensus.app/papers/details/w:81343b86-553e-4555-89c3-6c2e4a71bfca/?utm_source=claude_code",
+   "rules": "S6"
+  },
+  {
+   "n": 27,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Maschmann et al. 2024, consonant onsets",
+   "url": "https://consensus.app/papers/details/w:fddddcd5-c021-4b1d-af00-6d085802ab91/?utm_source=claude_code",
+   "rules": "S7"
+  },
+  {
+   "n": 28,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Nasal codas and brand warmth, J. Product & Brand Management",
+   "url": "https://www.emerald.com/jpbm/article-abstract/doi/10.1108/JPBM-12-2024-5637/1361512/Nasal-codas-reduce-brand-warmth-and-preference-a?redirectedFrom=fulltext",
+   "rules": "S8"
+  },
+  {
+   "n": 29,
+   "origin": "research pass",
+   "kind": "firm, trade or blog page",
+   "title": "Lowrey, Shrum & Dubitsky 2003, 480 brands (copy of the paper)",
+   "url": "https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20et%20al%202003%20JA%20Phonetic.pdf?id=101109",
+   "rules": "S9 F5 F6 F9"
+  },
+  {
+   "n": 30,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Relation between brand-name linguistics and memory (journal page of the 2003 study)",
+   "url": "https://www.tandfonline.com/doi/abs/10.1080/00913367.2003.10639137",
+   "rules": "S9 F5 F6 F9"
+  },
+  {
+   "n": 31,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Re-analysis of the initial-K claim",
+   "url": "https://consensus.app/papers/details/w:89e1f330-914e-4bde-9d76-277c9f0dedc9/?utm_source=claude_code",
+   "rules": "S9"
+  },
+  {
+   "n": 32,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Phonesthemes give non-words meaning, J. Consumer Psychology",
+   "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1396",
+   "rules": "S10"
+  },
+  {
+   "n": 33,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "View of Creating effective brand names with sound symbolic mappings",
+   "url": "https://www.smjournal.rs/index.php/home/article/view/296/158",
+   "rules": "S11"
+  },
+  {
+   "n": 34,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "The connotative meanings of sound symbolism in brand names",
+   "url": "https://www.researchgate.net/publication/361103185_The_connotative_meanings_of_sound_symbolism_in_brand_names_A_conceptual_framework",
+   "rules": "S11"
+  },
+  {
+   "n": 35,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "Creating luxury brand names in the hospitality and tourism sector",
+   "url": "https://www.researchgate.net/publication/373014531_Creating_luxury_brand_names_in_the_hospitality_and_tourism_sector_The_role_of_sound_symbolism_in_destination_branding",
+   "rules": "S12"
+  },
+  {
+   "n": 36,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "(PDF) Implicit and explicit preferences for brand name sounds",
+   "url": "https://www.researchgate.net/publication/325087239_Implicit_and_explicit_preferences_for_brand_name_sounds",
+   "rules": "S12 S13"
+  },
+  {
+   "n": 37,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Loeffler et al. 2024, pronounceability, 1,183 people",
+   "url": "https://consensus.app/papers/details/w:2f4ceac5-f80e-46d1-bc8a-ef0b9b90529b/?utm_source=claude_code",
+   "rules": "F1"
+  },
+  {
+   "n": 38,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Silva et al. 2017, eBay usernames and trust",
+   "url": "https://consensus.app/papers/details/w:5b9d5107-658c-4bd9-9e1f-9585ed9ba27c/?utm_source=claude_code",
+   "rules": "F1 F2"
+  },
+  {
+   "n": 39,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Meaning or sound? Fluency, recall and willingness to buy",
+   "url": "https://www.tandfonline.com/doi/abs/10.1080/10496491.2014.946203",
+   "rules": "F1"
+  },
+  {
+   "n": 40,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Bahnik & Vranka 2017, failed generalisation of fluency and risk",
+   "url": "https://www.psychologicalscience.org/journals/psychological-science/0956797616685770/",
+   "rules": "F1"
+  },
+  {
+   "n": 41,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "Predicting short-term stock fluctuations by using processing fluency",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.0601071103",
+   "rules": "F1"
+  },
+  {
+   "n": 42,
+   "origin": "Source 2",
+   "kind": "university page, thesis or repository",
+   "title": "The effect of ticker pronounceability on trading volume in the US",
+   "url": "https://aaltodoc.aalto.fi/bitstreams/b3c1b172-5e5e-4612-83de-5af650ea72ad/download",
+   "rules": "F1"
+  },
+  {
+   "n": 43,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "Company name fluency, investor recognition, and firm value",
+   "url": "https://ideas.repec.org/a/eee/jfinec/v109y2013i3p813-834.html",
+   "rules": "F1"
+  },
+  {
+   "n": 44,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Mahmood et al. 2026, name length, 7,775 brands",
+   "url": "https://consensus.app/papers/details/w:fced7bfb-2f0a-4904-83ee-31490e270c74/?utm_source=claude_code",
+   "rules": "F2"
+  },
+  {
+   "n": 45,
+   "origin": "research pass",
+   "kind": "firm, trade or blog page",
+   "title": "Zee et al. 2026, policy brief on name length",
+   "url": "https://smit.research.vub.be/en/policy-brief-94-rightsizing-brand-names-the-effects-of-brand-name-length-on-brand-name-attitude-and",
+   "rules": "F2"
+  },
+  {
+   "n": 46,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Intel Inside: linguistic properties of slogans (slogans, not names)",
+   "url": "https://academic.oup.com/jcr/article-abstract/50/5/865/7162691",
+   "rules": "F3 F8"
+  },
+  {
+   "n": 47,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Word frequency helps or harms memory by task",
+   "url": "https://consensus.app/papers/details/w:011d58ef-8fe2-40f0-969e-8098ba570597/?utm_source=claude_code",
+   "rules": "F3"
+  },
+  {
+   "n": 48,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "No frequency effect with tightly controlled words",
+   "url": "https://consensus.app/papers/details/w:9ed4a6b5-75dc-46b1-a73f-efcd75cb1a0f/?utm_source=claude_code",
+   "rules": "F3"
+  },
+  {
+   "n": 49,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Costello et al., \"Choozing\" the best spelling",
+   "url": "https://journals.sagepub.com/doi/10.1177/00222429231162367",
+   "rules": "F4"
+  },
+  {
+   "n": 50,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Smith et al. 2025, minor misspellings",
+   "url": "https://consensus.app/papers/details/w:186513ec-88e9-46ea-be86-b043c199df27/?utm_source=claude_code",
+   "rules": "F4 F5"
+  },
+  {
+   "n": 51,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "Hello, My Name Is Awesome: How to Create Brand Names That Stick",
+   "url": "https://www.researchgate.net/publication/328946285_Hello_My_Name_Is_Awesome_How_to_Create_Brand_Names_That_Stick",
+   "rules": "F4"
+  },
+  {
+   "n": 52,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Malmberg et al. 2002, rare letters and recognition",
+   "url": "https://consensus.app/papers/details/w:1fedcb3b-2ff4-432e-b600-9a83d90fb192/?utm_source=claude_code",
+   "rules": "F7"
+  },
+  {
+   "n": 53,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Justi et al. 2017, fewer word neighbours",
+   "url": "https://consensus.app/papers/details/w:74320c3e-a423-41ca-9194-8a3ada2d5cf7/?utm_source=claude_code",
+   "rules": "F7"
+  },
+  {
+   "n": 54,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Coane et al. 2015, non-word and word brands in recall",
+   "url": "https://consensus.app/papers/details/w:f4827c69-39c8-48fe-8ea4-ef1665f2abe4/?utm_source=claude_code",
+   "rules": "F7"
+  },
+  {
+   "n": 55,
+   "origin": "research pass",
+   "kind": "firm, trade or blog page",
+   "title": "Robertson 1987, imagery and brand memory",
+   "url": "https://zendy.io/title/10.1002/mar.4220040103",
+   "rules": "F8"
+  },
+  {
+   "n": 56,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Choosing Brand Elements to Build Brand Equity - Ngo Viet Liem",
+   "url": "https://ngovietliem.com/wp-content/uploads/2022/11/Reading-1.6-Choosing-brand-elements-to-build-brand-equity.pdf",
+   "rules": "F10"
+  },
+  {
+   "n": 57,
+   "origin": "Source 2",
+   "kind": "unofficial copy or listing",
+   "title": "Syllable Structure and Types Explained | PDF - Scribd",
+   "url": "https://www.scribd.com/document/564171890/Chapter-v-Syllables",
+   "rules": "F11"
+  },
+  {
+   "n": 58,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Phonotactics: The Rules of Sound Placement - Possible Words",
+   "url": "https://possiblewords.co.uk/structures-and-perspectives/relevant-areas-of-linguistics/phonotactics/",
+   "rules": "F11"
+  },
+  {
+   "n": 59,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Brandable Domains: How to Spot One Worth Buying (2026)",
+   "url": "https://pouncedomains.com/blog/pronounceable-brandable-domains",
+   "rules": "F11"
+  },
+  {
+   "n": 60,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "The Science of Sound Symbolism and the Importance of Your Brand",
+   "url": "https://www.brandingmag.com/david-placek/the-science-of-sound-symbolism-and-the-importance-of-your-brand-name/",
+   "rules": "F12"
+  },
+  {
+   "n": 61,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Keller et al. 1998, suggestive names and recall",
+   "url": "https://journals.sagepub.com/doi/abs/10.1177/002224299806200105",
+   "rules": "M1 M2"
+  },
+  {
+   "n": 62,
+   "origin": "research pass",
+   "kind": "research paper or listing",
+   "title": "Kohli et al. 2000, meaningful names",
+   "url": "https://consensus.app/papers/details/w:723f2c82-9739-4467-a64f-4a7f00c98e7b/?utm_source=claude_code",
+   "rules": "M1"
+  },
+  {
+   "n": 63,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Creating brand identity: meaningful names over repeated exposure",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0148296304001602",
+   "rules": "M1"
+  },
+  {
+   "n": 64,
+   "origin": "Source 1",
+   "kind": "official or court text",
+   "title": "WIPO, Making a Mark (India guide)",
+   "url": "https://www.wipo.int/documents/d/business/docs-en-guides-customization-making_a_mark_in.pdf#page=21",
+   "rules": "M1 L3"
+  },
+  {
+   "n": 65,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Keller 1993, customer-based brand equity",
+   "url": "https://journals.sagepub.com/doi/abs/10.1177/002224299305700101?journalCode=jmxa&source=post_page---------------------------",
+   "rules": "M2"
+  },
+  {
+   "n": 66,
+   "origin": "Source 2",
+   "kind": "unofficial copy or listing",
+   "title": "Brand Name Suggestiveness in Ads | PDF | Recall (Memory) - Scribd",
+   "url": "https://www.scribd.com/document/38582347/The-Effects-of-Brand-Name-Suggestiveness-on-Advertising-Recall",
+   "rules": "M2"
+  },
+  {
+   "n": 67,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Earlier kit, which dictionary words became names",
+   "url": "legacy/brandkit/results/dictword_logit.csv",
+   "rules": "M3"
+  },
+  {
+   "n": 68,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Characteristics of memory associations and brand equity (1996)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0167811696000213",
+   "rules": "M3"
+  },
+  {
+   "n": 69,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Earlier kit, Y Combinator outcomes",
+   "url": "legacy/brandkit/results/yc_outcomes.csv",
+   "rules": "M4"
+  },
+  {
+   "n": 70,
+   "origin": "research pass",
+   "kind": "official or court text",
+   "title": "Guzman & Stern, NBER w20954, eponymous startups",
+   "url": "https://www.nber.org/papers/w20954",
+   "rules": "M4"
+  },
+  {
+   "n": 71,
+   "origin": "research pass",
+   "kind": "university page, thesis or repository",
+   "title": "Belenzon et al. summary, eponymous small firms",
+   "url": "https://www.fuqua.duke.edu/duke-fuqua-insights/chatterji-eponymy",
+   "rules": "M4"
+  },
+  {
+   "n": 72,
+   "origin": "Source 1",
+   "kind": "official or court text",
+   "title": "USPTO, strong trademarks",
+   "url": "https://www.uspto.gov/trademarks/basics/strong-trademarks",
+   "rules": "M5 L1 L2 L3"
+  },
+  {
+   "n": 73,
+   "origin": "research pass",
+   "kind": "firm, trade or blog page",
+   "title": "TMEP 1207.01(b)(vi), foreign equivalents",
+   "url": "https://www.bitlaw.com/source/tmep/1207-01-b-vi-B.html",
+   "rules": "M5"
+  },
+  {
+   "n": 74,
+   "origin": "own data",
+   "kind": "this project",
+   "title": "Study S12, scoring and meaning screen",
+   "url": "scripts/study/s12_candidates.py",
+   "rules": "M5"
+  },
+  {
+   "n": 75,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Famous Translation Fails: Myths, Facts and Real Lessons",
+   "url": "https://easternwest.net/post/top-translation-fails-from-big-brands-and-how-to-avoid-them-a-strategic-guide-for-global-expansion/",
+   "rules": "M5"
+  },
+  {
+   "n": 76,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Brand Name Fails Abroad That Never Happened - DomainMagpie",
+   "url": "https://domainmagpie.com/resources/brand-name-translation-myths",
+   "rules": "M5"
+  },
+  {
+   "n": 77,
+   "origin": "Source 2",
+   "kind": "encyclopedia",
+   "title": "Brand blunder - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Brand_blunder",
+   "rules": "M5"
+  },
+  {
+   "n": 78,
+   "origin": "Source 2",
+   "kind": "research paper or listing",
+   "title": "Naming as one of the most important elements of brand management",
+   "url": "https://www.researchgate.net/publication/357083058_Naming_as_one_of_the_most_important_elements_of_brand_management",
+   "rules": "M6"
+  },
+  {
+   "n": 79,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Free Domain Appraisal Tool: Instant Domain Value Estimator",
+   "url": "https://instantdomainsearch.com/domain-appraisal",
+   "rules": "M7 D2"
+  },
+  {
+   "n": 80,
+   "origin": "Source 1, Source 2",
+   "kind": "official or court text",
+   "title": "USPTO TMEP 1200, distinctiveness",
+   "url": "https://tmep.uspto.gov/RDMS/TMEP/print?href=TMEP-1200d1e6993.html&version=current",
+   "rules": "L1 L3"
+  },
+  {
+   "n": 81,
+   "origin": "Source 1",
+   "kind": "official or court text",
+   "title": "India, Trade Marks Act 1999",
+   "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_11_60_00004_199947_1517807323972&filename=a1999-47.pdf&type=actfile#page=13",
+   "rules": "L1 L2 L5 L6"
+  },
+  {
+   "n": 82,
+   "origin": "Source 1",
+   "kind": "official or court text",
+   "title": "USPTO v. Booking.com, US Supreme Court 2020",
+   "url": "https://www.law.cornell.edu/supremecourt/text/19-46",
+   "rules": "L1"
+  },
+  {
+   "n": 83,
+   "origin": "Source 2",
+   "kind": "official or court text",
+   "title": "Examination Guide 3-20 - USPTO",
+   "url": "https://www.uspto.gov/sites/default/files/documents/TM-ExamGuide-3-20.pdf",
+   "rules": "L1"
+  },
+  {
+   "n": 84,
+   "origin": "Source 2",
+   "kind": "official or court text",
+   "title": "19-46 Patent And Trademark Office v. Booking.com B. V. (06/30/2020)",
+   "url": "https://www.supremecourt.gov/opinions/19pdf/19-46_8n59.pdf",
+   "rules": "L1"
+  },
+  {
+   "n": 85,
+   "origin": "research pass",
+   "kind": "firm, trade or blog page",
+   "title": "IP India draft Manual of Trade Marks, 2015 copy",
+   "url": "https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/manual_of_trade_marks_201503_en.pdf",
+   "rules": "L2 L4 L6"
+  },
+  {
+   "n": 86,
+   "origin": "Source 1",
+   "kind": "official or court text",
+   "title": "IP India examination record (Source 1: Bombay Food Company refusal)",
+   "url": "https://tmrsearch.ipindia.gov.in/eregister/ShowCorrespondence/ShowCorrespondence.aspx?CRS_NO=WFlaW1xdKC4pLCsqLC51S0k9WFlaW1xd",
+   "rules": "L2"
+  },
+  {
+   "n": 87,
+   "origin": "Source 1",
+   "kind": "official or court text",
+   "title": "USPTO, Basic Facts About Trademarks",
+   "url": "https://www.uspto.gov/sites/default/files/documents/Basic-Facts-Booklet.pdf#page=11",
+   "rules": "L3 L5"
+  },
+  {
+   "n": 88,
+   "origin": "research pass",
+   "kind": "firm, trade or blog page",
+   "title": "Commentary on phonetic similarity in Indian courts (Cadila)",
+   "url": "https://www.mondaq.com/india/trademark/1113710/how-much-do-phonetic-similarities-matter-in-trademark-disputes",
+   "rules": "L5"
+  },
+  {
+   "n": 89,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Sound Advice: Navigating Phonetic Similarity in Indian Trademark Law",
+   "url": "https://www.obhanandassociates.com/blog/sound-advice-navigating-phonetic-similarity-in-indian-trademark-law/",
+   "rules": "L5 L8"
+  },
+  {
+   "n": 90,
+   "origin": "Source 1",
+   "kind": "official or court text",
+   "title": "Elliott v. Google, 9th Cir. 2017",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/15-15809/15-15809-2017-06-14.html",
+   "rules": "L7"
+  },
+  {
+   "n": 91,
+   "origin": "Source 1",
+   "kind": "university page, thesis or repository",
+   "title": "Going Generic, BYU Law Review 50(1)",
+   "url": "https://digitalcommons.law.byu.edu/lawreview/vol50/iss1/8/",
+   "rules": "L7"
+  },
+  {
+   "n": 92,
+   "origin": "Source 1",
+   "kind": "official or court text",
+   "title": "Moke America v. Moke International, 4th Cir. 2025",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/ca4/23-1634/23-1634-2025-01-15.html",
+   "rules": "L7"
+  },
+  {
+   "n": 93,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Genericide and the Trademarks That Won Too Well - Firefish Branding",
+   "url": "https://firefish.com/genericide-trademarks-too-successful/",
+   "rules": "L7"
+  },
+  {
+   "n": 94,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Trademark Genericide in India: When a Brand Becomes Generic",
+   "url": "https://filetrademark.co.in/pages/blog/trademark-genericide-risk-india/",
+   "rules": "L7"
+  },
+  {
+   "n": 95,
+   "origin": "Source 2",
+   "kind": "university page, thesis or repository",
+   "title": "Elliot v. Google, Inc., 860 F.3d 1151 (9th Cir. 2017)",
+   "url": "https://via.library.depaul.edu/cgi/viewcontent.cgi?article=1585&context=jatip",
+   "rules": "L7"
+  },
+  {
+   "n": 96,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Distinctive vs Descriptive Trademarks: India Section 9 Guide - Intepat",
+   "url": "https://www.intepat.com/blog/distinctiveness-vs-descriptiveness-of-trademarks",
+   "rules": "L8"
+  },
+  {
+   "n": 97,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "SkyKick v Sky: UK Supreme Court Confronts Bad Faith in Trade",
+   "url": "https://www.jonesday.com/en/insights/2024/12/skykick-v-sky-uk-supreme-court-confronts-bad-faith-in-trade-mark-applications",
+   "rules": "L9"
+  },
+  {
+   "n": 98,
+   "origin": "Source 2",
+   "kind": "official or court text",
+   "title": "PAN 1/25: Required behaviour, and the impact on examination",
+   "url": "https://www.gov.uk/government/publications/practice-amendment-notice-125/pan-125-required-behaviour-and-the-impact-on-examination-practice-following-the-supreme-courts-judgment-in-skykick-uk-ltd-and-another-v-sky-ltd-a",
+   "rules": "L9"
+  },
+  {
+   "n": 99,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "SkyKick v Sky \u2013 The Supreme Court's ruling on bad faith",
+   "url": "https://www.traverssmith.com/knowledge/knowledge-container/skykick-v-sky-the-supreme-courts-ruling-on-bad-faith",
+   "rules": "L9"
+  },
+  {
+   "n": 100,
+   "origin": "Source 2",
+   "kind": "official or court text",
+   "title": "METROPOLITAN UNIVERSITY PRAGUE - WIPO",
+   "url": "https://www.wipo.int/edocs/mdocs/mdocs/en/wipo_ipl_ge_16/wipo_ipl_ge_16_z1.pdf",
+   "rules": "L10"
+  },
+  {
+   "n": 101,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "New EUIPO Examination Guidelines on the Assessment of Acquired",
+   "url": "https://legalblogs.wolterskluwer.com/trademark-blog/new-euipo-examination-guidelines-on-the-assessment-of-acquired-distinctiveness/",
+   "rules": "L10"
+  },
+  {
+   "n": 102,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Ambiguous Brand Name? How to Stop AI Engines From Confusing",
+   "url": "https://getrefine.ai/blog/ambiguous-brand-name-ai-search-visibility",
+   "rules": "D1"
+  },
+  {
+   "n": 103,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Disambiguation: Fixing Brand Name Collisions in LLMs | Cubitrek",
+   "url": "https://cubitrek.com/blog/disambiguation-engineering-resolving-brand-name-collisions-in-llms",
+   "rules": "D1"
+  },
+  {
+   "n": 104,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Entity Disambiguation in Practice: When Your Brand Shares a Name",
+   "url": "https://www.mlforseo.com/machine-learning-tutorials/entity-analysis/entity-disambiguation-in-practice/",
+   "rules": "D1"
+  },
+  {
+   "n": 105,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "Brandable Domain Names - BrandBucket",
+   "url": "https://www.brandbucket.com/brandable-domain-names",
+   "rules": "D2"
+  },
+  {
+   "n": 106,
+   "origin": "Source 2",
+   "kind": "firm, trade or blog page",
+   "title": "List it as a brandable | DevelopedDomains.com",
+   "url": "https://www.developeddomains.com/brandable-marketplace/",
+   "rules": "D2"
+  },
+  {
+   "n": 107,
+   "origin": "Source 2",
+   "kind": "supplied report",
+   "title": "Source 2: \"What Makes a Word Brandable\" (research report supplied by the project owner)",
+   "url": "research/originals/Source2_What_Makes_a_Word_Brandable.md",
+   "rules": ""
+  },
+  {
+   "n": 108,
+   "origin": "Source 2",
+   "kind": "unofficial copy or listing",
+   "title": "Keller K. L. 2013 - Criteria for Selecting Brand Elements in",
+   "url": "https://www.studocu.vn/vn/document/swinburne-university-of-technology-vietnam/innovative-branding/keller-kevin-lane-2013-criteria-for-choosing-br-strategic-brand-managem/106801335",
+   "rules": ""
+  },
+  {
+   "n": 109,
+   "origin": "Source 1",
+   "kind": "research paper or listing",
+   "title": "Brand names as multimodal constructions",
+   "url": "https://www.degruyterbrill.com/document/doi/10.1515/lingvan-2020-0058/html",
+   "rules": ""
+  }
+ ],
+ "disagree": [
+  [
+   "Short or long names",
+   "Naming practice and Kodak's founder say keep it short",
+   "For invented names, recognition improved with length in one study",
+   "F2"
+  ],
+  [
+   "Dictionary or coined words",
+   "Domain buyers pay most for single dictionary words",
+   "Trademark law and AI search favour coined words",
+   "L3, D1"
+  ],
+  [
+   "Starting stop sounds",
+   "Older studies: better recall",
+   "The pattern reversed when non-English brands were added",
+   "S9, S13"
+  ],
+  [
+   "Unusual spelling",
+   "Helps less familiar names get noticed",
+   "Lowers willingness to support an unfamiliar brand",
+   "F4, F5"
+  ],
+  [
+   "Suggestive names",
+   "Better recall of the matching benefit",
+   "Worse recall of later, different benefits",
+   "M2"
+  ],
+  [
+   "Easy or unusual",
+   "Easy names are liked and trusted more",
+   "This study found brand names use less ordinary letter patterns than words",
+   "F1, B1"
+  ]
+ ],
+ "keller": [
+  [
+   "Memorable",
+   "easily recognised and recalled",
+   "F5 to F10"
+  ],
+  [
+   "Meaningful",
+   "says something about category or benefit",
+   "M1, M2"
+  ],
+  [
+   "Likable",
+   "pleasant, with imagery",
+   "B5, F8, S5"
+  ],
+  [
+   "Transferable",
+   "works for new products and places",
+   "M2, M5"
+  ],
+  [
+   "Adaptable",
+   "can be updated over time; a name is the hardest element to change",
+   "M2"
+  ],
+  [
+   "Protectable",
+   "can be registered and defended",
+   "L1 to L10"
+  ]
+ ]
+}

@@ -1,0 +1,66 @@
+n,origin,title,url,rules
+1,own data,"Study S10, held-out model comparison",outputs/study/s10_names_models.csv,B1
+2,own data,"Study S1, brand and word features by language",outputs/study/s1_features.csv,B2
+3,own data,"Study S9, letter sequences",outputs/study/s9_ngram_top.csv,B3
+4,own data,"Study S9, word categories",outputs/study/s9_word_categories.csv,B4
+5,own data,"Study S8, preference proxies",outputs/study/s8_effects.csv,B5
+6,own data,"Study S7, US renewal",outputs/study/s7_by_kind.csv,B6 B7
+7,own data,"Study S6, crowding",outputs/study/s6_crowding.csv,B7
+8,research pass,"Beebe & Fromer, running out of trademarks",https://law.nyu.edu/news/ideas/Barton-Beebe-Jeanne-Fromer-running-out-of-trademarks,B7 L4
+9,research pass,"Lowrey & Shrum 2007, phonetic symbolism and brand preference",https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20Shrum%202007%20JCR%20Phonetic.pdf?id=101104,S1
+10,research pass,"Shrum et al. 2012, replication with bilinguals",https://consensus.app/papers/details/w:5df68826-9763-4cfd-9353-99ec8517da7e/?utm_source=claude_code,S1
+11,Source 1,"Yorkston & Menon 2004, A Sound Idea",https://academic.oup.com/jcr/article-abstract/31/1/43/1812051,S1
+12,research pass,"Doyle et al. 2011, letter shape as a rival explanation",https://consensus.app/papers/details/w:ba1427e6-b89c-4faf-9d6f-482891c371b8/?utm_source=claude_code,S1
+13,Source 1,"Source 1: ""Rules of Brand"" (research report supplied by the project owner)",research/originals/Source1_Rules_of_Brand.md,S1 S10 F9 M2 L1 L7
+14,research pass,"Pathak et al. 2020, voiced and voiceless consonants",https://consensus.app/papers/details/w:8537f123-dd9d-4ef9-9ef2-039aaeef1f05/?utm_source=claude_code,S2
+15,research pass,Oxford review summarising Klink 2000,https://ora.ox.ac.uk/objects/uuid:39ccf1b1-1b79-497f-944c-a7e3f815ecbc/files/rpn89d721s,S3
+16,research pass,"Cwiek et al. 2021, round and spiky across 25 languages",https://consensus.app/papers/details/w:16b79b5c-349d-41d9-8f79-905551b2a929/?utm_source=claude_code,S4
+17,research pass,Letter curvature as the dominant cue for literate readers,https://consensus.app/papers/details/w:6af7e1cc-e88a-4b49-a92f-1d0d975c1ed9/?utm_source=claude_code,S4
+18,research pass,"Argo et al. 2010, repeated sounds spoken aloud",https://consensus.app/papers/details/w:2d572807-7769-46c1-aaf8-691eebe9d9a7/?utm_source=claude_code,S5
+19,research pass,Reduplication and expectations,https://consensus.app/papers/details/w:db9861d4-61b9-499b-bcfb-01cf5dc36867/?utm_source=claude_code,S5
+20,research pass,"Pogacar et al. 2021, feminine-form names",https://consensus.app/papers/details/w:81343b86-553e-4555-89c3-6c2e4a71bfca/?utm_source=claude_code,S6
+21,research pass,"Maschmann et al. 2024, consonant onsets",https://consensus.app/papers/details/w:fddddcd5-c021-4b1d-af00-6d085802ab91/?utm_source=claude_code,S7
+22,research pass,"Nasal codas and brand warmth, J. Product & Brand Management",https://www.emerald.com/jpbm/article-abstract/doi/10.1108/JPBM-12-2024-5637/1361512/Nasal-codas-reduce-brand-warmth-and-preference-a?redirectedFrom=fulltext,S8
+23,research pass,"Lowrey, Shrum & Dubitsky 2003, 480 brands (copy of the paper)",https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20et%20al%202003%20JA%20Phonetic.pdf?id=101109,S9 F5 F6 F9
+24,Source 1,Relation between brand-name linguistics and memory (journal page of the 2003 study),https://www.tandfonline.com/doi/abs/10.1080/00913367.2003.10639137,S9 F5 F6 F9
+25,research pass,Re-analysis of the initial-K claim,https://consensus.app/papers/details/w:89e1f330-914e-4bde-9d76-277c9f0dedc9/?utm_source=claude_code,S9
+26,Source 1,"Phonesthemes give non-words meaning, J. Consumer Psychology",https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1396,S10
+27,research pass,"Loeffler et al. 2024, pronounceability, 1,183 people",https://consensus.app/papers/details/w:2f4ceac5-f80e-46d1-bc8a-ef0b9b90529b/?utm_source=claude_code,F1
+28,research pass,"Silva et al. 2017, eBay usernames and trust",https://consensus.app/papers/details/w:5b9d5107-658c-4bd9-9e1f-9585ed9ba27c/?utm_source=claude_code,F1 F2
+29,Source 1,"Meaning or sound? Fluency, recall and willingness to buy",https://www.tandfonline.com/doi/abs/10.1080/10496491.2014.946203,F1
+30,research pass,"Bahnik & Vranka 2017, failed generalisation of fluency and risk",https://www.psychologicalscience.org/journals/psychological-science/0956797616685770/,F1
+31,research pass,"Mahmood et al. 2026, name length, 7,775 brands",https://consensus.app/papers/details/w:fced7bfb-2f0a-4904-83ee-31490e270c74/?utm_source=claude_code,F2
+32,research pass,"Zee et al. 2026, policy brief on name length",https://smit.research.vub.be/en/policy-brief-94-rightsizing-brand-names-the-effects-of-brand-name-length-on-brand-name-attitude-and,F2
+33,Source 1,"Intel Inside: linguistic properties of slogans (slogans, not names)",https://academic.oup.com/jcr/article-abstract/50/5/865/7162691,F3 F8
+34,research pass,Word frequency helps or harms memory by task,https://consensus.app/papers/details/w:011d58ef-8fe2-40f0-969e-8098ba570597/?utm_source=claude_code,F3
+35,research pass,No frequency effect with tightly controlled words,https://consensus.app/papers/details/w:9ed4a6b5-75dc-46b1-a73f-efcd75cb1a0f/?utm_source=claude_code,F3
+36,Source 1,"Costello et al., ""Choozing"" the best spelling",https://journals.sagepub.com/doi/10.1177/00222429231162367,F4
+37,research pass,"Smith et al. 2025, minor misspellings",https://consensus.app/papers/details/w:186513ec-88e9-46ea-be86-b043c199df27/?utm_source=claude_code,F4 F5
+38,research pass,"Malmberg et al. 2002, rare letters and recognition",https://consensus.app/papers/details/w:1fedcb3b-2ff4-432e-b600-9a83d90fb192/?utm_source=claude_code,F7
+39,research pass,"Justi et al. 2017, fewer word neighbours",https://consensus.app/papers/details/w:74320c3e-a423-41ca-9194-8a3ada2d5cf7/?utm_source=claude_code,F7
+40,research pass,"Coane et al. 2015, non-word and word brands in recall",https://consensus.app/papers/details/w:f4827c69-39c8-48fe-8ea4-ef1665f2abe4/?utm_source=claude_code,F7
+41,research pass,"Robertson 1987, imagery and brand memory",https://zendy.io/title/10.1002/mar.4220040103,F8
+42,Source 1,"Keller et al. 1998, suggestive names and recall",https://journals.sagepub.com/doi/abs/10.1177/002224299806200105,M1 M2
+43,research pass,"Kohli et al. 2000, meaningful names",https://consensus.app/papers/details/w:723f2c82-9739-4467-a64f-4a7f00c98e7b/?utm_source=claude_code,M1
+44,Source 1,Creating brand identity: meaningful names over repeated exposure,https://www.sciencedirect.com/science/article/pii/S0148296304001602,M1
+45,Source 1,"WIPO, Making a Mark (India guide)",https://www.wipo.int/documents/d/business/docs-en-guides-customization-making_a_mark_in.pdf#page=21,M1 L3
+46,Source 1,"Keller 1993, customer-based brand equity",https://journals.sagepub.com/doi/abs/10.1177/002224299305700101?journalCode=jmxa&source=post_page---------------------------,M2
+47,own data,"Earlier kit, which dictionary words became names",legacy/brandkit/results/dictword_logit.csv,M3
+48,Source 1,Characteristics of memory associations and brand equity (1996),https://www.sciencedirect.com/science/article/pii/S0167811696000213,M3
+49,own data,"Earlier kit, Y Combinator outcomes",legacy/brandkit/results/yc_outcomes.csv,M4
+50,research pass,"Guzman & Stern, NBER w20954, eponymous startups",https://www.nber.org/papers/w20954,M4
+51,research pass,"Belenzon et al. summary, eponymous small firms",https://www.fuqua.duke.edu/duke-fuqua-insights/chatterji-eponymy,M4
+52,Source 1,"USPTO, strong trademarks",https://www.uspto.gov/trademarks/basics/strong-trademarks,M5 L1 L2 L3
+53,research pass,"TMEP 1207.01(b)(vi), foreign equivalents",https://www.bitlaw.com/source/tmep/1207-01-b-vi-B.html,M5
+54,own data,"Study S12, scoring and meaning screen",scripts/study/s12_candidates.py,M5
+55,Source 1,"USPTO TMEP 1200, distinctiveness",https://tmep.uspto.gov/RDMS/TMEP/print?href=TMEP-1200d1e6993.html&version=current,L1 L3
+56,Source 1,"India, Trade Marks Act 1999",https://upload.indiacode.nic.in/showfile?actid=AC_CEN_11_60_00004_199947_1517807323972&filename=a1999-47.pdf&type=actfile#page=13,L1 L2 L5 L6
+57,Source 1,"USPTO v. Booking.com, US Supreme Court 2020",https://www.law.cornell.edu/supremecourt/text/19-46,L1
+58,research pass,"IP India draft Manual of Trade Marks, 2015 copy",https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/manual_of_trade_marks_201503_en.pdf,L2 L4 L6
+59,Source 1,IP India examination record (Source 1: Bombay Food Company refusal),https://tmrsearch.ipindia.gov.in/eregister/ShowCorrespondence/ShowCorrespondence.aspx?CRS_NO=WFlaW1xdKC4pLCsqLC51S0k9WFlaW1xd,L2
+60,Source 1,"USPTO, Basic Facts About Trademarks",https://www.uspto.gov/sites/default/files/documents/Basic-Facts-Booklet.pdf#page=11,L3 L5
+61,research pass,Commentary on phonetic similarity in Indian courts (Cadila),https://www.mondaq.com/india/trademark/1113710/how-much-do-phonetic-similarities-matter-in-trademark-disputes,L5
+62,Source 1,"Elliott v. Google, 9th Cir. 2017",https://law.justia.com/cases/federal/appellate-courts/ca9/15-15809/15-15809-2017-06-14.html,L7
+63,Source 1,"Going Generic, BYU Law Review 50(1)",https://digitalcommons.law.byu.edu/lawreview/vol50/iss1/8/,L7
+64,Source 1,"Moke America v. Moke International, 4th Cir. 2025",https://law.justia.com/cases/federal/appellate-courts/ca4/23-1634/23-1634-2025-01-15.html,L7
+65,Source 1,Brand names as multimodal constructions,https://www.degruyterbrill.com/document/doi/10.1515/lingvan-2020-0058/html,

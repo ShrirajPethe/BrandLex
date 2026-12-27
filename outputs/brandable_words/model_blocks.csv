@@ -1,0 +1,8 @@
+feature_block,roc_auc
+"frequency+length (matched, should be ~0.5)",0.514
+spelling,0.534
+sound,0.532
+meaning,0.645
+part of speech,0.556
+word origin,0.561
+everything,0.668

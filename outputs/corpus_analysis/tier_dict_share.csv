@@ -1,0 +1,5 @@
+tier,n,pct_dictionary,mean_len,mean_sources
+A_brand_list,25228,12.0,6.87,3.19
+B_trademark_or_product,1232603,1.5,7.67,1.23
+C_domain_only,594878,0.3,10.32,1.03
+D_legal_only,595920,0.8,8.11,1.0

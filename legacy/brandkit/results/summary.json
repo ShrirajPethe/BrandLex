@@ -1,0 +1,31 @@
+{
+ "n_lexicon_all": 57907,
+ "n_lexicon_analysis": 22051,
+ "n_brand_rows": 16350,
+ "n_brand_unique_tokens": 10964,
+ "n_brand_wordlike_unique": 10148,
+ "n_control_strings": 9227,
+ "n_control_joins": 2841,
+ "brand_type_counts_unique": {
+  "coined": 4658,
+  "compound": 2841,
+  "dictionary": 2248,
+  "person_name": 401
+ },
+ "sources_rows": {
+  "yc": 6417,
+  "us_listed": 5453,
+  "simple_icons": 3477,
+  "sp500": 503,
+  "fortune500": 500
+ },
+ "model_a_auc": 0.7682907902010593,
+ "model_a_auc_char": 0.8686650826444557,
+ "model_b_auc": 0.7247569342375182,
+ "model_b_n": 10002,
+ "model_b_pos": 1221,
+ "dict_brand_base_rate_pct": 8.707088113917736,
+ "yc_n_2005_2019": 2035,
+ "yc_inactive_pct": 32.285012285012286,
+ "g2p_share_brands": 0.6849625541978716
+}

@@ -1,0 +1,23 @@
+source,column,rows,pct_missing
+curated names (tier A),country,25228,20.386078959885843
+curated names (tier A),pos,25228,87.95782463928968
+curated names (tier A),zipf,25228,87.95782463928968
+curated names (tier A),concreteness,25228,90.51847153955921
+curated names (tier A),deep_family,25228,89.38084667829396
+US word marks,filing_dt,9724303,0.4634059633888413
+US word marks,registration_dt,9724303,43.77521967384192
+US word marks,owner,9724303,0.016587307080003576
+US word marks,owner_country,9724303,1.653414131583518
+Canada word marks,app_date,1190030,0.4598203406636807
+Canada word marks,reg_date,1190030,40.63317731485761
+Canada word marks,owner,1190030,0.0015965984050822246
+Canada word marks,owner_country,1190030,0.09999747905514987
+word ratings,valence,57907,77.27390470927521
+word ratings,concreteness,57907,52.93142452553232
+word ratings,aoa,57907,53.89676550330703
+word ratings,iconicity,57907,76.1013348990623
+word ratings,pos,57907,0.0
+candidate pool,valence,19857,62.04361182454549
+candidate pool,concreteness,19857,43.848516895805005
+candidate pool,zipf,19857,0.0
+candidate pool,phones,19857,0.0

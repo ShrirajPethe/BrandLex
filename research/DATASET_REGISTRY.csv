@@ -1,0 +1,26 @@
+dataset,url,use,status,access_or_license_note
+CMUdict,https://github.com/cmusphinx/cmudict,phonemes/stress,legacy used,check license
+WordNet,https://wordnet.princeton.edu/,meaning/POS,legacy used,check attribution
+wordfreq,https://github.com/rspeer/wordfreq,frequency,legacy used,check data licenses
+Warriner VAD,https://github.com/JULIELab/XANEW,valence/arousal,legacy used,check original norms licensing
+Brysbaert norms,https://github.com/bodowinter/iconicity_ratings,concreteness/iconicity etc,legacy used,check individual sources
+YC OSS,https://github.com/yc-oss/api,startup names and cohorts,legacy used; GitHub repo verified,check terms and provenance
+Simple Icons,https://github.com/simple-icons/simple-icons,brand names,legacy used,check license; not logo use
+S&P/Fortune/US listings,https://github.com/datasets/s-and-p-500-companies,corporate names,legacy used,legacy fetch_data.py contains exact sources
+Brand Pitt,https://aclanthology.org/L12-1395/,annotated name types,planned,verify corpus availability/license
+IPhOD,https://www.iphod.com/download/,pseudowords/phonotactics,planned,review commercial reuse constraints
+SUBTLEX,https://github.com/words/subtlex-word-frequencies,frequency,planned,verify source terms
+English Sublexical Toolkit,https://doi.org/10.3758/s13428-024-02395-3,sound spelling consistency,planned,verify implementation/license
+Wiktionary,https://dumps.wikimedia.org/,multilingual roots,planned,attribution/share-alike review
+Wikidata,https://www.wikidata.org/wiki/Wikidata:Database_download,company names/category,planned,use structured dump/query limits
+USPTO Trademark Case Files,https://www.uspto.gov/ip-policy/economic-research/research-datasets/trademark-case-files-dataset,marks/status/classes/2f flags,planned,bulk data; verify schema/version
+Open Food Facts,https://world.openfoodfacts.org/data,consumer brand coverage,planned,database license
+Tranco,https://tranco-list.eu/,web popularity proxy,planned,not sales; check terms
+NameBio,https://api.namebio.com/docs/,reported sales,planned,authorized API only; sales-only bias
+Atom,https://www.atom.com/,curated marketplace names,planned,permission/authorized access; asks not sales
+BrandBucket,https://www.brandbucket.com/,curated names,planned,permission/authorized access
+ICANN CZDS,https://czds.icann.org/,zone data,planned,approval; absence != availability
+IANA RDAP bootstrap,https://data.iana.org/rdap/dns.json,registry selection,script supplied; not live tested,respect rate limits
+WIPO Brand Database,https://branddb.wipo.int/,trademark lookup,manual only,no unauthorized automated querying
+IP India,https://ipindia.gov.in/,India trademark lookup,manual only,respect access rules
+Human preference data,local study,recall/liking/radio test,planned,consent and privacy

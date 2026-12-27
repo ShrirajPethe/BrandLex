@@ -1,0 +1,10 @@
+step,remaining
+eligible unique dictionary words (analysis),9326
+"4-7 letters, 1-3 syllables",4486
+word frequency Zipf 2.8-4.6,3189
+noun or verb,2084
+not a derived/inflected form,1441
+valence not negative (>=5.0 where known),827
+nearest-brand similarity <= 80,687
+semantic categories brands favour (object/animal/plant/motion/creation/time/cognition/...),260
+"diversified shortlist (letter/category/ending caps, no near-variants)",175

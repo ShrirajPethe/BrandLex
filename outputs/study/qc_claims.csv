@@ -1,0 +1,51 @@
+section,claim,found,holds
+S1,"29 pairs analysed, 17 with a frequency list","29, 17",yes
+S1,"typicality lower in brands in every pair, all q<0.05","max d -0.67, max q 8.7e-11",yes
+S1,261 tests,261,yes
+S1,"median AUC 0.75 letters, 0.84 rule (frequency pairs)","0.748, 0.841",yes
+S1,"more English-like in 11 of 12 pairs, Norway the exception",11 of 12; exception ['NO-nb'],yes
+S1,romanised-pair letter AUC 0.76-0.98,letters 0.76-0.98; rule 0.82-0.99,yes
+S2,dictionary names span 1.7-2.8x the classes at every length,1.66-2.79,yes
+S2,within 0.641 vs other 0.624,0.641 vs 0.624,yes
+S3,name features add about 1-2% of variance,"0.016, 0.009",yes
+S3,measure agreement 0.31,0.309,yes
+S3,"concrete words and Wikipedia attention rho 0.29, n=380","0.288, n=380",yes
+S4,classical-language matches mostly under 4%,100% of cells under 4,yes
+S4,no accent difference (intervals include zero),5 of 5,yes
+S6,"161,190 marks, 44% renewed","161190, 0.443",yes
+S6,raw 50% dictionary vs 47% invented,0.496 vs 0.469,yes
+S6,never filed before: 46% vs 45%,0.457 vs 0.449,yes
+S6,AUC 0.56 to 0.59; name adds under 0.03,0.559 to 0.585,yes
+S7,"860,824 marks, 31% renewed","860824, 0.310",yes
+S7,13 of 13 clear effects point the same way,13 of 13,yes
+S7,five times more marks than Canada,5.3x,yes
+S7,never filed: dictionary and invented equal; AUC about 0.57,0.313 vs 0.311; 0.573,yes
+S8,"13,159 words, 36,050 US marks, agreement 0.80","13159, 36050, 0.803",yes
+S8,pleasant words: renewal not significant,3.2% (q=0.08),yes
+S8,pleasant words chosen more (US): about +52% per SD,52.5,yes
+S8,pleasant words chosen more (Canada): about +32% per SD,32.2,yes
+S9,three letters separate best,best 3 letters,yes
+S9,the two trademark registers are the closest pair,0.86 vs max 0.86,yes
+S10,"25,228 names; letters 0.78 beat every 9-measure model",0.779 vs best 0.741,yes
+S10,"calibration: overconfident at both ends (low end predicts too low, high end too high)",low observed-predicted +0.042; high -0.048,yes
+S10,no clusters: silhouette about 0.2,0.19-0.22,yes
+S10,"renewal: about 0.51 without the name, 0.57-0.58 with it",year + owner country: 0.512-0.515; year + owner country + name: 0.565-0.580,yes
+S11,brand spelling: no natural groups in any of 35 pairs,35 of 35,yes
+S11,33 pairs have too few brands,33,yes
+S11,between-country V at most 0.23,0.228,yes
+S11,same words: cluster follows accent V about 0.33,0.329,yes
+S12,"19,857 candidates, 24,468 brands, 23,397 words","19857, 24468, 23397",yes
+S12,old and new agree weakly (about 0.2),0.21,yes
+S12,"0 of old top 30, 2 of top 100, 156 of 1,000","[0, 2, 156]",yes
+S12,"24 stable, 176 Pareto, spread 0.10","24, 176, 0.099",yes
+S12,"excluded: 760 listed brands only; 2,880 flagged for review","760, 2880",yes
+S12,"7,278 with no identical filing or listed name",7278,yes
+S12,rude-word lists cover seven languages,de en es fr hi it pt,yes
+S13,AUC 0.78; 0.84 without listed words; shuffled 0.50,"0.778, 0.773, 0.840, 0.502",yes
+S13,"US, AU, CA, NL lists hard to tell apart (0.50-0.63)",0.50-0.63,yes
+S13,DE vs IT 0.82,0.821,yes
+S13,"country samples 160 to 1,200 names a side",160-1200,yes
+S13,foreign filers jump to 84% invented; US drifts slowly,"outside 2015 0.50, 2020 0.84; US range 0.25-0.31",yes
+S14,spread 0.5: 15 raters detect 60% with 80%+; 10 detect 65%; 5 give about 1/3 at 60%; 40 miss 55%,"0.83, 0.94, 0.33, 0.64",yes
+S14,spread 1.0: 15 raters detect 60% with 80%+; 10 detect 65%; 5 give about 1/3 at 60%; 40 miss 55%,"0.83, 0.96, 0.35, 0.51",yes
+S14,false-alarm rate of the test near 5%,0.039-0.057,yes

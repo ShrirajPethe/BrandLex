@@ -1,0 +1,934 @@
+﻿country,source,name,rank_in_source,evidence
+India,wikipedia_brand,Tata Motors,1,70 wiki editions; Indian multinational commercial vehicle manufacturer
+India,wikipedia_brand,Air India,2,64 wiki editions; flag-carrier airline of India
+India,wikipedia_brand,Tata Group,3,49 wiki editions; Indian multinational conglomerate
+India,wikipedia_brand,Indian Railways,4,48 wiki editions; state-owned enterprise operating India's national railway system
+India,wikipedia_brand,IndiGo,5,48 wiki editions; Indian airline company
+India,wikipedia_brand,Infosys,6,44 wiki editions; Indian multinational technology company
+India,wikipedia_brand,State Bank of India,7,43 wiki editions; Indian public sector bank and financial services organization
+India,wikipedia_brand,Reliance Industries,8,42 wiki editions; Indian company
+India,wikipedia_brand,T-Series,9,42 wiki editions; Indian music record label and film production company
+India,wikipedia_brand,Mahindra & Mahindra,10,41 wiki editions; Indian multinational automobile manufacturer
+India,wikipedia_brand,Go First,11,37 wiki editions; Indian low-cost airline
+India,wikipedia_brand,Bajaj Auto,12,35 wiki editions; Indian two-wheeler and three-wheeler manufacturing company
+India,wikipedia_brand,Flipkart,13,35 wiki editions; Indian electronic commerce company
+India,wikipedia_brand,Hindustan Aeronautics Limited,14,35 wiki editions; Indian public sector aerospace manufacturer
+India,wikipedia_brand,SpiceJet,15,35 wiki editions; Indian low-cost airline
+India,wikipedia_brand,ICICI Bank,16,34 wiki editions; Indian multinational Bank
+India,wikipedia_brand,Maruti Suzuki,17,34 wiki editions; Japanese-Indian automobile manufacturer
+India,wikipedia_brand,Tata Steel,18,33 wiki editions; Indian multinational steel-making company
+India,wikipedia_brand,Tata Consultancy Services,19,32 wiki editions; Information technology consulting company
+India,wikipedia_brand,HDFC Bank,20,30 wiki editions; Indian private sector bank
+India,wikipedia_brand,Jio,21,28 wiki editions; telecommunications network in India
+India,wikipedia_brand,Bharti Airtel,22,27 wiki editions; Indian multinational telecommunications company
+India,wikipedia_brand,Hero MotoCorp,23,27 wiki editions; Indian motorcycle and scooter manufacturer
+India,wikipedia_brand,Serum Institute of India,24,"27 wiki editions; Indian biotechnological company, vaccine manufacturer"
+India,wikipedia_brand,Ashok Leyland,25,26 wiki editions; company
+India,wikipedia_brand,Bank of Baroda,26,26 wiki editions; Indian public sector multinational banking company
+India,wikipedia_brand,Oil and Natural Gas Corporation,27,26 wiki editions; Indian state-owned oil and gas company
+India,wikipedia_brand,Wipro,28,"26 wiki editions; Indian information technology services corporation headquartered in Bengaluru, India"
+India,wikipedia_brand,Cipla,29,25 wiki editions; Indian multi-national pharmaceutical and biotechnology company
+India,wikipedia_brand,TVS Motor Company,30,"25 wiki editions; 2- and 3-wheeler manufacturer from Chennai, India"
+India,wikipedia_brand,Punjab National Bank,31,24 wiki editions; Indian multinational bank
+India,wikipedia_brand,Adani Group,32,23 wiki editions; Indian conglomerate
+India,wikipedia_brand,Axis Bank,33,23 wiki editions; Indian private sector bank
+India,wikipedia_brand,Hindustan Motors,34,23 wiki editions; company
+India,wikipedia_brand,Bank of India,35,22 wiki editions; Public sector bank in India
+India,wikipedia_brand,Canara Bank,36,22 wiki editions; Indian public sector bank
+India,wikipedia_brand,Indian Oil Corporation,37,22 wiki editions; oil company based in India
+India,wikipedia_brand,Sun Pharma,38,22 wiki editions; Indian multinational pharmaceutical company
+India,wikipedia_brand,Zoho Corporation,39,22 wiki editions; Indian software development company
+India,wikipedia_brand,Steel Authority of India Limited,40,21 wiki editions; company
+India,wikipedia_brand,Aditya Birla Group,41,20 wiki editions; Indian multinational conglomerate company
+India,wikipedia_brand,Amul,42,20 wiki editions; Indian cooperative dairy company
+India,wikipedia_brand,Bharat Heavy Electricals Limited,43,20 wiki editions; company
+India,wikipedia_brand,Bharat Petroleum,44,20 wiki editions; Indian oil and gas company
+India,wikipedia_brand,Dr. Reddy's Laboratories,45,20 wiki editions; Indian integrated pharmaceutical company
+India,wikipedia_brand,Larsen & Toubro,46,20 wiki editions; Indian multinational conglomerate company
+India,wikipedia_brand,Life Insurance Corporation,47,20 wiki editions; Indian state-owned insurance group and investment company
+India,wikipedia_brand,Zomato,48,20 wiki editions; Indian food delivery service
+India,wikipedia_brand,Indian Bank,49,19 wiki editions; Indian state-owned financial services company
+India,wikipedia_brand,Micromax Informatics,50,19 wiki editions; Indian multinational electronics company
+India,uspto_mark,KAPCO,1,"2 live regs, 14 classes; owner Adikam, Srinivas"
+India,uspto_mark,KNIGHT RIDERS,2,"2 live regs, 11 classes; owner Knight Riders Sports Private Limited"
+India,uspto_mark,BOLDWORKS,3,"2 live regs, 11 classes; owner Nextplay Retail LLP"
+India,uspto_mark,DYNAMATIC,4,"2 live regs, 10 classes; owner Dynamatic Technologies Limited"
+India,uspto_mark,KKR,5,"2 live regs, 10 classes; owner Knight Riders Sports Private Limited"
+India,uspto_mark,POPVAX,6,"2 live regs, 10 classes; owner POPVAX PRIVATE LIMITED"
+India,uspto_mark,RNA FOUNDRY,7,"2 live regs, 10 classes; owner POPVAX PRIVATE LIMITED"
+India,uspto_mark,RAHUL MISHRA,8,"2 live regs, 9 classes; owner RAHUL MISHRA"
+India,uspto_mark,LAKR,9,"2 live regs, 9 classes; owner Knight Riders Sports Private Limited"
+India,uspto_mark,ELLEMENTRY,10,"2 live regs, 8 classes; owner Dileep Essentials Pvt. Ltd."
+India,uspto_mark,LOS ANGELES KNIGHT RIDERS,11,"2 live regs, 8 classes; owner Knight Riders Sports Private Limited"
+India,uspto_mark,EMBRACING THE WORLD,12,"2 live regs, 7 classes; owner MATA AMRITANANDAMAYI MATH"
+India,uspto_mark,AASTHA,13,"2 live regs, 7 classes; owner Vedic Broadcasting Limited"
+India,uspto_mark,HYGRO,14,"2 live regs, 7 classes; owner Welspun Global Brands Limited"
+India,uspto_mark,MINDGATE,15,"2 live regs, 7 classes; owner MINDGATE SOLUTIONS PRIVATE LIMITED"
+India,uspto_mark,TATA,16,"6 live regs, 6 classes; owner TATA SONS PRIVATE LIMITED"
+India,uspto_mark,WIPRO,17,"4 live regs, 6 classes; owner Wipro Limited"
+India,uspto_mark,MIGHTY LITTLE BHEEM,18,"4 live regs, 6 classes; owner Green Gold Animation Private Limited"
+India,uspto_mark,AMMA.ORG,19,"2 live regs, 6 classes; owner MATA AMRITANANDAMAYI MATH"
+India,uspto_mark,SULEKHA.COM,20,"2 live regs, 6 classes; owner SULEKHA.COM NEW MEDIA PRIVATE LIMITED"
+India,uspto_mark,BIBHU MOHAPATRA,21,"2 live regs, 6 classes; owner Bibhudutta Mohapatra"
+India,uspto_mark,EDGEVERVE,22,"2 live regs, 6 classes; owner EdgeVerve Systems Limited"
+India,uspto_mark,ROYAL ENFIELD HIMALAYAN,23,"2 live regs, 6 classes; owner Eicher Motors Limited"
+India,uspto_mark,BRIDGITAL,24,"2 live regs, 6 classes; owner Tata Sons Private Limited"
+India,uspto_mark,BRIDGITAL NATION,25,"2 live regs, 6 classes; owner Tata Sons Private Limited"
+India,uspto_mark,COFORGE,26,"2 live regs, 6 classes; owner COFORGE LIMITED"
+India,uspto_mark,RELEVEL,27,"2 live regs, 6 classes; owner Sorting Hat Technologies Private Limited"
+India,uspto_mark,UNACADEMY,28,"2 live regs, 6 classes; owner Sorting Hat Technologies Pvt. Ltd."
+India,uspto_mark,HUMAN ROBOT POSSIBILITIES,29,"2 live regs, 6 classes; owner ADDVERB TECHNOLOGIES LIMITED"
+India,uspto_mark,PVX,30,"1 live regs, 6 classes; owner POPVAX PRIVATE LIMITED"
+India,uspto_mark,CYIENT,31,"4 live regs, 5 classes; owner Cyient Limited"
+India,uspto_mark,PAYTM,32,"4 live regs, 5 classes; owner One 97 Communications Limited"
+India,uspto_mark,SERY,33,"4 live regs, 5 classes; owner Sery Cosmetics LLP"
+India,uspto_mark,AMMA,34,"2 live regs, 5 classes; owner MATA AMRITANANDAMAYI  MATH"
+India,uspto_mark,ISHARYA,35,"2 live regs, 5 classes; owner RELIABLE FASHIONS INDIA PRIVATE LIMITED"
+India,uspto_mark,FINACLE,36,"2 live regs, 5 classes; owner Infosys Limited"
+India,uspto_mark,FREEDOM GURU,37,"2 live regs, 5 classes; owner Kenneth, Praveen"
+India,uspto_mark,GRAPHY,38,"2 live regs, 5 classes; owner Sorting Hat Technologies Private Limited"
+India,uspto_mark,PLEXIGO,39,"2 live regs, 5 classes; owner PLEXIGO ENTERTAINMENT PRIVATE LIMITED"
+India,uspto_mark,HASHCART,40,"2 live regs, 5 classes; owner Hashcart India"
+India,uspto_mark,SAINT LUCIA KINGS,41,"2 live regs, 5 classes; owner K.P.H. Dream Cricket Private Limited"
+India,uspto_mark,HALF THE GRID,42,"2 live regs, 5 classes; owner Abhishek Pallod"
+India,uspto_mark,BUILDING ON BELIEF,43,"2 live regs, 5 classes; owner TATA CONSULTANCY SERVICES LIMITED"
+India,uspto_mark,WINZOMANIA,44,"2 live regs, 5 classes; owner WINZO GAMES PRIVATE LIMITED"
+India,uspto_mark,WINZO,45,"2 live regs, 5 classes; owner WINZO GAMES PRIVATE LIMITED"
+India,uspto_mark,RESTROWORKS,46,"2 live regs, 5 classes; owner Ashish Tulsian"
+India,uspto_mark,ZIVPLAY,47,"2 live regs, 5 classes; owner Nextplay Retail LLP"
+India,uspto_mark,COME FALL IN LOVE,48,"2 live regs, 5 classes; owner Yash Raj Films Pvt. Ltd."
+India,uspto_mark,PLAY MORE. WIN MORE,49,"2 live regs, 5 classes; owner WINZO GAMES PRIVATE LIMITED"
+India,uspto_mark,90 DAYS TO RNA,50,"2 live regs, 5 classes; owner POPVAX PRIVATE LIMITED"
+India,uspto_mark,AXGC DIALOGUES,51,"2 live regs, 5 classes; owner POPVAX PRIVATE LIMITED"
+India,uspto_mark,MINIBRX,52,"2 live regs, 5 classes; owner OMNIBRX BIOTECHNOLOGIES PRIVATE LIMITED"
+India,uspto_mark,OMNIBRX,53,"2 live regs, 5 classes; owner OMNIBRX BIOTECHNOLOGIES PRIVATE LIMITED"
+India,uspto_mark,CELLBRX,54,"2 live regs, 5 classes; owner OMNIBRX BIOTECHNOLOGIES PRIVATE LIMITED"
+India,uspto_mark,TECHBUD.AI,55,"2 live regs, 5 classes; owner IGT SOLUTIONS PRIVATE LIMITED"
+India,uspto_mark,GABIT,56,"2 live regs, 5 classes; owner BetterLife Horizons Private Limited"
+India,uspto_mark,PUNJAB KINGS,57,"2 live regs, 5 classes; owner K.P.H. Dream Cricket Private Limited"
+India,uspto_mark,ENZENEX,58,"2 live regs, 5 classes; owner ENZENE BIOSCIENCES LIMITED"
+India,uspto_mark,QCT,59,"2 live regs, 5 classes; owner QURE.AI TECHNOLOGIES PRIVATE LIMITED"
+India,uspto_mark,RED CHILLIES ENTERTAINMENT,60,"2 live regs, 5 classes; owner Red Chillies Entertainments Pvt. Ltd"
+India,uspto_mark,NEXLEV,61,"2 live regs, 5 classes; owner CAMBIUM RETAIL PRIVATE LIMITED"
+India,uspto_mark,AQSORB,62,"2 live regs, 5 classes; owner EF POLYMER PRIVATE LIMITED"
+India,uspto_mark,PRIVACY LICENSE,63,"2 live regs, 5 classes; owner Nabanita De"
+India,uspto_mark,QMSK,64,"2 live regs, 5 classes; owner QURE.AI TECHNOLOGIES PRIVATE LIMITED"
+India,uspto_mark,STORITE,65,"2 live regs, 5 classes; owner Saitech IT Private Limited"
+India,uspto_mark,MAHAVASTU,66,"1 live regs, 5 classes; owner Bansal, Khushdeep"
+India,uspto_mark,FINTERNET,67,"1 live regs, 5 classes; owner Foundation for Interoperability in Digital Economy (FIDE)"
+India,uspto_mark,MADVERSE,68,"1 live regs, 5 classes; owner Nesho Entertainment Private Limited"
+India,uspto_mark,OYO,69,"6 live regs, 4 classes; owner ORAVEL STAYS LIMITED"
+India,uspto_mark,MASTEK,70,"4 live regs, 4 classes; owner Mastek Limited"
+India,uspto_mark,INFOSYS,71,"2 live regs, 4 classes; owner INFOSYS LIMITED"
+India,uspto_mark,FABINDIA,72,"2 live regs, 4 classes; owner FABINDIA OVERSEAS PVT. LTD."
+India,uspto_mark,RETAILOR,73,"2 live regs, 4 classes; owner SEAL Infotech Pvt Limited"
+India,uspto_mark,CRYOGENIC VESSEL ALTERNATIVES,74,"2 live regs, 4 classes; owner INOX INDIA PVT, LTD."
+India,uspto_mark,SASKEN,75,"2 live regs, 4 classes; owner SASKEN TECHNOLOGIES LIMITED"
+India,uspto_mark,DIGIVALET,76,"2 live regs, 4 classes; owner Paragon Business Solution Limited"
+India,uspto_mark,ALMIRAH,77,"2 live regs, 4 classes; owner Flying Geese Quilts"
+India,uspto_mark,UPL,78,"2 live regs, 4 classes; owner UPL LTD."
+India,uspto_mark,ASSISTEDGE,79,"2 live regs, 4 classes; owner EdgeVerve Systems Limited"
+India,uspto_mark,MOVIEBUFF,80,"2 live regs, 4 classes; owner QUBE CINEMA TECHNOLOGIES PRIVATE LIMITED"
+India,uspto_mark,TRADEEDGE,81,"2 live regs, 4 classes; owner EdgeVerve Systems Limited"
+India,uspto_mark,DIGITATE,82,"2 live regs, 4 classes; owner TATA CONSULTANCY SERVICES LIMITED"
+India,uspto_mark,CUDDLE,83,"2 live regs, 4 classes; owner CUDDLE ARTIFICIAL INTELLIGENCE PRIVATE LIMITED"
+India,uspto_mark,OMNISTORE,84,"2 live regs, 4 classes; owner Tata Consultancy Services Limited"
+India,uspto_mark,MFDM,85,"2 live regs, 4 classes; owner Tata Consultancy Services Limited"
+India,uspto_mark,BLISS TREE,86,"2 live regs, 4 classes; owner SRI VELAVAN AGRO"
+India,uspto_mark,FUTUREBRIDGE,87,"2 live regs, 4 classes; owner Cheers Interactive (India) Private Limited"
+India,uspto_mark,DANVITA,88,"2 live regs, 4 classes; owner Danvita India Pvt Ltd"
+India,uspto_mark,NEXDIGM,89,"2 live regs, 4 classes; owner GAIA Consultancy Services Private Limited"
+India,uspto_mark,ILUMYA SUPPORT,90,"2 live regs, 4 classes; owner SUN PHARMACEUTICAL INDUSTRIES LIMITED"
+India,uspto_mark,SERVIFY,91,"2 live regs, 4 classes; owner SERVICE LEE TECHNOLOGIES PRIVATE LIMITED"
+India,uspto_mark,FORBES MARSHALL,92,"2 live regs, 4 classes; owner Forbes Marshall Private Limited"
+India,uspto_mark,BE THE FUTURE,93,"2 live regs, 4 classes; owner Cheers Interactive (India) Private Limited"
+India,uspto_mark,VITELLUS,94,"2 live regs, 4 classes; owner Tata Consultancy Services Limited"
+India,uspto_mark,UPLERS,95,"2 live regs, 4 classes; owner UPLERS SOLUTIONS PRIVATE LIMITED"
+India,uspto_mark,OPENAG,96,"2 live regs, 4 classes; owner UPL Ltd."
+India,uspto_mark,IDENTIFENCE,97,"2 live regs, 4 classes; owner Tata Consultancy Services Limited"
+India,uspto_mark,QXR,98,"2 live regs, 4 classes; owner Qure.ai Technologies Private Limited"
+India,uspto_mark,AGILITY DEBT,99,"2 live regs, 4 classes; owner Tata Consultancy Services Limited"
+India,uspto_mark,BRINGING LIFE TO THINGS,100,"2 live regs, 4 classes; owner Tata Consultancy Services Limited"
+India,canada_mark,RAN,1,6 live regs; owner SUN PHARMACEUTICAL INDUSTRIES LIMITED an India corporation
+India,canada_mark,HAVELLS,2,3 live regs; owner Havells India Limited
+India,canada_mark,MANFORCE,3,3 live regs; owner MANKIND PHARMA LIMITED.
+India,canada_mark,PARLE,4,"2 live regs; owner PARLE PRODUCTS PRIVATE LIMITED, a legal entity"
+India,canada_mark,DANIER,5,2 live regs; owner Rehan Marketing
+India,canada_mark,INFOSYS,6,2 live regs; owner Infosys Limited
+India,canada_mark,DRYLON,7,2 live regs; owner Welspun India Limited
+India,canada_mark,RISHTEY,8,"2 live regs; owner Viacom18 Media Pvt. Limited., a company incorporated under the laws of India"
+India,canada_mark,PULSE,9,2 live regs; owner Dharampal Satyapal Sons Pvt. Ltd.
+India,canada_mark,MANZATE,10,1 live regs; owner United Phosphorus Limited
+India,canada_mark,DIPTEREX,11,1 live regs; owner UPL Limited
+India,canada_mark,LONDAX,12,1 live regs; owner United Phosphorus Limited
+India,canada_mark,DEVRINOL,13,1 live regs; owner UNITED PHOSPHORUS LIMITED (an Indian limited liability company)
+India,canada_mark,CEAT,14,1 live regs; owner CEAT LIMITED
+India,canada_mark,LALAHS,15,1 live regs; owner Mittulaul LALAH & SONS (a partnership)
+India,canada_mark,HAWKINS UNIVERSAL,16,1 live regs; owner HAWKINS COOKERS LIMITED
+India,canada_mark,OBEETEE,17,1 live regs; owner Obeetee Private Limited
+India,canada_mark,PONY,18,1 live regs; owner Needle Industries (India) Private Limited
+India,canada_mark,DYMEL,19,1 live regs; owner SRF Limited
+India,canada_mark,LAL QILLA,20,"1 live regs; owner AMAR SINGH CHAWAL WALA, A PARTNERSHIP COMPOSED OF PRITAM SINGH, KARTAR SINGH AND ARVINDER PAL SINGH,"
+India,canada_mark,GOLDEN QILLA,21,"1 live regs; owner AMAR SINGH CHAWAL WALA, A PARTNERSHIP COMPOSED OF PRITAM SINGH, KARTAR SINGH AND ARVINDER PAL SINGH,"
+India,canada_mark,SWEETHEART,22,"1 live regs; owner AMRITLAL BHAWANBHAI KOTAK, NATVARLAL HARJIVANDAS KOTAK, SHANTILAL HARGOVINDAS KOTAK, SURESHKUMAR AMRITLAL KOTAK, MADHUSUDAN HORGOVINDAS KOTK, RANJIT NATVARLAL KOTAK, SUDHIR AMRITLAL KOTAK, KAMAL SHANTILAK KOTAK AND PRADEEP NATVARLAL KOTAK, A PARTNERSHIP REGISTERED UNDER THE INDIAN PARTNERSHIP ACT, TRADING AS KOTAK & CO.,"
+India,canada_mark,WOODLAND,23,"1 live regs; owner AERO CLUB, a partnership firm"
+India,canada_mark,BABA,24,"1 live regs; owner DHARAMPAL PREMCHAND LIMITED,"
+India,canada_mark,LASER II,25,1 live regs; owner Laser Shaving (India) Private Limited
+India,canada_mark,GALLANT II,26,1 live regs; owner Malhotra Shaving Products Private Limited
+India,canada_mark,OLIVENE,27,1 live regs; owner Garware Technical Fibres Ltd.
+India,canada_mark,FLYING HORSE,28,"1 live regs; owner KARAM SINGH RAGHUBIR SINGH, A PARTNERSHIP, THE PARTNERS OF WHICH ARE MOHAN SINGH, KULJIT SINGH, PRITPAL SINGH AND RANJIT SINGH, DOING BUSINESS AS M.K. EXPORTS,"
+India,canada_mark,LOUIS PHILIPPE,29,1 live regs; owner Aditya Birla Nuvo Limited
+India,canada_mark,NECCHI,30,1 live regs; owner Applicomp (India) Limited
+India,canada_mark,CARLTON INTERNATIONAL,31,1 live regs; owner V.I.P. Industries Limited
+India,canada_mark,AIRTEC,32,1 live regs; owner V.I.P. Industries Limited
+India,canada_mark,SHEETAL,33,"1 live regs; owner SHEETAL CLOTHING COMPANY PRIVATE LIMITED,"
+India,canada_mark,TULSI,34,1 live regs; owner Dharampal Satyapal Sons Pvt. Ltd.
+India,canada_mark,SUMEET,35,"1 live regs; owner SUMEET RESEARCH & HOLDINGS LIMITED,"
+India,canada_mark,ENFIELD BULLET,36,1 live regs; owner Eicher Motors Limited
+India,canada_mark,SHAHNAZ AYURVEDICS,37,"1 live regs; owner MRS. SHAHNAZ HUSAIN, DOING BUSINESS AS SHAHNAZ HERBALS & SHAHNAZ AYURVEDICS,"
+India,canada_mark,FLOWER POWER,38,"1 live regs; owner MRS. SHAHNAZ HUSAIN, DOING BUSINESS AS SHAHNAZ HERBALS & SHAHNAZ AYURVEDICS,"
+India,canada_mark,ROMBO,39,1 live regs; owner Tube Investments of India Limited
+India,canada_mark,ROOPAM,40,"1 live regs; owner VIRENDRA RAICHAND SHAH,"
+India,canada_mark,BIRLA,41,"1 live regs; owner KESORAM INDUSTRIES LIMITED (SOMETIMES CARRYING ON BUSINESS UNDER THE NAME OF ITS TIRE DIVISION BIRLA TYRES),"
+India,canada_mark,TAFE,42,1 live regs; owner TRACTORS AND FARM EQUIPMENT LIMITED
+India,canada_mark,TVS,43,"1 live regs; owner SUNDARAM - CLAYTON LIMITED,"
+India,canada_mark,TITAN,44,1 live regs; owner Titan Company Limited
+India,canada_mark,LASER SPORT,45,1 live regs; owner Laser Shaving (India) Private Limited
+India,canada_mark,ROYAL ENFIELD,46,1 live regs; owner Eicher Motors Limited
+India,canada_mark,AEROPLANE,47,1 live regs; owner ADF Foods Limited
+India,canada_mark,DAAWAT,48,"1 live regs; owner L.T. Overseas Limited,"
+India,canada_mark,RED TAPE,49,1 live regs; owner MIRZA INTERNATIONAL LIMITED
+India,canada_mark,MADHU,50,1 live regs; owner FOODS AND INNS LIMITED
+India,canada_mark,OAKTRAK,51,1 live regs; owner MIRZA INTERNATIONAL LIMITED
+India,canada_mark,NIRMA,52,1 live regs; owner Nirma Chemical Works Private Limited
+India,canada_mark,NIMA,53,1 live regs; owner Nirma Chemical Works Private Limited
+India,canada_mark,CLASSIC ASHOKA,54,1 live regs; owner Power Brands (Foods)
+India,canada_mark,RAJNIGANDHA,55,1 live regs; owner Dharampal Satyapal Ltd.
+India,canada_mark,PASS PASS,56,1 live regs; owner Dharampal Satyapal Sons Pvt. Ltd.
+India,canada_mark,CATCH,57,1 live regs; owner Dharampal Satyapal Sons Pvt. Ltd.
+India,canada_mark,MICRO COTTON,58,1 live regs; owner Sharadha Terry Products Limited
+India,canada_mark,PRECIOUS,59,1 live regs; owner HEM CORPORATION PRIVATE LIMITED
+India,canada_mark,KANGARO,60,"1 live regs; owner Kanin (India) Pvt. Ltd.,"
+India,canada_mark,TULSAI,61,1 live regs; owner Sarathi International Inc.
+India,canada_mark,SARATHI,62,1 live regs; owner Sarathi International Inc.
+India,canada_mark,TUFF RIDER,63,"1 live regs; owner JPC, a legal partnership composed of Varun Sharma and Tokie Sharma"
+India,canada_mark,MISWAK,64,1 live regs; owner Balsara Hygiene Products Limited
+India,canada_mark,ZODIAC,65,1 live regs; owner METROPOLITAN TRADING COMPANY
+India,canada_mark,MTR,66,1 live regs; owner MTR Foods Ltd.
+India,canada_mark,ITIS,67,1 live regs; owner OZONE AYURVEDICS
+India,canada_mark,WANTO,68,1 live regs; owner OZONE AYURVEDICS
+India,canada_mark,WANISH,69,1 live regs; owner OZONE AYURVEDICS
+India,canada_mark,KWIK,70,1 live regs; owner OZONE AYURVEDICS
+India,canada_mark,SKIFIRM,71,1 live regs; owner OZONE AYURVEDICS
+India,canada_mark,NAG CHAMPA,72,1 live regs; owner Sarathi International Inc.
+India,canada_mark,COLIBRI,73,"1 live regs; owner Laura Reddy and Paul Pinthon, Trustees of Aravinda Trust, doing business as Maroma"
+India,canada_mark,RAYMOND,74,1 live regs; owner Raymond Limited
+India,canada_mark,APSARA,75,1 live regs; owner Hindustan Pencils Ltd.
+India,canada_mark,WAGH BAKRI,76,"1 live regs; owner THE GUJARAT TEA DEPOT CO., a registered partnership firm, a legal entity"
+India,canada_mark,WORLD OF STEEL,77,1 live regs; owner Daanish Ellias
+India,canada_mark,TULASI,78,1 live regs; owner Sarathi International Inc.
+India,canada_mark,CUMI,79,1 live regs; owner Carborundum Universal Ltd.
+India,canada_mark,WOODSIDE STORY,80,1 live regs; owner Daanish Ellias
+India,canada_mark,OLD WEST,81,1 live regs; owner Jama Corporation Pvt. Ltd.
+India,canada_mark,BLUE STAR,82,1 live regs; owner BLUE STAR LIMITED
+India,canada_mark,SAKTHI,83,1 live regs; owner Perundurai Chennimalai Gounder Duraiswamy trading as Sakthi Trading Company
+India,canada_mark,TUFFRIDER,84,"1 live regs; owner JPC, a Partnership comprised of Varun Sharma and Tokie Sharma"
+India,canada_mark,MAROMA SPA,85,"1 live regs; owner Laura Reddy and Paul Pinthon, Trustees of Aravinda Trust, doing business as Maroma"
+India,canada_mark,NATARAJ,86,1 live regs; owner Hindustan Pencils Ltd.
+India,canada_mark,ICICI,87,1 live regs; owner ICICI Bank Limited
+India,canada_mark,AYUSH,88,1 live regs; owner Hindustan Unilever Limited
+India,canada_mark,BINA,89,1 live regs; owner Bina Musical Stores
+India,canada_mark,SARAVANAA BHAVAN,90,1 live regs; owner SHIVA KUMAAR
+India,canada_mark,TEZ,91,1 live regs; owner RECON OIL INDUSTRIES PVT. LTD.
+India,canada_mark,RAMDEV,92,1 live regs; owner RAMDEV FOOD PRODUCTS LTD.
+India,canada_mark,MAGICK WOODS,93,1 live regs; owner Magick Woods Exports Private Limited
+India,canada_mark,OLD MONK,94,1 live regs; owner Mohan Meakin Limited
+India,canada_mark,BIKANO,95,1 live regs; owner Bikanervala Foods Private Limited
+India,canada_mark,MUNIX,96,"1 live regs; owner Kangaro Industries, Partnership"
+India,canada_mark,WHAT BUSINESS DEMANDS,97,1 live regs; owner SATYAM COMPUTERS SERVICES LIMITED an Indian company
+India,canada_mark,BIOTIQUE,98,1 live regs; owner Trishul Overseas Private Limited
+India,canada_mark,KITCHENS OF INDIA,99,1 live regs; owner ITC Limited
+India,canada_mark,FLUTE,100,1 live regs; owner N. Ranga Rao & Sons Private Limited
+India,stock_index:NIFTY 50,Adani Enterprises,1,index constituent (kept separate)
+India,stock_index:NIFTY 50,Adani Ports & SEZ,2,index constituent (kept separate)
+India,stock_index:NIFTY 50,Apollo Hospitals,3,index constituent (kept separate)
+India,stock_index:NIFTY 50,Asian Paints,4,index constituent (kept separate)
+India,stock_index:NIFTY 50,Axis Bank,5,index constituent (kept separate)
+India,stock_index:NIFTY 50,Bajaj Auto,6,index constituent (kept separate)
+India,stock_index:NIFTY 50,Bajaj Finance,7,index constituent (kept separate)
+India,stock_index:NIFTY 50,Bajaj Finserv,8,index constituent (kept separate)
+India,stock_index:NIFTY 50,Bharat Electronics,9,index constituent (kept separate)
+India,stock_index:NIFTY 50,Bharti Airtel,10,index constituent (kept separate)
+India,stock_index:NIFTY 50,BSE,11,index constituent (kept separate)
+India,stock_index:NIFTY 50,Cipla,12,index constituent (kept separate)
+India,stock_index:NIFTY 50,Coal India,13,index constituent (kept separate)
+India,stock_index:NIFTY 50,Dr. Reddy's Laboratories,14,index constituent (kept separate)
+India,stock_index:NIFTY 50,Eicher Motors,15,index constituent (kept separate)
+India,stock_index:NIFTY 50,Eternal,16,index constituent (kept separate)
+India,stock_index:NIFTY 50,Grasim Industries,17,index constituent (kept separate)
+India,stock_index:NIFTY 50,HCLTech,18,index constituent (kept separate)
+India,stock_index:NIFTY 50,HDFC Bank,19,index constituent (kept separate)
+India,stock_index:NIFTY 50,HDFC Life,20,index constituent (kept separate)
+India,stock_index:NIFTY 50,Hindalco Industries,21,index constituent (kept separate)
+India,stock_index:NIFTY 50,Hindustan Unilever,22,index constituent (kept separate)
+India,stock_index:NIFTY 50,ICICI Bank,23,index constituent (kept separate)
+India,stock_index:NIFTY 50,IndiGo,24,index constituent (kept separate)
+India,stock_index:NIFTY 50,Infosys,25,index constituent (kept separate)
+India,stock_index:NIFTY 50,ITC,26,index constituent (kept separate)
+India,stock_index:NIFTY 50,Jio Financial Services,27,index constituent (kept separate)
+India,stock_index:NIFTY 50,JSW Steel,28,index constituent (kept separate)
+India,stock_index:NIFTY 50,Kotak Mahindra Bank,29,index constituent (kept separate)
+India,stock_index:NIFTY 50,Larsen & Toubro,30,index constituent (kept separate)
+India,stock_index:NIFTY 50,Mahindra & Mahindra,31,index constituent (kept separate)
+India,stock_index:NIFTY 50,Maruti Suzuki,32,index constituent (kept separate)
+India,stock_index:NIFTY 50,Max Healthcare,33,index constituent (kept separate)
+India,stock_index:NIFTY 50,Nestlé India,34,index constituent (kept separate)
+India,stock_index:NIFTY 50,NTPC,35,index constituent (kept separate)
+India,stock_index:NIFTY 50,Oil and Natural Gas Corporation,36,index constituent (kept separate)
+India,stock_index:NIFTY 50,Power Grid,37,index constituent (kept separate)
+India,stock_index:NIFTY 50,Reliance Industries,38,index constituent (kept separate)
+India,stock_index:NIFTY 50,SBI Life Insurance Company,39,index constituent (kept separate)
+India,stock_index:NIFTY 50,Shriram Finance,40,index constituent (kept separate)
+India,stock_index:NIFTY 50,State Bank of India,41,index constituent (kept separate)
+India,stock_index:NIFTY 50,Sun Pharma,42,index constituent (kept separate)
+India,stock_index:NIFTY 50,Tata Consultancy Services,43,index constituent (kept separate)
+India,stock_index:NIFTY 50,Tata Consumer Products,44,index constituent (kept separate)
+India,stock_index:NIFTY 50,Tata Motors Passenger Vehicles,45,index constituent (kept separate)
+India,stock_index:NIFTY 50,Tata Steel,46,index constituent (kept separate)
+India,stock_index:NIFTY 50,Tech Mahindra,47,index constituent (kept separate)
+India,stock_index:NIFTY 50,Titan Company,48,index constituent (kept separate)
+India,stock_index:NIFTY 50,Trent,49,index constituent (kept separate)
+India,stock_index:NIFTY 50,UltraTech Cement,50,index constituent (kept separate)
+Pakistan,wikipedia_brand,Pakistan International Airlines,1,44 wiki editions; flag-carrier airline of Pakistan
+Pakistan,wikipedia_brand,Airblue,2,32 wiki editions; Pakistani low-cost airline
+Pakistan,wikipedia_brand,State Bank of Pakistan,3,21 wiki editions; central bank of Pakistan
+Pakistan,wikipedia_brand,Surface mining,4,21 wiki editions; broad category of mining
+Pakistan,wikipedia_brand,Shaheen Air,5,20 wiki editions; airline
+Pakistan,wikipedia_brand,Pakistan Railways,6,19 wiki editions; state-owned railway company of Pakistan
+Pakistan,wikipedia_brand,Habib Bank,7,17 wiki editions; Pakistani multinational banking company
+Pakistan,wikipedia_brand,Pakistan Television Corporation,8,13 wiki editions; national television corporation of Pakistan
+Pakistan,wikipedia_brand,Pakistan Post,9,11 wiki editions; Pakistani state-owned postal services company
+Pakistan,wikipedia_brand,Aero Asia,10,10 wiki editions; Pakistani airline
+Pakistan,wikipedia_brand,Engro Corporation,11,10 wiki editions; publicly listed conglomerate in Pakistan
+Pakistan,wikipedia_brand,Pakistan Mineral Water Bottling Plant,12,10 wiki editions; brand of cola
+Pakistan,wikipedia_brand,Pakistan State Oil,13,10 wiki editions; Pakistani state-owned oil company
+Pakistan,wikipedia_brand,Pakola,14,10 wiki editions; soft drink produced in Pakistan
+Pakistan,wikipedia_brand,Shan Foods,15,10 wiki editions; shan foods pvt limited
+Pakistan,wikipedia_brand,Oil & Gas Development Company,16,9 wiki editions; Pakistani oil and gas company
+Pakistan,wikipedia_brand,SereneAir,17,9 wiki editions; Pakistani airline
+Pakistan,wikipedia_brand,ARY Digital Network,18,8 wiki editions; Pakistani film production company
+Pakistan,wikipedia_brand,Bahria Town Group,19,8 wiki editions; Pakistani real-estate development company
+Pakistan,wikipedia_brand,Dalda,20,8 wiki editions; Hydrogenated vegetable oil popular in South Asia
+Pakistan,wikipedia_brand,Meezan Bank,21,8 wiki editions; Islamic commercial bank located in Pakistan
+Pakistan,wikipedia_brand,United Bank,22,8 wiki editions; Pakistani commercial bank based in Karachi
+Pakistan,wikipedia_brand,Emporium Mall,23,8 wiki editions; shopping mall in Lahore
+Pakistan,wikipedia_brand,Askari Bank,24,7 wiki editions; commercial bank in Pakistan
+Pakistan,wikipedia_brand,Bank of Punjab,25,7 wiki editions; Pakistani bank
+Pakistan,wikipedia_brand,Fauji Foundation,26,7 wiki editions; Pakistani conglomerate
+Pakistan,wikipedia_brand,Fly Jinnah,27,7 wiki editions; Pakistani low-cost airline
+Pakistan,wikipedia_brand,Jazz,28,7 wiki editions; Pakistani mobile telecommunications company
+Pakistan,wikipedia_brand,Mari Energies,29,7 wiki editions; petroleum company in Pakistan
+Pakistan,wikipedia_brand,MCB Bank,30,7 wiki editions; bank in Pakistan
+Pakistan,wikipedia_brand,National Engineering and Scientific Commission,31,7 wiki editions; Pakistani defence manufacturer
+Pakistan,wikipedia_brand,Pakistan Petroleum,32,7 wiki editions; company
+Pakistan,wikipedia_brand,AirSial,33,6 wiki editions; Pakistani airline
+Pakistan,wikipedia_brand,Attock Refinery,34,6 wiki editions; oil refinery in Pakistan
+Pakistan,wikipedia_brand,Bank Alfalah,35,6 wiki editions; Pakistani private bank
+Pakistan,wikipedia_brand,DG Cement,36,6 wiki editions; cement manufacturer in Pakistan
+Pakistan,wikipedia_brand,Dolmen Group,37,6 wiki editions; Pakistani shopping malls
+Pakistan,wikipedia_brand,Faysal Bank,38,6 wiki editions; multinational bank based in Pakistan
+Pakistan,wikipedia_brand,First Women Bank,39,"6 wiki editions; business headquartered in Karachi, Pakistan"
+Pakistan,wikipedia_brand,Imtiaz,40,6 wiki editions; chain of supermarkets
+Pakistan,wikipedia_brand,Lucky Cement,41,6 wiki editions; company
+Pakistan,wikipedia_brand,Maria B,42,6 wiki editions; Pakistani clothing brand
+Pakistan,wikipedia_brand,Millat Tractors,43,6 wiki editions; tractor company in Pakistan
+Pakistan,wikipedia_brand,Murree Brewery,44,"6 wiki editions; Pakistani company, multinational manufacturer of beverages"
+Pakistan,wikipedia_brand,Pakistan Oilfields Limited,45,6 wiki editions; Pakistani oil and gas exploration company
+Pakistan,wikipedia_brand,PTCL,46,6 wiki editions; Pakistani telecommunication company
+Pakistan,wikipedia_brand,QMobile,47,6 wiki editions; Pakistani electronics company
+Pakistan,wikipedia_brand,Sindh Bank,48,6 wiki editions; Bank of Pakistan
+Pakistan,wikipedia_brand,Ufone,49,6 wiki editions; Pakistani telecommunication company
+Pakistan,wikipedia_brand,Yunus Brothers Group,50,6 wiki editions; company
+Pakistan,uspto_mark,BEING NAUGHTY,1,"2 live regs, 4 classes; owner Khan, Ali"
+Pakistan,uspto_mark,MEDZENA,2,"2 live regs, 4 classes; owner Rashid, Abdur"
+Pakistan,uspto_mark,SANA SAFINAZ,3,"2 live regs, 3 classes; owner SANA HASHWANI, SAFINAZ MUNIR & ALTAF HASHWANI, all partners, Pakistani nationals"
+Pakistan,uspto_mark,ZAMEEN,4,"2 live regs, 3 classes; owner Zameen Media (Private) Limited"
+Pakistan,uspto_mark,POOF,5,"2 live regs, 3 classes; owner Poof"
+Pakistan,uspto_mark,HAMDARD,6,"4 live regs, 2 classes; owner Hamdard Laboratories (WAQF) Pakistan"
+Pakistan,uspto_mark,DALETEC,7,"4 live regs, 2 classes; owner Sapphire Finishing Mills LTD"
+Pakistan,uspto_mark,APICAL,8,"4 live regs, 2 classes; owner Iftikhar, Sameer"
+Pakistan,uspto_mark,MEDSPO,9,"4 live regs, 2 classes; owner Quratulain Noor"
+Pakistan,uspto_mark,SAPPHIRE,10,"4 live regs, 2 classes; owner Sapphire Finishing Mills Limited"
+Pakistan,uspto_mark,UNITED KING,11,"2 live regs, 2 classes; owner United King Foods (Pvt.) Ltd."
+Pakistan,uspto_mark,JAFFERJEES,12,"2 live regs, 2 classes; owner Jafferjees (Pvt) Limited"
+Pakistan,uspto_mark,AHMED KARACHI HALWA MERCHANT,13,"2 live regs, 2 classes; owner NAURUS PVT LTD"
+Pakistan,uspto_mark,SYNERGIES,14,"2 live regs, 2 classes; owner MUNIR MASHOOQULLAH"
+Pakistan,uspto_mark,HASHMI JOSHANDA,15,"2 live regs, 2 classes; owner MOHAMMAD HASHIM TAJIR SURMA"
+Pakistan,uspto_mark,MEC DEX,16,"2 live regs, 2 classes; owner Nizam Sons (PVT) Ltd."
+Pakistan,uspto_mark,PURELY DIFFERENT,17,"2 live regs, 2 classes; owner K&N'S Foods (PVT.) LTD."
+Pakistan,uspto_mark,BOL,18,"2 live regs, 2 classes; owner BOL ENTERPRISE (PVT.) LIMITED"
+Pakistan,uspto_mark,BHOTH,19,"2 live regs, 2 classes; owner Ahmed, Munir"
+Pakistan,uspto_mark,JOHAR JOSHANDA,20,"2 live regs, 2 classes; owner QARSHI BRANDS (PVT) LIMITED"
+Pakistan,uspto_mark,GAMENEXT,21,"2 live regs, 2 classes; owner Dilshad Savani"
+Pakistan,uspto_mark,RUBZDECO,22,"2 live regs, 2 classes; owner Tanzeem Ecom (Private) Limited"
+Pakistan,uspto_mark,DELIGHT BY KARACHI,23,"2 live regs, 2 classes; owner A & Y Food Industries (Pvt.) Ltd."
+Pakistan,uspto_mark,ZOONIMAL,24,"2 live regs, 2 classes; owner Tahir Khurshid"
+Pakistan,uspto_mark,TECHABOUT,25,"2 live regs, 2 classes; owner Jazib Zaman"
+Pakistan,uspto_mark,MASONIC HUB,26,"2 live regs, 2 classes; owner Burhan, Azmat"
+Pakistan,uspto_mark,YOUNG'S,27,"2 live regs, 2 classes; owner Young's Private Limited"
+Pakistan,uspto_mark,DEMAXA,28,"2 live regs, 2 classes; owner SHAKEEL, UMER"
+Pakistan,uspto_mark,PAKMED,29,"2 live regs, 2 classes; owner Ul Hassan, Muneeb"
+Pakistan,uspto_mark,ARMANOX,30,"2 live regs, 2 classes; owner Armanox Pvt Ltd"
+Pakistan,uspto_mark,PHARMEVO,31,"2 live regs, 2 classes; owner PharmEvo (Private) Limited."
+Pakistan,uspto_mark,COUNTCORE,32,"2 live regs, 2 classes; owner ALEEM, SIDRA"
+Pakistan,uspto_mark,DINO74,33,"2 live regs, 2 classes; owner Ali Dino"
+Pakistan,uspto_mark,KARACHI GUY,34,"2 live regs, 2 classes; owner Habib Iqbal Mundrawala"
+Pakistan,uspto_mark,KRISPY DELIGHT,35,"2 live regs, 2 classes; owner A & Y Food Industries (Pvt.) Ltd."
+Pakistan,uspto_mark,ORNET,36,"2 live regs, 2 classes; owner Stronger Apps"
+Pakistan,uspto_mark,BLINGSOUL,37,"2 live regs, 2 classes; owner Shaista Ameen"
+Pakistan,uspto_mark,ENZIPE,38,"2 live regs, 2 classes; owner Ahmad Sattar"
+Pakistan,uspto_mark,ANMOL,39,"2 live regs, 2 classes; owner Staple Foods Private Limited"
+Pakistan,uspto_mark,QISA COFFEE,40,"2 live regs, 2 classes; owner Abdul Aziz"
+Pakistan,uspto_mark,ROVARIX,41,"2 live regs, 2 classes; owner NAJAM IMRAN"
+Pakistan,uspto_mark,HASTECH,42,"2 live regs, 2 classes; owner HASTECH"
+Pakistan,uspto_mark,HASHMI ISPAGHOL,43,"1 live regs, 2 classes; owner MOHAMMAD HASHIM TAJIR SURMA"
+Pakistan,uspto_mark,HEALIV,44,"6 live regs, 1 classes; owner SANA TRADERS"
+Pakistan,uspto_mark,ECO JINUS,45,"4 live regs, 1 classes; owner JAMIL, HAFIZ USMAN"
+Pakistan,uspto_mark,TRADEKEY,46,"2 live regs, 1 classes; owner Tradekey Pvt. Limited"
+Pakistan,uspto_mark,MEZBAN,47,"2 live regs, 1 classes; owner Golden Harvest Foods (Pvt.) Ltd."
+Pakistan,uspto_mark,NAMKINO,48,"2 live regs, 1 classes; owner UNITED KING FOODS (PVT.) LTD"
+Pakistan,uspto_mark,DAWNNEWS,49,"2 live regs, 1 classes; owner Pakistan Herald Publications (Private) Limited"
+Pakistan,uspto_mark,DAWN.COM,50,"2 live regs, 1 classes; owner Pakistan Herald Publications (Private) Limited"
+Pakistan,uspto_mark,PRIME HARVEST MAZEDAR,51,"2 live regs, 1 classes; owner MULTI FOOD INDUSTRIES"
+Pakistan,uspto_mark,RANI KONE,52,"2 live regs, 1 classes; owner RANI & COMPANY (PRIVATE) LIMITED"
+Pakistan,uspto_mark,THE HENNA GUYS,53,"2 live regs, 1 classes; owner Hussain, Asif"
+Pakistan,uspto_mark,ORLANDO'S VERY OWN,54,"2 live regs, 1 classes; owner Basaria, Jassim"
+Pakistan,uspto_mark,PEKEV,55,"2 live regs, 1 classes; owner Khawar Malik"
+Pakistan,uspto_mark,METROMILAN,56,"2 live regs, 1 classes; owner YUNUS, AMIN"
+Pakistan,uspto_mark,LEADS,57,"2 live regs, 1 classes; owner Khalid Mehmood"
+Pakistan,uspto_mark,SIMPLY LOFTY,58,"2 live regs, 1 classes; owner M. Y. Bari Mills (Pvt.) Limited"
+Pakistan,uspto_mark,FRIGZ,59,"2 live regs, 1 classes; owner RIAZ, MUHAMMAD REHAN"
+Pakistan,uspto_mark,SAMAR,60,"2 live regs, 1 classes; owner Hussain Samar"
+Pakistan,uspto_mark,FRUITI-O,61,"2 live regs, 1 classes; owner SHANGRILA FOODS (PRIVATE) LIMITED"
+Pakistan,uspto_mark,ANW STUDIOS,62,"2 live regs, 1 classes; owner Ayub Hamza"
+Pakistan,uspto_mark,SAFI DETOX,63,"2 live regs, 1 classes; owner Hamdard Laboratories (WAQF) Pakistan"
+Pakistan,uspto_mark,GOLDMARQUE,64,"2 live regs, 1 classes; owner Sadaqat Limited"
+Pakistan,uspto_mark,BLUNT WAVE,65,"2 live regs, 1 classes; owner Amin Yunus"
+Pakistan,uspto_mark,THREAD NEBULA,66,"2 live regs, 1 classes; owner Thread Nebula"
+Pakistan,uspto_mark,SHAHZADA,67,"2 live regs, 1 classes; owner Hayat Industries (Pvt.) Ltd."
+Pakistan,uspto_mark,SLEEPDOWN,68,"2 live regs, 1 classes; owner Sadaqat Limited"
+Pakistan,uspto_mark,COMMUNICATION SQUARE,69,"2 live regs, 1 classes; owner Qaisar, Hashim"
+Pakistan,uspto_mark,DECRUM,70,"2 live regs, 1 classes; owner Patel, Danish"
+Pakistan,uspto_mark,HUNTER,71,"2 live regs, 1 classes; owner Iftikhar, Sameer"
+Pakistan,uspto_mark,INSTASCULPT,72,"2 live regs, 1 classes; owner Faisal Ahmed"
+Pakistan,uspto_mark,TEHZEEB,73,"2 live regs, 1 classes; owner Tehzeeb (Pvt.) Ltd."
+Pakistan,uspto_mark,DELINE,74,"2 live regs, 1 classes; owner K&N'S Foods (PVT.) LTD."
+Pakistan,uspto_mark,WEEMIUM,75,"2 live regs, 1 classes; owner Ali Wajahat"
+Pakistan,uspto_mark,CRAFTSWORTH,76,"2 live regs, 1 classes; owner RAFIQ, AMJAD"
+Pakistan,uspto_mark,RFAQK,77,"2 live regs, 1 classes; owner Yasin, Faraz"
+Pakistan,uspto_mark,BREAD ART,78,"2 live regs, 1 classes; owner UD DIN, BURHAN"
+Pakistan,uspto_mark,SUSTAINYCLE,79,"2 live regs, 1 classes; owner Moiz Mohammad Hanif Ahmed"
+Pakistan,uspto_mark,ZAMISH LEATHER,80,"2 live regs, 1 classes; owner Nabeel Ahmed Nini"
+Pakistan,uspto_mark,FALAK,81,"2 live regs, 1 classes; owner MATCO FOODS LIMITED"
+Pakistan,uspto_mark,NAVITUS PARFUMS,82,"2 live regs, 1 classes; owner Merchant, Muhammad Hayan"
+Pakistan,uspto_mark,ASKOR,83,"2 live regs, 1 classes; owner Khan, Muhammad Sohaib"
+Pakistan,uspto_mark,FIVESTAR LEATHER,84,"2 live regs, 1 classes; owner Fesho Wear Trading"
+Pakistan,uspto_mark,EVACROCK,85,"2 live regs, 1 classes; owner Shaykh, Abdullah Javid"
+Pakistan,uspto_mark,ORBITO,86,"2 live regs, 1 classes; owner Muhammad Bilal Hussain"
+Pakistan,uspto_mark,RADICALN,87,"2 live regs, 1 classes; owner Ali, Ramzan"
+Pakistan,uspto_mark,LIFEEZY,88,"2 live regs, 1 classes; owner Shah Jehan"
+Pakistan,uspto_mark,QALB,89,"2 live regs, 1 classes; owner Maqsood, Sadaf"
+Pakistan,uspto_mark,H HASHMI KAJAL MAJESTIC BLACK,90,"2 live regs, 1 classes; owner MOHAMMED HASHIM TAJIR SURMA"
+Pakistan,uspto_mark,DECENT FASHION,91,"2 live regs, 1 classes; owner KHAN, MUHAMMAD AHMED"
+Pakistan,uspto_mark,DIPITT,92,"2 live regs, 1 classes; owner Haider, Syed Zeeshan"
+Pakistan,uspto_mark,UAMAL,93,"2 live regs, 1 classes; owner Uzair Mahmood"
+Pakistan,uspto_mark,ZAITAR,94,"2 live regs, 1 classes; owner Jawad Yousafzai"
+Pakistan,uspto_mark,KONANZO,95,"2 live regs, 1 classes; owner Mehmood, Shaukat"
+Pakistan,uspto_mark,SUFANIQ,96,"2 live regs, 1 classes; owner Awais, Farah"
+Pakistan,uspto_mark,SSTS PRINT,97,"2 live regs, 1 classes; owner Saad Elahi"
+Pakistan,uspto_mark,HARVO COLLECTION,98,"2 live regs, 1 classes; owner Syed Asad"
+Pakistan,uspto_mark,SUPREME IMPRESSION,99,"2 live regs, 1 classes; owner KANCHWALA, RASHIDA ABBAS"
+Pakistan,uspto_mark,JAM-E-SHIRIN,100,"2 live regs, 1 classes; owner QARSHI BRANDS (PVT) LIMITED"
+Pakistan,canada_mark,DAWN.COM,1,"2 live regs; owner PAKISTAN HERALD PUBLICATIONS (PRIVATE) LIMITED, a legal entity,"
+Pakistan,canada_mark,HAMDARD,2,2 live regs; owner HAMDARD LABORATORIES (WAQF) PAKISTAN
+Pakistan,canada_mark,ROOH AFZA,3,1 live regs; owner HAMDARD FOUNDATION
+Pakistan,canada_mark,DAWN,4,1 live regs; owner PAKISTAN HERALD PUBLICATIONS (PRIVATE) LIMITED A LEGAL ENTITY
+Pakistan,canada_mark,MICROLOOPS,5,1 live regs; owner NAKSHBANDI INDUSTRIES LIMITED
+Pakistan,canada_mark,SEDIFILT,6,1 live regs; owner Syntech Fibres (Pvt) Ltd.
+Pakistan,canada_mark,NIRALA,7,1 live regs; owner Nirala (Pvt.) Ltd.
+Pakistan,canada_mark,BIO AMLA,8,1 live regs; owner Forvil Cosmetics
+Pakistan,canada_mark,SAPNA,9,1 live regs; owner ALIZA'S FOODS PRIVATE LTD.
+Pakistan,canada_mark,KALAMKAAR,10,1 live regs; owner KALAMKAAR FURNITURE ESTABLISHMENT (Pakistan Company)
+Pakistan,canada_mark,MEZBAN,11,"1 live regs; owner Golden Harvest Foods (Pvt.) Ltd., (a Limited Company organized and existing under the laws of Pakistan)"
+Pakistan,canada_mark,DAWNNEWS,12,1 live regs; owner PAKISTAN HERALD PUBLICATONS (PRIVATE) LIMITED a legal entity
+Pakistan,canada_mark,PAKOLA,13,"1 live regs; owner Mehran Bottlers (Pvt.) Ltd., trading as Manufacturers & Merchants"
+Pakistan,canada_mark,JUCINA,14,"1 live regs; owner Mehran Bottlers (Pvt.) Ltd., trading as Manufacturers & Merchants"
+Pakistan,canada_mark,TOOBA,15,1 live regs; owner ZAIQA FOOD INDUSTRIES
+Pakistan,canada_mark,LAZZAT,16,1 live regs; owner NAURUS (PVT) LTD
+Pakistan,canada_mark,SAFI,17,1 live regs; owner HAMDARD LABORATORIES (WAQF) PAKISTAN
+Pakistan,canada_mark,RANI KONE,18,1 live regs; owner Sabir Husain Warsi
+Pakistan,canada_mark,GEO FIR,19,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,CAPITAL TALK,20,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,GEO DOST,21,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,GEOMENTARY,22,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,HILAL,23,1 live regs; owner Hilal Foods (Pvt.) Ltd.
+Pakistan,canada_mark,QMOBILE,24,"1 live regs; owner Digicom Trading (Private) Limited, a Pakistani limited company"
+Pakistan,canada_mark,KHABARNAK,25,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,JIRGA,26,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,AAJ KAMRAN KHAN KAY SATH,27,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,MERE MUTABIQ,28,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,HUM SAB UMEED SE HAIN,29,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,JAWAB DEYH,30,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,AIK DIN GEO KE SATH,31,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,UTHO JAGO PAKISTAN,32,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,HUM AWAAM,33,1 live regs; owner INDEPENDENT MEDIA CORPORATION (PVT.) LTD.
+Pakistan,canada_mark,DAWAPLUS,34,1 live regs; owner TANA Netting (PVT.) Limited
+Pakistan,canada_mark,AHMED KARACHI HALWA MERCHANT,35,1 live regs; owner NAURUS (PVT.) LTD.
+Pakistan,canada_mark,HILBRO,36,1 live regs; owner HILBRO (PVT) LTD
+Pakistan,canada_mark,FRIGZ,37,1 live regs; owner Dr. Frigz International (Pvt) Ltd.
+Pakistan,canada_mark,SAFI-DETOX,38,1 live regs; owner HAMDARD LABORATORIES (WAQF) PAKISTAN
+Bangladesh,wikipedia_brand,Grameen Bank,1,58 wiki editions; microfinance organization and community development bank
+Bangladesh,wikipedia_brand,Biman Bangladesh Airlines,2,35 wiki editions; National airline of Bangladesh
+Bangladesh,wikipedia_brand,Bangladesh Bank,3,24 wiki editions; central bank of Bangladesh and member of the Asian Clearing Union
+Bangladesh,wikipedia_brand,US-Bangla Airlines,4,21 wiki editions; Bangladeshi airline
+Bangladesh,wikipedia_brand,Regent Airways,5,16 wiki editions; Bangladeshi airline
+Bangladesh,wikipedia_brand,Novoair,6,14 wiki editions; Bangladeshi airline
+Bangladesh,wikipedia_brand,GMG Airlines,7,13 wiki editions; Airline in Bangladesh.
+Bangladesh,wikipedia_brand,United Airways,8,13 wiki editions; airline
+Bangladesh,wikipedia_brand,Bismillah Airlines,9,9 wiki editions; Bangladeshi cargo airline
+Bangladesh,wikipedia_brand,Grameenphone,10,7 wiki editions; telecommunications company in Bangladesh
+Bangladesh,wikipedia_brand,Agrani Bank,11,6 wiki editions; Bangladeshi bank
+Bangladesh,wikipedia_brand,Banglalink,12,6 wiki editions; telecommunication company operating in Bangladesh
+Bangladesh,wikipedia_brand,Robi,13,6 wiki editions; telecommunications company operating in Bangladesh
+Bangladesh,wikipedia_brand,BRAC Bank Limited,14,5 wiki editions; Private commercial bank in Bangladesh
+Bangladesh,wikipedia_brand,Islami Bank Bangladesh Ltd,15,5 wiki editions; bank in Bangladesh
+Bangladesh,wikipedia_brand,Pragoti,16,5 wiki editions; Bangladeshi car manufacturers
+Bangladesh,wikipedia_brand,Sonali Bank,17,5 wiki editions; state-owned Bangladeshi commercial banking institution
+Bangladesh,wikipedia_brand,Walton,18,5 wiki editions; brand of R.B Group of Industries
+Bangladesh,wikipedia_brand,Airtel Bangladesh,19,4 wiki editions; telecommunication company in Bangladesh
+Bangladesh,wikipedia_brand,Bangladesh Shipping Corporation,20,4 wiki editions; state-owned autonomous corporation in Bangladesh
+Bangladesh,wikipedia_brand,Bashundhara Group,21,4 wiki editions; Bangladeshi industrial conglomerate
+Bangladesh,wikipedia_brand,Dhaka Bank Limited,22,4 wiki editions; bank in Bangladesh
+Bangladesh,wikipedia_brand,Dragon Group,23,4 wiki editions; garment company in Bangladesh
+Bangladesh,wikipedia_brand,Eastern Bank Limited,24,4 wiki editions; bank in Bangladesh
+Bangladesh,wikipedia_brand,Janata Bank,25,4 wiki editions; state-owned commercial bank of Bangladesh
+Bangladesh,wikipedia_brand,M. M. Ispahani Limited,26,4 wiki editions; Bangladeshi conglomerate
+Bangladesh,wikipedia_brand,Transcom Group,27,4 wiki editions; Bangladeshi Conglomerates
+Bangladesh,wikipedia_brand,Aarong,28,3 wiki editions; Bangladeshi department stores specializing in Bengali ethnic wear and handicrafts
+Bangladesh,wikipedia_brand,Abul Khair Group,29,3 wiki editions; Bangladeshi conglomerate company
+Bangladesh,wikipedia_brand,Agamee Prakashani,30,"3 wiki editions; Book publisher from Dhaka, Bangladesh"
+Bangladesh,wikipedia_brand,Akij,31,3 wiki editions; Bangladeshi multinational conglomerates
+Bangladesh,wikipedia_brand,Anwar Group of Industries,32,3 wiki editions; one of the largest Bangladeshi conglomerate
+Bangladesh,wikipedia_brand,Beximco,33,3 wiki editions; largest private sector group in Bangladesh
+Bangladesh,wikipedia_brand,Bismillah Group,34,3 wiki editions; Bangladeshi company
+Bangladesh,wikipedia_brand,City Group,35,3 wiki editions; Bangladeshi conglomerate
+Bangladesh,wikipedia_brand,Concord Group,36,3 wiki editions; Bangladeshi conglomerate
+Bangladesh,wikipedia_brand,Dutch Bangla Bank,37,3 wiki editions; Private sector bank in Bangladesh
+Bangladesh,wikipedia_brand,Eskayef Bangladesh,38,3 wiki editions; Bangladeshi pharmaceutical company
+Bangladesh,wikipedia_brand,EXIM Bank,39,3 wiki editions; commercial bank in Bangladesh
+Bangladesh,wikipedia_brand,Habib Group,40,3 wiki editions; Bangladeshi conglomerate
+Bangladesh,wikipedia_brand,Jamuna Bank,41,3 wiki editions; commercial bank in Bangladesh
+Bangladesh,wikipedia_brand,Jamuna Group,42,3 wiki editions; Bangladeshi industrial conglomerate
+Bangladesh,wikipedia_brand,Khulna Shipyard,43,3 wiki editions; Bangladeshi state owned shipyard company
+Bangladesh,wikipedia_brand,Navana Group,44,3 wiki editions; Bangladeshi conglomerate
+Bangladesh,wikipedia_brand,Orion Group,45,3 wiki editions; Bangladeshi industrial conglomerate
+Bangladesh,wikipedia_brand,Padma Oil Company,46,"3 wiki editions; oil company, Bangladesh"
+Bangladesh,wikipedia_brand,PRAN-RFL Group,47,"3 wiki editions; Bangladeshi conglomerate specializing in multinational consumer goods, agribusiness & plastic products"
+Bangladesh,wikipedia_brand,Prime Bank Limited,48,3 wiki editions; private commercial bank in Bangladesh
+Bangladesh,wikipedia_brand,Pubali Bank,49,3 wiki editions; Private Commercial Bank in Bangladesh
+Bangladesh,wikipedia_brand,Rangs Group,50,3 wiki editions; Bangladeshi multinational conglomerate company
+Bangladesh,uspto_mark,SYMLEX VPN,1,"2 live regs, 3 classes; owner Hasan, S M Nazmul"
+Bangladesh,uspto_mark,BRAC,2,"2 live regs, 2 classes; owner BRAC"
+Bangladesh,uspto_mark,HOBBI,3,"2 live regs, 2 classes; owner Rahman, Mostafizur"
+Bangladesh,uspto_mark,CYCLO,4,"2 live regs, 2 classes; owner SIMCO Spinning & Textiles Ltd."
+Bangladesh,uspto_mark,OHIOTECH,5,"2 live regs, 2 classes; owner IQBAL, Nur Mohammad"
+Bangladesh,uspto_mark,ECOMCLIPS,6,"2 live regs, 2 classes; owner Isharify"
+Bangladesh,uspto_mark,ITREGO,7,"2 live regs, 2 classes; owner Kazi All Emran"
+Bangladesh,uspto_mark,KIKMIK,8,"2 live regs, 2 classes; owner Hassan, Muhammad Wahidul"
+Bangladesh,uspto_mark,GIFBUZ,9,"4 live regs, 1 classes; owner Brain Craft Limited"
+Bangladesh,uspto_mark,SHOHELL,10,"4 live regs, 1 classes; owner SHOHELL MIAH"
+Bangladesh,uspto_mark,WASTICKER,11,"4 live regs, 1 classes; owner Brain Craft Limited"
+Bangladesh,uspto_mark,SERVICENGINE,12,"2 live regs, 1 classes; owner ServicEngine, Ltd."
+Bangladesh,uspto_mark,WEATHERBUSTER,13,"2 live regs, 1 classes; owner CAMPEX (B.D.) LIMITED"
+Bangladesh,uspto_mark,BOMBAY SWEETS,14,"2 live regs, 1 classes; owner BOMBAY SWEETS & CO., LTD."
+Bangladesh,uspto_mark,KUTIR,15,"2 live regs, 1 classes; owner Ehsan Kazi Mohammed"
+Bangladesh,uspto_mark,VBAX,16,"2 live regs, 1 classes; owner Ebax Corporation"
+Bangladesh,uspto_mark,SEBPO,17,"2 live regs, 1 classes; owner ServicEngine Ltd."
+Bangladesh,uspto_mark,CHASHI,18,"2 live regs, 1 classes; owner SQUARE Food & Beverage Ltd."
+Bangladesh,uspto_mark,DR. JOEL'S,19,"2 live regs, 1 classes; owner MULTIMARTUS"
+Bangladesh,uspto_mark,INTELLIGENT MACHINES,20,"2 live regs, 1 classes; owner Ahad, Mohammad Oli"
+Bangladesh,uspto_mark,QINSH,21,"2 live regs, 1 classes; owner MD Ahsan Habib"
+Bangladesh,uspto_mark,PURA ESPRIT,22,"2 live regs, 1 classes; owner Habib, MD Ahsan"
+Bangladesh,uspto_mark,OXZOH,23,"2 live regs, 1 classes; owner Hossain Mdhammad Fahad"
+Bangladesh,uspto_mark,FINT: FONT KEYBOARD,24,"2 live regs, 1 classes; owner Brain Craft Limited"
+Bangladesh,uspto_mark,FYNHOM,25,"2 live regs, 1 classes; owner Tamima Tasnin"
+Bangladesh,uspto_mark,SKIN CAFE,26,"2 live regs, 1 classes; owner Skin Cafe Limited"
+Bangladesh,uspto_mark,VERIOSA,27,"2 live regs, 1 classes; owner Pulak, Md Fahid Hasan"
+Bangladesh,uspto_mark,STICKER.ME,28,"2 live regs, 1 classes; owner Brain Craft Limited"
+Bangladesh,uspto_mark,BRIGHT HOBBY,29,"2 live regs, 1 classes; owner JUNAYED, TANVEER"
+Bangladesh,uspto_mark,OPXUR,30,"2 live regs, 1 classes; owner HELLO TECHNOLOGIES"
+Bangladesh,uspto_mark,WIDGETHUB,31,"2 live regs, 1 classes; owner Rahman, Mohammad Shahidur"
+Bangladesh,uspto_mark,MOM NUTRIX,32,"2 live regs, 1 classes; owner Jewel Farazi"
+Bangladesh,uspto_mark,ZENN ARC,33,"2 live regs, 1 classes; owner Kazi Azharul Islam Samin"
+Bangladesh,uspto_mark,POSTPACE,34,"2 live regs, 1 classes; owner Md Muntasir Rashid"
+Bangladesh,uspto_mark,SNM APPARELS,35,"2 live regs, 1 classes; owner Abdullah Al Masum"
+Bangladesh,uspto_mark,RYEMOG,36,"2 live regs, 1 classes; owner RAHMAN  , MD MIZANUR"
+Bangladesh,uspto_mark,SAZZAD,37,"2 live regs, 1 classes; owner Hossain, Md Sazzad"
+Bangladesh,uspto_mark,ZENN VERSE,38,"2 live regs, 1 classes; owner Syed Mohammad Jahed Hossain"
+Bangladesh,uspto_mark,ZENNSIO,39,"2 live regs, 1 classes; owner MD Moin Uddin"
+Bangladesh,uspto_mark,WEFLIXX,40,"2 live regs, 1 classes; owner Mahamudul Hasan"
+Bangladesh,uspto_mark,VIVARELIX,41,"2 live regs, 1 classes; owner Md. Mosiur Rahman Talukder"
+Bangladesh,uspto_mark,EMBRACE YOUR BUMP,42,"2 live regs, 1 classes; owner Junayed, Tanveer"
+Bangladesh,uspto_mark,MAHIRAA,43,"2 live regs, 1 classes; owner Junayed, Tanveer"
+Bangladesh,uspto_mark,REDCARD VPN,44,"2 live regs, 1 classes; owner RAHAMAN, MD MAHFUZUR"
+Bangladesh,uspto_mark,KARD KINGDOM,45,"2 live regs, 1 classes; owner Haider, Mariah"
+Bangladesh,uspto_mark,AMBER TOUCH,46,"2 live regs, 1 classes; owner Islam, Sadekul"
+Bangladesh,uspto_mark,MMAMUN,47,"2 live regs, 1 classes; owner Md Foysal"
+Bangladesh,uspto_mark,FAIAZA,48,"2 live regs, 1 classes; owner Md Abul Kalam Azad"
+Bangladesh,uspto_mark,CUTY FASHION,49,"2 live regs, 1 classes; owner Ullah, Syed Ansar"
+Bangladesh,uspto_mark,JEWELAYER,50,"2 live regs, 1 classes; owner Reyazul Masud Riham"
+Bangladesh,uspto_mark,CONCY,51,"2 live regs, 1 classes; owner HAQUE MOHAMMAD ENAMUL"
+Bangladesh,uspto_mark,GIFTERY,52,"2 live regs, 1 classes; owner Faizur Rahman"
+Bangladesh,uspto_mark,HEAVENBEAUTYFI,53,"2 live regs, 1 classes; owner Nasrin, Moriom"
+Bangladesh,uspto_mark,CRYSTALVIVID,54,"2 live regs, 1 classes; owner MD ANWAR HOSSAIN"
+Bangladesh,uspto_mark,FUNZZA TOY,55,"2 live regs, 1 classes; owner Ahamed, Uzzol"
+Bangladesh,uspto_mark,WRINKZIP,56,"2 live regs, 1 classes; owner Alauddin, Md"
+Bangladesh,uspto_mark,HOOKUP SECRETS,57,"2 live regs, 1 classes; owner Mohammad, Hasib"
+Bangladesh,uspto_mark,AZEEL,58,"2 live regs, 1 classes; owner Hasib Muhammad Abdul"
+Bangladesh,uspto_mark,GUSHGALAXY,59,"2 live regs, 1 classes; owner Vhuan, Monir Hossain"
+Bangladesh,uspto_mark,GARDEVIVE,60,"2 live regs, 1 classes; owner Sultana, Tania"
+Bangladesh,uspto_mark,EVERYNEEDS,61,"2 live regs, 1 classes; owner Alimuzzaman Sajib"
+Bangladesh,uspto_mark,GARDENLOO,62,"2 live regs, 1 classes; owner Ismeta Aktar"
+Bangladesh,uspto_mark,BIZZY TOYS,63,"2 live regs, 1 classes; owner Miya, Md Shahzalal"
+Bangladesh,uspto_mark,IMAGINEMETOYS,64,"2 live regs, 1 classes; owner Rayhan, Robiul Hasan"
+Bangladesh,uspto_mark,ORVIT,65,"2 live regs, 1 classes; owner Farazi, Jewel"
+Bangladesh,uspto_mark,LANIA,66,"2 live regs, 1 classes; owner Isharify Limited"
+Bangladesh,uspto_mark,KEEKAB,67,"2 live regs, 1 classes; owner Mohammad Ali"
+Bangladesh,uspto_mark,BYTIUM,68,"2 live regs, 1 classes; owner Jobyer Ahmed"
+Bangladesh,uspto_mark,K APERAL,69,"2 live regs, 1 classes; owner AREFIN, SHAMS"
+Bangladesh,uspto_mark,THE MONK,70,"2 live regs, 1 classes; owner Shanjiban Chokroborti"
+Bangladesh,uspto_mark,SNAPKITCH,71,"2 live regs, 1 classes; owner Ahmed, Md Nasim"
+Bangladesh,uspto_mark,IVIBRATE,72,"2 live regs, 1 classes; owner Kite Games Studio LTD"
+Bangladesh,uspto_mark,BIRDBAK,73,"2 live regs, 1 classes; owner MD BORHAN BADSHA"
+Bangladesh,uspto_mark,PIXELVEGA,74,"2 live regs, 1 classes; owner Pixelvega Limited"
+Bangladesh,uspto_mark,QBITS,75,"2 live regs, 1 classes; owner Isharify Limited"
+Bangladesh,uspto_mark,VROOFIX,76,"2 live regs, 1 classes; owner Hasan, Md Mehedi"
+Bangladesh,uspto_mark,AURABITE,77,"2 live regs, 1 classes; owner Shehab, Sadik Hasan"
+Bangladesh,uspto_mark,PET ZEPHYR,78,"2 live regs, 1 classes; owner Imtiyaz, Mahin"
+Bangladesh,uspto_mark,KORKOMA,79,"2 live regs, 1 classes; owner Organic Nutrition Limited"
+Bangladesh,uspto_mark,HAPAN,80,"2 live regs, 1 classes; owner Proshenjit Kumar Kundu"
+Bangladesh,uspto_mark,POCHÉ GROUP,81,"2 live regs, 1 classes; owner Kazi Mahzuza Maysun"
+Bangladesh,uspto_mark,AGURARAPEX,82,"2 live regs, 1 classes; owner ASADUZZAMAN, MOHAMMAD"
+Bangladesh,uspto_mark,CARENSTORE,83,"2 live regs, 1 classes; owner Md Tawhid"
+Bangladesh,uspto_mark,HKNIV,84,"2 live regs, 1 classes; owner Md Bepul Hossain"
+Bangladesh,uspto_mark,CHEF HEAVENNEST,85,"2 live regs, 1 classes; owner S M EHSANUL HOQUE NOBIN"
+Bangladesh,uspto_mark,FINIPET,86,"2 live regs, 1 classes; owner Jalal, Rifat"
+Bangladesh,uspto_mark,DEHOOR BACK TO NATURE,87,"2 live regs, 1 classes; owner Nupur, Robina Islam"
+Bangladesh,uspto_mark,GENZGENJI,88,"2 live regs, 1 classes; owner Syed A Haque"
+Bangladesh,uspto_mark,WIKIRAY PETS,89,"2 live regs, 1 classes; owner S M Hamidur Rahman"
+Bangladesh,uspto_mark,XOKOMO,90,"2 live regs, 1 classes; owner Mahin Imtiyaz"
+Bangladesh,uspto_mark,HOMEYSNUG,91,"2 live regs, 1 classes; owner Ashif Mahmud"
+Bangladesh,uspto_mark,BALASI,92,"2 live regs, 1 classes; owner MD Tanvir Alam"
+Bangladesh,uspto_mark,QINHZO,93,"2 live regs, 1 classes; owner M MAHFUZ ALAM TALUKDER"
+Bangladesh,uspto_mark,FABULOUS PICK,94,"2 live regs, 1 classes; owner Md Shahin Reza"
+Bangladesh,uspto_mark,PLEXIMO,95,"1 live regs, 1 classes; owner Ebax Corporation"
+Bangladesh,uspto_mark,EOT - EXCELLENCE OF THINGS,96,"1 live regs, 1 classes; owner Ali, Syed Mahsud"
+Bangladesh,uspto_mark,GUERNISS,97,"1 live regs, 1 classes; owner Md. Tosimul Haq Rony"
+Bangladesh,uspto_mark,NEO SQUISHY,98,"1 live regs, 1 classes; owner Emon Parves"
+Bangladesh,uspto_mark,KRYZOVION,99,"1 live regs, 1 classes; owner FERDUSHI BEGUM"
+Bangladesh,uspto_mark,NASROTH,100,"1 live regs, 1 classes; owner Dress House Bangladesh"
+Bangladesh,canada_mark,RADHUNI,1,1 live regs; owner M/S. SQUARE CONSUMER PRODUCTS LTD.
+Bangladesh,canada_mark,BOMBAY SWEETS,2,"1 live regs; owner BOMBAY SWEETS & CO., LTD."
+Bangladesh,canada_mark,CYCLO,3,1 live regs; owner SIMCO Spinning & Textiles Ltd.
+Sri Lanka,wikipedia_brand,SriLankan Airlines,1,47 wiki editions; flag carrier of Sri Lanka and a member airline of the Oneworld airline alliance
+Sri Lanka,wikipedia_brand,Mihin Lanka,2,14 wiki editions; Sri Lankan low-fare airline
+Sri Lanka,wikipedia_brand,Dilmah,3,13 wiki editions; Sri Lankan brand of tea
+Sri Lanka,wikipedia_brand,Sri Lanka Broadcasting Corporation,4,11 wiki editions; Radio Ceylon turned into a public corporation
+Sri Lanka,wikipedia_brand,Dialog Axiata,5,10 wiki editions; Sri Lankan telecommunications company
+Sri Lanka,wikipedia_brand,Dialog Broadband Networks,6,10 wiki editions; Sri Lankan telecommunications company
+Sri Lanka,wikipedia_brand,FitsAir,7,7 wiki editions; Sri Lankan airline
+Sri Lanka,wikipedia_brand,Cinnamon Air,8,6 wiki editions; Sri Lankan domestic airline
+Sri Lanka,wikipedia_brand,Commercial Bank of Ceylon,9,5 wiki editions; Sri Lankan commercial bank
+Sri Lanka,wikipedia_brand,Hatton National Bank,10,5 wiki editions; Sri Lankan banking institution
+Sri Lanka,wikipedia_brand,Seylan Bank,11,5 wiki editions; publicly owned Commercial Bank in Sri Lanka
+Sri Lanka,wikipedia_brand,Aitken Spence,12,4 wiki editions; a Sri Lankan blue chip conglomerate
+Sri Lanka,wikipedia_brand,Airtel Sri Lanka,13,4 wiki editions; Sri Lankan telecommunications company
+Sri Lanka,wikipedia_brand,Ceylon Electricity Board,14,4 wiki editions; state-owned power company in Sri Lanka
+Sri Lanka,wikipedia_brand,Ceylon Petroleum Corporation,15,4 wiki editions; national oil and gas company of Sri Lanka
+Sri Lanka,wikipedia_brand,Ceylon Tobacco Company,16,4 wiki editions; Sri Lankan tobacco company
+Sri Lanka,wikipedia_brand,Mobitel,17,4 wiki editions; Sri Lankan telecommunications company
+Sri Lanka,wikipedia_brand,Sri Lanka Telecom,18,4 wiki editions; Sri Lankan telecommunications company
+Sri Lanka,wikipedia_brand,Distilleries Company of Sri Lanka,19,3 wiki editions; Sri Lankan alcoholic beverage company
+Sri Lanka,wikipedia_brand,Hemas Holdings,20,3 wiki editions; Public limited conglomerate in Sri Lanka
+Sri Lanka,wikipedia_brand,Micro Cars,21,3 wiki editions; automobile company
+Sri Lanka,wikipedia_brand,National Savings Bank,22,3 wiki editions; bank in Sri Lanka
+Sri Lanka,wikipedia_brand,People's Bank,23,3 wiki editions; state owned commercial bank in Sri Lanka
+Sri Lanka,wikipedia_brand,SupremeSAT,24,3 wiki editions; company
+Sri Lanka,wikipedia_brand,Barefoot,25,2 wiki editions; company
+Sri Lanka,wikipedia_brand,Ceylon Cold Stores,26,"2 wiki editions; Sri Lankan company which produces carbonated drinks, ice cream and processed meat products"
+Sri Lanka,wikipedia_brand,Lanka Bell,27,2 wiki editions; Sri Lankan telecommunications company
+Sri Lanka,wikipedia_brand,LAUGFS Holdings,28,2 wiki editions; Sri Lankan conglomerate
+Sri Lanka,wikipedia_brand,Melstacorp,29,2 wiki editions; Sri Lankan conglomerate
+Sri Lanka,wikipedia_brand,MTV Channel,30,2 wiki editions; Sri Lankan media company
+Sri Lanka,wikipedia_brand,Nations Trust Bank,31,2 wiki editions; Sri Lankan commercial bank
+Sri Lanka,wikipedia_brand,Richard Pieris & Company,32,2 wiki editions; one of Sri Lanka's largest conglomerates
+Sri Lanka,wikipedia_brand,Sampath Bank,33,2 wiki editions; Sri Lankan commercial banking company
+Sri Lanka,wikipedia_brand,Wijeya Newspapers,34,2 wiki editions; Sri Lankan media company
+Sri Lanka,wikipedia_brand,CameraLK,35,1 wiki editions; Sri Lankan technological company
+Sri Lanka,wikipedia_brand,Cargills,36,"1 wiki editions; Sri Lankan retail, business, and restaurant company"
+Sri Lanka,wikipedia_brand,Ceylon Biscuits Limited,37,1 wiki editions; Sri Lankan food manufacturer
+Sri Lanka,wikipedia_brand,Country Style Foods Private Limited,38,1 wiki editions; Sri Lanka beverage brand
+Sri Lanka,wikipedia_brand,Daintee,39,1 wiki editions; Sri Lankan confectionery company
+Sri Lanka,wikipedia_brand,Damro,40,1 wiki editions; Sri Lankan furniture manufacturing company
+Sri Lanka,wikipedia_brand,DFCC Bank,41,1 wiki editions; Sri Lankan commercial bank
+Sri Lanka,wikipedia_brand,Expolanka Holdings,42,1 wiki editions; Sri Lankan logistics company
+Sri Lanka,wikipedia_brand,Gateway Group,43,1 wiki editions; educational conglomerate in Sri Lanka
+Sri Lanka,wikipedia_brand,Hayleys,44,1 wiki editions; One of the largest businesses based in Sri Lanka
+Sri Lanka,wikipedia_brand,Island Tea,45,1 wiki editions; Sri Lankan tea brand
+Sri Lanka,wikipedia_brand,JAT Holdings,46,1 wiki editions; Sri Lankan paints manufacturer
+Sri Lanka,wikipedia_brand,Jetwing Hotels,47,1 wiki editions; Sri Lankan hotel chain
+Sri Lanka,wikipedia_brand,John Keells IT,48,1 wiki editions; software Company
+Sri Lanka,wikipedia_brand,John Keells Holdings,49,1 wiki editions; Sri Lankan conglomerate company
+Sri Lanka,wikipedia_brand,Maliban Biscuit Manufactories Limited,50,1 wiki editions; Leading Sri Lankan food manufacturer specializing in biscuits and dairy
+Sri Lanka,uspto_mark,THE SPICY GOURMET,1,"2 live regs, 3 classes; owner Perera, Dinesh"
+Sri Lanka,uspto_mark,MILLENNIUM POSTTRADE,2,"2 live regs, 3 classes; owner Millennium IT Software (Private) Limited"
+Sri Lanka,uspto_mark,MILLENNIUM SURVEILLANCE,3,"2 live regs, 3 classes; owner Millennium IT Software (Private) Limited"
+Sri Lanka,uspto_mark,MILLENNIUM EXCHANGE,4,"2 live regs, 3 classes; owner Millennium IT Software (Private) Limited"
+Sri Lanka,uspto_mark,HYLEYS,5,"4 live regs, 2 classes; owner Karunaratne, Hiran Ajith"
+Sri Lanka,uspto_mark,ACCIENTE,6,"2 live regs, 2 classes; owner Raveendra Raj, Adinath P"
+Sri Lanka,uspto_mark,TWINERY,7,"2 live regs, 2 classes; owner MAS HOLDINGS (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,NATURE'S SIP,8,"2 live regs, 2 classes; owner Ceylon Royal Teas (PVT) Limited"
+Sri Lanka,uspto_mark,INTELLINT,9,"2 live regs, 2 classes; owner Fortude (Pvt) Ltd."
+Sri Lanka,uspto_mark,DR. TEA,10,"2 live regs, 2 classes; owner Karunaratne, Hiran Ajith"
+Sri Lanka,uspto_mark,GAMERTECH,11,"2 live regs, 2 classes; owner MAS INNOVATION (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,ARALIYA,12,"2 live regs, 2 classes; owner D & R Exports"
+Sri Lanka,uspto_mark,DSI,13,"4 live regs, 1 classes; owner SAMSON RUBBER PRODUCTS (PVT) LTD."
+Sri Lanka,uspto_mark,THUMBSPLIT,14,"4 live regs, 1 classes; owner Wickramaratne, Kanankage Gayan"
+Sri Lanka,uspto_mark,SPRYNG,15,"3 live regs, 1 classes; owner MAS INNOVATIONS (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,CHAMI,16,"2 live regs, 1 classes; owner Ceylon Royal Tea and Supplies LLC (Sri Lanka)"
+Sri Lanka,uspto_mark,MILLENNIUM IT,17,"2 live regs, 1 classes; owner MILLENIUM IT SOFTWARE (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,MAXIFOAM,18,"2 live regs, 1 classes; owner ATG CEYLON (PVT) LIMITED"
+Sri Lanka,uspto_mark,STASSEN,19,"2 live regs, 1 classes; owner Stassen Exports Ltd."
+Sri Lanka,uspto_mark,PALM-PRO,20,"2 live regs, 1 classes; owner DIPPED PRODUCTS LIMITED"
+Sri Lanka,uspto_mark,DPL PALM-PRO,21,"2 live regs, 1 classes; owner DIPPED PRODUCTS LIMITED"
+Sri Lanka,uspto_mark,ATG,22,"2 live regs, 1 classes; owner ATG Ceylon (PVT) Limited"
+Sri Lanka,uspto_mark,ULTIMO,23,"2 live regs, 1 classes; owner MAS BRANDS EXPORTS (PRIVATE LIMITED)"
+Sri Lanka,uspto_mark,RISTON,24,"2 live regs, 1 classes; owner W.M.N. Business Systems (Pvt) Ltd."
+Sri Lanka,uspto_mark,NATURE'S HARMONY,25,"2 live regs, 1 classes; owner Karunaratne, Hiran Ajith"
+Sri Lanka,uspto_mark,BASILUR,26,"2 live regs, 1 classes; owner Basilur Tea Company (Private) Limited"
+Sri Lanka,uspto_mark,MAXICHEM,27,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MAXICUT,28,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MAXIFLEX ELITE,29,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MAXIFLEX,30,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MAXIDRY,31,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,DURATECH,32,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,LIQUITECH,33,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,ERGOTECH,34,"2 live regs, 1 classes; owner ATG Ceylon (PVT) Limited"
+Sri Lanka,uspto_mark,MAXIFLEX CUT,35,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,AL-OTUOR,36,"2 live regs, 1 classes; owner Mohamed Anver Zaki Uddeen Anverally"
+Sri Lanka,uspto_mark,MAXICUT ULTRA,37,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MAXICUT ULTRA DT,38,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MR.POD'S,39,"2 live regs, 1 classes; owner Zahir, Fathima"
+Sri Lanka,uspto_mark,AIRTECH,40,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,OLINDA,41,"2 live regs, 1 classes; owner Eswaran Brothers Exports Pvt. Ltd."
+Sri Lanka,uspto_mark,FORTUDE,42,"2 live regs, 1 classes; owner Fortude (Pvt) Ltd."
+Sri Lanka,uspto_mark,TD COLLECTIONS,43,"2 live regs, 1 classes; owner Kahawatte, Thaksilal Niroshana"
+Sri Lanka,uspto_mark,TGDJ,44,"2 live regs, 1 classes; owner Kahawatte, Thaksilal Niroshana"
+Sri Lanka,uspto_mark,TIPSON,45,"2 live regs, 1 classes; owner BASILUR TEA EXPORT (PVT) LTD."
+Sri Lanka,uspto_mark,ATG MAXIDRY,46,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,LAKMA,47,"2 live regs, 1 classes; owner KARUNARATNE, HIRAN AJITH"
+Sri Lanka,uspto_mark,IMPRA,48,"2 live regs, 1 classes; owner Imperial Teas (Pvt) Ltd"
+Sri Lanka,uspto_mark,AD-APT,49,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,THERMTECH,50,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,UDINATE,51,"2 live regs, 1 classes; owner ELECTROBEAM (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,CEYLON TEA,52,"2 live regs, 1 classes; owner Sri Lanka Tea Board"
+Sri Lanka,uspto_mark,SASHION,53,"2 live regs, 1 classes; owner Mankkaleswaran, Iyngaran"
+Sri Lanka,uspto_mark,SKARBY,54,"2 live regs, 1 classes; owner Nimalsiri Sudasingha Pathirannalage"
+Sri Lanka,uspto_mark,MAXICHEM SECURE SAFETY,55,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MAXIDRY CONTROLLED PERFORMANCE,56,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MAXICUT ASSURED PROTECTION,57,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MEERDIF,58,"2 live regs, 1 classes; owner Ajmeer Feroz, Abdul Careem"
+Sri Lanka,uspto_mark,MAXIFLEX PRECISION HANDLING,59,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,MONARA,60,"2 live regs, 1 classes; owner Thowseen, Mohamed Shumail"
+Sri Lanka,uspto_mark,INFINI.T,61,"2 live regs, 1 classes; owner HVA HOLDINGS (PVT) LTD"
+Sri Lanka,uspto_mark,LION,62,"2 live regs, 1 classes; owner Lion Brewery (Ceylon) PLC"
+Sri Lanka,uspto_mark,ACHIEVER PLUS,63,"2 live regs, 1 classes; owner ATIRE (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,MAXIDEX,64,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,ANTI-FLUSH,65,"2 live regs, 1 classes; owner MAS INNOVATION (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,EZY MASTERS,66,"2 live regs, 1 classes; owner Indika Kannangara"
+Sri Lanka,uspto_mark,MYFURTIVE,67,"2 live regs, 1 classes; owner Mohamad Minhaaj"
+Sri Lanka,uspto_mark,FERENTINO,68,"2 live regs, 1 classes; owner FERENTINO TYRE CORPORATION (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,VIROSAN,69,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,GRI FIT,70,"2 live regs, 1 classes; owner Global Rubber Industries (Pvt) Limited"
+Sri Lanka,uspto_mark,ME GARNISH,71,"2 live regs, 1 classes; owner De Alwis, Manisha Gayan"
+Sri Lanka,uspto_mark,BELE'MONNE,72,"2 live regs, 1 classes; owner Channa Monnekulame"
+Sri Lanka,uspto_mark,EAVOREND,73,"2 live regs, 1 classes; owner Chathurangani Wasundara Hulangamuwa"
+Sri Lanka,uspto_mark,TELESOLID,74,"2 live regs, 1 classes; owner ATIRE (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,CARBOGLYD,75,"2 live regs, 1 classes; owner Meraki (Private) Limited"
+Sri Lanka,uspto_mark,NISH PRODUCTS,76,"2 live regs, 1 classes; owner Jayasinghe Arachchige Don, Kasun Chinthana Jayasinghe"
+Sri Lanka,uspto_mark,KANDY BAY,77,"2 live regs, 1 classes; owner Liyana Arachchi, Liyana Arachchilage Aruna S"
+Sri Lanka,uspto_mark,PLAN FOR CHANGE,78,"2 live regs, 1 classes; owner MAS HOLDINGS (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,GRAVITYPRODUCTSLK,79,"2 live regs, 1 classes; owner Fernando, Anton"
+Sri Lanka,uspto_mark,MAXITHERM,80,"2 live regs, 1 classes; owner ATG Ceylon (Pvt) Limited"
+Sri Lanka,uspto_mark,TROPICAL GOODNESS,81,"2 live regs, 1 classes; owner Sancan Exports Lanka (PVT) LTD"
+Sri Lanka,uspto_mark,KUDAÁ,82,"2 live regs, 1 classes; owner Broadway Holdings (Pvt) Ltd"
+Sri Lanka,uspto_mark,ACHIEVER,83,"2 live regs, 1 classes; owner ATIRE (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,KENTO MAX,84,"2 live regs, 1 classes; owner RANCHAGODAGE DULAN"
+Sri Lanka,uspto_mark,URUWALA ESTATE,85,"2 live regs, 1 classes; owner Uruwala Estate"
+Sri Lanka,uspto_mark,DAFRUM,86,"2 live regs, 1 classes; owner Doole, Fathima Fahima"
+Sri Lanka,uspto_mark,THERAPY COVE,87,"2 live regs, 1 classes; owner Anne Marie K Perera"
+Sri Lanka,uspto_mark,EVOESSA,88,"2 live regs, 1 classes; owner Kamburugamuwe Loku Acharige Lalith"
+Sri Lanka,uspto_mark,RUNNER SOLID,89,"2 live regs, 1 classes; owner ATIRE (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,TRAILERSOLID,90,"2 live regs, 1 classes; owner ATIRE (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,LOADSOLID,91,"2 live regs, 1 classes; owner ATIRE (PRIVATE) LIMITED"
+Sri Lanka,uspto_mark,YORCHY,92,"2 live regs, 1 classes; owner Ishfaq Mohammed haris"
+Sri Lanka,uspto_mark,COCOMI,93,"1 live regs, 1 classes; owner Renuka Group Limited"
+Sri Lanka,canada_mark,STASSEN,1,"1 live regs; owner STASSEN EXPORTS LIMITED,"
+Sri Lanka,canada_mark,STASSEN LIQUID GOLD,2,"1 live regs; owner STASSEN EXPORTS LIMITED,"
+Sri Lanka,canada_mark,AIRLANKA,3,1 live regs; owner SriLankan Airlines Limited
+Sri Lanka,canada_mark,KINGS,4,"1 live regs; owner Jafferjee Brothers, a partnership"
+Sri Lanka,canada_mark,SINHA,5,"1 live regs; owner CEYLON BREWERY LIMITED,"
+Sri Lanka,canada_mark,DILMAH MEDAWATTE,6,"1 live regs; owner MERRILL J. FERNANDO & SONS [PVT.] LTD.,"
+Sri Lanka,canada_mark,DILMAH YATAWATTE,7,1 live regs; owner MERRILL J. FERNANDO & SONS [PVT.] LTD.
+Sri Lanka,canada_mark,DILMAH RANWATTE,8,"1 live regs; owner MERRILL J. FERNANDO & SONS [PVT.] LTD.,"
+Sri Lanka,canada_mark,DILMAH SINGLE ORIGIN TEA,9,"1 live regs; owner MERRILL J. FERNANDO & SONS [PVT.] LTD.,"
+Sri Lanka,canada_mark,DILMAH UDAWATTE,10,"1 live regs; owner MERRILL J. FERNANDO & SONS [PVT.] LTD.,"
+Sri Lanka,canada_mark,LEELA,11,1 live regs; owner Sinnadurai Ravindra operating as Leela Exports and Imports
+Sri Lanka,canada_mark,LOOK4ANY,12,"1 live regs; owner Theverathanthreege Leopold Franklyn Placidus Fernando, a Sri Lankan citizen"
+Sri Lanka,canada_mark,THE TEA NATION,13,1 live regs; owner SOUTHERN SUN TEAS (PRIVATE) LIMITED
+Sri Lanka,canada_mark,CEYLON SUN,14,1 live regs; owner SOUTHERN SUN TEAS (PRIVATE) LIMITED
+Sri Lanka,canada_mark,SRILANKAN AIRLINES,15,1 live regs; owner SriLanKan Airlines Limited
+Sri Lanka,canada_mark,BARCLAYS ENGLAND,16,1 live regs; owner Senok Tea Ceylon (Pvt) Ltd.
+Sri Lanka,canada_mark,FLYSMILES,17,1 live regs; owner SriLankan Airlines Limited
+Sri Lanka,canada_mark,IMPRA,18,1 live regs; owner IMPERIAL TEAS (PRIVATE) LIMITED
+Sri Lanka,canada_mark,ASTRUM,19,1 live regs; owner EU-RETEC PRIVATE LTD.
+Sri Lanka,canada_mark,MAXIFLEX,20,1 live regs; owner ATG Ceylon (Pvt) Limited
+Sri Lanka,canada_mark,NOVUM,21,1 live regs; owner EU-RETEC PRIVATE LTD.
+Sri Lanka,canada_mark,ATG,22,1 live regs; owner ATG Ceylon (Pvt) Limited
+Sri Lanka,canada_mark,AD-APT,23,1 live regs; owner ATG Ceylon (Pvt) Limited
+Sri Lanka,canada_mark,COCOMI,24,1 live regs; owner Renuka Group Limited
+Sri Lanka,canada_mark,JOHN KEELLS BPO,25,1 live regs; owner John Keells Holdings PLC
+Sri Lanka,canada_mark,JKBPO,26,1 live regs; owner John Keells Holdings PLC
+Sri Lanka,canada_mark,BATTLER,27,1 live regs; owner Malwatta Ajith Kapila Bandu
+Sri Lanka,canada_mark,RENUKA,28,1 live regs; owner RENUKA GROUP LIMITED
+Nepal,wikipedia_brand,Nepal Airlines,1,37 wiki editions; flag carrier airline of Nepal
+Nepal,wikipedia_brand,Yeti Airlines,2,"34 wiki editions; airline based in Kathmandu, Nepal"
+Nepal,wikipedia_brand,Buddha Air,3,31 wiki editions; Nepalese airline
+Nepal,wikipedia_brand,Nepal Rastra Bank,4,21 wiki editions; central bank of Nepal
+Nepal,wikipedia_brand,Tara Air,5,17 wiki editions; airline
+Nepal,wikipedia_brand,Sita Air,6,13 wiki editions; airline
+Nepal,wikipedia_brand,Nepal Railway Company Limited,7,12 wiki editions; rail transport company
+Nepal,wikipedia_brand,Gorkha Airlines,8,"9 wiki editions; airline based in Kathmandu, Nepal"
+Nepal,wikipedia_brand,Chaudhary Group,9,6 wiki editions; Multinational Nepalese conglomerate worldwide company
+Nepal,wikipedia_brand,Cosmic Air,10,6 wiki editions; airline
+Nepal,wikipedia_brand,Fly Yeti,11,6 wiki editions; airline
+Nepal,wikipedia_brand,Guna Airlines,12,6 wiki editions; airline based in Nepal
+Nepal,wikipedia_brand,Makalu Air,13,6 wiki editions; Flight company
+Nepal,wikipedia_brand,Ncell,14,6 wiki editions; Nepalese telecommunications company
+Nepal,wikipedia_brand,Nepal Bank Limited,15,6 wiki editions; company in Nepal
+Nepal,wikipedia_brand,Rastriya Banijya Bank,16,6 wiki editions; Class commercial bank of Nepal
+Nepal,wikipedia_brand,Nabil Bank,17,5 wiki editions; Nation's first private sector bank
+Nepal,wikipedia_brand,Nepal Investment Bank,18,5 wiki editions; bank in Nepal
+Nepal,wikipedia_brand,Agriculture Development Bank,19,4 wiki editions; company in Nepal
+Nepal,wikipedia_brand,Air Nepal International,20,4 wiki editions; airline
+Nepal,wikipedia_brand,Himalayan Bank,21,4 wiki editions; company in Nepal
+Nepal,wikipedia_brand,Hulas Motors,22,4 wiki editions; automobile manufacturer
+Nepal,wikipedia_brand,Laxmi Bank,23,4 wiki editions; company in Nepal
+Nepal,wikipedia_brand,Nepal Bangladesh Bank,24,4 wiki editions; company in Nepal
+Nepal,wikipedia_brand,Nepal SBI Bank,25,4 wiki editions; bank in Nepal
+Nepal,uspto_mark,WEAR THEIR FUTURE,1,"2 live regs, 2 classes; owner Peace Rehabilitation Center"
+Nepal,uspto_mark,PRAKASH SLIM,2,"4 live regs, 1 classes; owner Prakash Slim Pokharel"
+Nepal,uspto_mark,FLEUR,3,"4 live regs, 1 classes; owner Prashant Jain"
+Nepal,uspto_mark,PEACE WARE,4,"2 live regs, 1 classes; owner Peace Rehabilitation Center"
+Nepal,uspto_mark,RUM PUM,5,"2 live regs, 1 classes; owner Asian Thai Food (P) Ltd."
+Nepal,uspto_mark,THIRD MOMENT,6,"2 live regs, 1 classes; owner Sherpa, Trungram Gyaltrul"
+Nepal,uspto_mark,THREE MOMENT METHOD,7,"2 live regs, 1 classes; owner Sherpa, Trungram Gyaltrul"
+Nepal,uspto_mark,HIMALAYAN JAVA,8,"2 live regs, 1 classes; owner HIMALAYAN JAVA COFFEE PVT. LTD"
+Nepal,uspto_mark,PRACHWORK,9,"2 live regs, 1 classes; owner Prachar Shrestha"
+Nepal,uspto_mark,HAPPY YAK,10,"2 live regs, 1 classes; owner Kharel Sandesh"
+Nepal,uspto_mark,KBOI WELLNESS,11,"2 live regs, 1 classes; owner Ravi P Neupane"
+Nepal,uspto_mark,YARSA,12,"2 live regs, 1 classes; owner Yarsa Labs Private Limited"
+Nepal,uspto_mark,IME,13,"2 live regs, 1 classes; owner IME Ltd."
+Nepal,uspto_mark,8000 MILES TO THE CROSSROADS,14,"2 live regs, 1 classes; owner Prakash Slim Pokharel"
+Nepal,uspto_mark,CHOCOFUN,15,"2 live regs, 1 classes; owner Sujal Foods Pvt. Ltd."
+Nepal,uspto_mark,TECHOHANDY,16,"2 live regs, 1 classes; owner Sharma, Vivek"
+Nepal,uspto_mark,QUEDECO,17,"2 live regs, 1 classes; owner Misan Khanal"
+Nepal,uspto_mark,BOORUN,18,"2 live regs, 1 classes; owner KC, PARAS"
+Nepal,uspto_mark,ZENGROVE,19,"2 live regs, 1 classes; owner Rahul Shah"
+Nepal,uspto_mark,SPICELIFE,20,"2 live regs, 1 classes; owner Adhikari, Rashik"
+Nepal,uspto_mark,THE SEWING TIN,21,"2 live regs, 1 classes; owner Aditya Mishra"
+Nepal,uspto_mark,JIJIVISHA,22,"2 live regs, 1 classes; owner JIJIVISHA DESIGNS PVT. LTD"
+Nepal,uspto_mark,YAK AND CHEW,23,"2 live regs, 1 classes; owner Sujan and Sunil Packaging"
+Nepal,uspto_mark,WOOF MANDU,24,"2 live regs, 1 classes; owner Aryan Neupane"
+Nepal,uspto_mark,YESALNA,25,"2 live regs, 1 classes; owner Lama, Alina"
+Nepal,uspto_mark,BLISSLUME,26,"2 live regs, 1 classes; owner Roshis Tamang"
+Nepal,uspto_mark,JIBACCHH,27,"2 live regs, 1 classes; owner Jibachh Thakur"
+Nepal,uspto_mark,EVEREST OUTFIT,28,"2 live regs, 1 classes; owner Peak Holding"
+Nepal,uspto_mark,MYCONTEXT-AI,29,"1 live regs, 1 classes; owner Dhiraj Kumar Pokhrel"
+Nepal,canada_mark,WEPA,1,1 live regs; owner TIGER TOPS PVT. LTD.
+Bhutan,wikipedia_brand,Druk Air,1,31 wiki editions; flag carrier of the Kingdom of Bhutan
+Bhutan,wikipedia_brand,Bhutan Airlines,2,20 wiki editions; Bhutanese airline
+Bhutan,wikipedia_brand,Bhutan Broadcasting Service,3,18 wiki editions; company
+Bhutan,wikipedia_brand,Royal Monetary Authority of Bhutan,4,12 wiki editions; central bank
+Bhutan,wikipedia_brand,Taj Tashi,5,"5 wiki editions; Hotel in Thimphu, Bhutan"
+Bhutan,wikipedia_brand,Tashi Group,6,5 wiki editions; largest privately owned conglomerate of companies in Bhutan
+Bhutan,uspto_mark,BHUTANESE RED RICE,1,"2 live regs, 1 classes; owner Chharu Tshongdel"
+Bhutan,uspto_mark,HONZIN,2,"2 live regs, 1 classes; owner Shenzhen Hongjin Industrial Co., Ltd"
+Bhutan,uspto_mark,DELACOUR,3,"2 live regs, 1 classes; owner Sonam Tandin Wang"
+Maldives,uspto_mark,VELAA,1,"2 live regs, 3 classes; owner VELAA ASSET MANAGEMENT PRIVATE LIMITED"
+Maldives,uspto_mark,SALTY SETTLER,2,"2 live regs, 1 classes; owner Ahmed, Yashrib"
+Afghanistan,wikipedia_brand,Ariana Afghan Airlines,1,29 wiki editions; flag carrier airline of Afghanistan
+Afghanistan,wikipedia_brand,Kam Air,2,28 wiki editions; airline in Afghanistan
+Afghanistan,wikipedia_brand,Da Afghanistan Bank,3,22 wiki editions; central bank
+Afghanistan,wikipedia_brand,Safi Airways,4,22 wiki editions; 2007-2017 airline in Afghanistan
+Afghanistan,wikipedia_brand,Pamir Airways,5,15 wiki editions; 1995-2011 airline in Afghanistan
+Afghanistan,wikipedia_brand,New Kabul Bank,6,12 wiki editions; often attacked and corrupted bank
+Afghanistan,wikipedia_brand,Afghan Telecom,7,11 wiki editions; Afghan telecommunication company
+Afghanistan,wikipedia_brand,Afghan Film,8,9 wiki editions; film studio and film archive in Afghanistan
+Afghanistan,wikipedia_brand,Afghan Wireless,9,9 wiki editions; telecommunication company in Afghanistan
+Afghanistan,wikipedia_brand,Ariana TV,10,9 wiki editions; company
+Afghanistan,wikipedia_brand,Bakhtar Afghan Airlines,11,9 wiki editions; 1967-1988 airline in Afghanistan
+Afghanistan,wikipedia_brand,Roshan,12,8 wiki editions; communication company in Afghanistan
+Afghanistan,wikipedia_brand,Afghanistan International Bank,13,7 wiki editions; local commercial bank in Afghanistan
+Afghanistan,wikipedia_brand,Azizi Bank,14,7 wiki editions; 2nd largest commercial bank in Afghanistan
+Afghanistan,wikipedia_brand,Khyber Afghan Airlines,15,7 wiki editions; airline in Afghanistan
+Afghanistan,wikipedia_brand,Pashtany Bank,16,6 wiki editions; Afghan statutory corporation
+Afghanistan,wikipedia_brand,East Horizon Airlines,17,5 wiki editions; 2013-2017 airline in Afghanistan
+Afghanistan,wikipedia_brand,Bank-e-Millie Afghan,18,3 wiki editions; business
+Afghanistan,wikipedia_brand,First MicroFinance Bank-Afghanistan,19,3 wiki editions; bank in Afghanistan
+Afghanistan,wikipedia_brand,Moby Media Group,20,3 wiki editions; media company in Afghanistan
+Afghanistan,wikipedia_brand,Watan Group,21,3 wiki editions; company based in Afghanistan
+Afghanistan,uspto_mark,AZEZANA,1,"2 live regs, 6 classes; owner Azana Handicrafts"
+Afghanistan,uspto_mark,PETROLEROS DEL BRAVO,2,"2 live regs, 2 classes; owner Yomayra J Hernandez"
+Afghanistan,uspto_mark,DEEYAR TV,3,"2 live regs, 2 classes; owner Weera VENUS"
+Afghanistan,uspto_mark,NOVABLADE,4,"2 live regs, 2 classes; owner Corsair Memory, Inc."
+Afghanistan,uspto_mark,SAN MARCO,5,"2 live regs, 1 classes; owner Virginia Whetstone"
+Afghanistan,uspto_mark,EYEBROW PLUS,6,"2 live regs, 1 classes; owner Fardin Amiri"
+Afghanistan,uspto_mark,"TELL ME NO, WATCH ME GO",7,"2 live regs, 1 classes; owner Dowling, Holly"
+Afghanistan,uspto_mark,BLACK BLONDE,8,"2 live regs, 1 classes; owner Lauchner, Chardel"
+Afghanistan,uspto_mark,OUTSLAYER,9,"2 live regs, 1 classes; owner QUBADI, SHOAIB"
+Afghanistan,uspto_mark,NOQRA,10,"2 live regs, 1 classes; owner Ab Saboor"
+Afghanistan,uspto_mark,ARTLORDS,11,"2 live regs, 1 classes; owner Sharifi, Omaid"
+Afghanistan,uspto_mark,SHOPPY FLOOR,12,"2 live regs, 1 classes; owner Momand, Ahmad Waheed"
+Afghanistan,uspto_mark,CVVLOGS,13,"2 live regs, 1 classes; owner Ahmed, Salman"
+Afghanistan,uspto_mark,SYALEO,14,"2 live regs, 1 classes; owner Zhenping County Chenming Trading Co., Ltd."
+Afghanistan,uspto_mark,REVAGINATION,15,"2 live regs, 1 classes; owner Amit I. Patel"
+Afghanistan,uspto_mark,PROSLAYER,16,"2 live regs, 1 classes; owner Qubadi, Shoaib"
+Afghanistan,uspto_mark,MUZHDA,17,"2 live regs, 1 classes; owner Ahmad Tamim Walizada"
+Afghanistan,uspto_mark,ROBUST SOUL,18,"2 live regs, 1 classes; owner Khan, Mohammed"
+Afghanistan,uspto_mark,MINIMALIST BB,19,"2 live regs, 1 classes; owner Ho, Josephine"
+Afghanistan,uspto_mark,RÉGLAGE,20,"2 live regs, 1 classes; owner Fazel Wahed Safi"
+Afghanistan,uspto_mark,SUGAR'S GIFT,21,"2 live regs, 1 classes; owner Sugar's Gift, Inc."
+Afghanistan,uspto_mark,YOUR BRAND NEEDS AN ATTORNEY,22,"2 live regs, 1 classes; owner The Milian Legal Group PLLC."
+Afghanistan,uspto_mark,AVELASH,23,"2 live regs, 1 classes; owner Naheed Akhtar"
+Afghanistan,uspto_mark,LUXCY,24,"2 live regs, 1 classes; owner Mohammad Ferdaws"
+Afghanistan,uspto_mark,URYA,25,"2 live regs, 1 classes; owner Mohammad Ashraf Oryakhil"
+Afghanistan,uspto_mark,LOYALSORA,26,"2 live regs, 1 classes; owner Yang Fuyou"
+Afghanistan,uspto_mark,ARZILIENT,27,"2 live regs, 1 classes; owner Arzoo Hashimi"
+Afghanistan,uspto_mark,TAIL BITES,28,"2 live regs, 1 classes; owner Khalid Adil"
+Afghanistan,uspto_mark,IROVIX,29,"2 live regs, 1 classes; owner Mohammad Omer Formuly"
+Afghanistan,uspto_mark,BABEEJOY,30,"2 live regs, 1 classes; owner Shaban, Mohammad Belal"
+Afghanistan,uspto_mark,SPRAY TAN,31,"1 live regs, 1 classes; owner Nonoses Inc."
+Afghanistan,uspto_mark,SYNESTHESIA,32,"1 live regs, 1 classes; owner Andrew Kolidas"
+Afghanistan,uspto_mark,JANELIASOUL,33,"1 live regs, 1 classes; owner Janelia McNair Sanya"
+Afghanistan,uspto_mark,ZEVITRA,34,"1 live regs, 1 classes; owner Hamid Dabeer"

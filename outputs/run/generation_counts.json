@@ -1,0 +1,108 @@
+{
+  "run": {
+    "started_utc": "2026-12-18T07:10:58+00:00",
+    "seed": 42,
+    "attempts_requested": 200000,
+    "runtime_seconds": 1.9,
+    "python": "3.12.0",
+    "output_csv": "outputs/run/candidates.csv",
+    "command": "python scripts/generate.py --attempts 200000"
+  },
+  "attempted": 200000,
+  "rejected_total": 47345,
+  "rejected_by_reason": {
+    "no_candidate": 32631,
+    "length": 14714
+  },
+  "passed_filter": 152655,
+  "duplicates_removed": 69400,
+  "deduplicated": 83255,
+  "unique_by_family": {
+    "dictionary": 17555,
+    "coined": 41862,
+    "affix": 11932,
+    "blend": 3115,
+    "compound": 8791
+  },
+  "unique_by_branch": {
+    "affix_root": 11932,
+    "dictionary": 17555,
+    "compound": 8791,
+    "char_ngram": 19036,
+    "cv_phonotactic": 17657,
+    "blend": 3115,
+    "mutation": 5169
+  },
+  "unique_by_sector": {
+    "finance_and_business": 9969,
+    "consumer_lifestyle": 10358,
+    "AI_and_software": 10908,
+    "health_and_wellness": 10594,
+    "general": 9758,
+    "industrial_and_logistics": 10635,
+    "education_and_creativity": 10371,
+    "geo_space_climate": 10662
+  },
+  "attempts_by_branch": {
+    "affix_root": 36079,
+    "char_ngram": 35811,
+    "dictionary": 59912,
+    "compound": 15989,
+    "blend": 16122,
+    "cv_phonotactic": 23974,
+    "mutation": 12113
+  },
+  "passed_by_branch": {
+    "affix_root": 21730,
+    "dictionary": 59912,
+    "compound": 15341,
+    "char_ngram": 26855,
+    "cv_phonotactic": 18864,
+    "blend": 4641,
+    "mutation": 5312
+  },
+  "known_brand_reference_exact_matches_in_output": 2868,
+  "source_sizes": {
+    "dictionary_pool_words": 19038,
+    "brand_reference_names": 7674,
+    "char_model_training_names": 7674,
+    "phonestheme_onsets": 30,
+    "ending_table_entries": 690
+  },
+  "branch_weights": {
+    "dictionary": 0.3,
+    "char_ngram": 0.18,
+    "cv_phonotactic": 0.12,
+    "affix_root": 0.18,
+    "compound": 0.08,
+    "blend": 0.08,
+    "mutation": 0.06
+  },
+  "length_limits": {
+    "min_letters": 4,
+    "max_letters": 10
+  },
+  "inputs": {
+    "legacy/brandkit/out/brandable_words.csv": {
+      "sha256": "04c1a1cd641ef81517ce4bf597f4105b444237f315ab74954283588a6a038a0c",
+      "rows": 19680
+    },
+    "legacy/brandkit/out/brandable_coined.csv": {
+      "sha256": "6f186df74779aa818a4e040fc9b1d75924dd51048891f95099f223729c5d36ad",
+      "rows": 9538
+    },
+    "legacy/brandkit/models/model_a.json": {
+      "sha256": "d337b9ec7d71f08aee56e4f0913c89d1224ef4f634c0a34c690fdd308813b244"
+    },
+    "config/discovery.json": {
+      "sha256": "2fad0b87252ce61f03ee9728f02ce46521084b013dafba4d05785b64814efce7"
+    }
+  },
+  "notes": [
+    "attempted = draws. rejected = failed a-z or length check or produced no candidate. deduplicated = unique names written to candidates.csv (first-seen attempt kept).",
+    "Dictionary branch sector is the attempt's brief, not a measured relevance.",
+    "Mutation outputs are labelled family=coined, since the spelling is no longer a dictionary word.",
+    "Brand reference names are used for training and a known-name exact-match count only; they are not filtered out of the output.",
+    "No availability, trademark or commercial claim is made by this script."
+  ]
+}

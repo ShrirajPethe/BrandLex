@@ -1,0 +1,6 @@
+features,auc,n
+year + owner country,0.5587131689748757,80000
+name features only,0.5652728244184911,80000
+year + owner country + name features,0.5850099049623053,80000
+year + owner country + all letter patterns,0.5691645689622782,80000
+year + owner country + owner portfolio size,0.588028204002237,80000

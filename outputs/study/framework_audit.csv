@@ -1,0 +1,27 @@
+Framework item,Status,What exists / what is missing
+"1 Governing principles (assumptions documented, no overreach)",Done,Assumptions and limits stated per study
+2 Understand and validate,Done,"Provenance, leakage and missing values checked (S13); outliers only by inspection"
+"3 Exploratory, descriptive, association",Done,S1-S9
+"3 Inference, effect sizes, intervals",Done,"S1, S6-S9"
+3 Confirmatory,Partial,US replicates Canada; nothing was pre-registered
+3 PCA and clustering,Done,"S10, S11"
+"3 LDA, ICA, SVD, factor analysis, t-SNE, UMAP",Partial,"SVD and t-SNE in S11; LDA, ICA, factor analysis and UMAP not run"
+"3 Feature importance, interaction, explainability",Partial,Importance in S10; interactions only inside tree models
+"3 Regression, segmentation, pattern discovery",Done,"S3, S6, S9"
+3 Anomaly detection,Partial,S10 error lists only
+3 Temporal,Done,US filing trends 1980-2025 by owner location (S13)
+3 Spatial,Partial,Country-versus-country tests (S13); no sub-national maps
+"3 Spectral, multimodal (sound, logo)",Not done,No audio or image data
+"3 Benchmarking, ablation, robustness, transfer",Done,"S6, S7, S10"
+3 Scalability,Not done,Not relevant at this size
+3 Reproducibility,Partial,One command reruns S1-S14; never tested from an empty machine
+"3 Prediction, calibration, error analysis",Done,S10
+"3 Causal, counterfactual, experiment",Not done,Observational data; rating sheet is designed but has no answers
+"3 Risk, cost-benefit, Pareto, multi-criteria",Partial,"Weight sensitivity, Pareto set and priority table (S12); no monetary costs"
+"4 Baselines, controls, validation, multiple comparisons",Partial,"Corrected within each study, not across studies"
+4 Reliable primary sources and literature,Partial,Short targeted literature review from abstracts; not systematic
+5 Visual-first with five-part explanation,Partial,Charts explained; interactive candidate explorer; many tables have no caption
+6 Separate nine-part study reports,Done,Every study
+7 Synthesis and six confidence classes,Done,Master table
+8 ROI prioritisation,Partial,Priorities ranked in words with cost; not numerically scored
+"9 Executive summary, evidence table, code, gaps, six conclusions",Done,Report

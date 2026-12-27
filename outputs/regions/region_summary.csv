@@ -1,0 +1,47 @@
+culture_group,region_id,region,n,pct_english_dict,mean_len,mean_syll,n_indic_match,pct_indic_match,pct_match_in_own_language
+Marathi-Konkani,IN-MH,Maharashtra,3272.0,25.3,6.67,2.4,265.0,8.1,21.9
+Hindi heartland,IN-DL,Delhi,1439.0,27.0,6.44,2.3,165.0,11.5,75.2
+Kannada,IN-KA,Karnataka,1203.0,23.9,6.72,2.36,88.0,7.3,17.0
+Tamil,IN-TN,Tamil Nadu,871.0,28.9,6.59,2.36,78.0,9.0,35.9
+Gujarati,IN-GJ,Gujarat,620.0,19.0,6.6,2.41,67.0,10.8,28.4
+Hindi heartland,IN-HR,Haryana,594.0,20.0,6.75,2.43,42.0,7.1,50.0
+Hindi heartland,IN-UP,Uttar Pradesh,515.0,25.6,6.54,2.29,41.0,8.0,68.3
+Telugu,IN-TG,Telangana,500.0,13.8,6.83,2.53,45.0,9.0,73.3
+Punjabi,PK-PB,Punjab (Pakistan),457.0,22.8,6.51,2.29,33.0,7.2,48.5
+Sindhi-Baloch-Pashtun,PK-SD,Sindh,390.0,23.8,6.22,2.2,54.0,13.8,59.3
+Hindi heartland,IN-RJ,Rajasthan,379.0,24.0,6.96,2.45,41.0,10.8,56.1
+Bengali,IN-WB,West Bengal,306.0,28.4,6.54,2.33,26.0,8.5,30.8
+Malayali,IN-KL,Kerala,255.0,21.6,6.6,2.37,39.0,15.3,66.7
+Bengali,BD-DH,Dhaka,247.0,26.7,6.96,2.43,21.0,8.5,57.1
+Sinhala,LK-W,Western (Colombo),206.0,30.6,6.19,2.17,16.0,7.8,50.0
+Telugu,IN-AP,Andhra Pradesh,200.0,22.5,6.57,2.38,21.0,10.5,52.4
+Punjabi,IN-PB,Punjab (India),169.0,26.6,6.17,2.15,17.0,10.1,29.4
+Hindi heartland,IN-MP,Madhya Pradesh,166.0,24.1,6.57,2.31,19.0,11.4,68.4
+Hindi heartland,IN-UK,Uttarakhand,114.0,25.4,7.01,2.35,14.0,12.3,64.3
+Punjabi,IN-CH,Chandigarh,99.0,27.3,6.86,2.41,5.0,5.1,40.0
+Nepali Himalaya,NP,Nepal,90.0,28.9,6.21,2.32,27.0,30.0,55.6
+Punjabi,PK-IS,Islamabad,70.0,25.7,6.86,2.43,15.0,21.4,86.7
+Sindhi-Baloch-Pashtun,PK-KP,Khyber Pakhtunkhwa,50.0,28.0,6.26,2.16,1.0,2.0,100.0
+Bengali,BD-OT,Other Bangladesh,43.0,9.3,6.91,2.47,6.0,14.0,66.7
+Hindi heartland,IN-BR,Bihar,34.0,26.5,6.26,2.21,10.0,29.4,100.0
+Northeast,IN-AS,Assam,28.0,35.7,6.14,2.43,3.0,10.7,0.0
+Sindhi-Baloch-Pashtun,AF,Afghanistan,24.0,33.3,5.92,2.21,1.0,4.2,100.0
+Odia,IN-OD,Odisha,21.0,14.3,6.52,2.43,3.0,14.3,0.0
+Kashmir & Ladakh,IN-JK,Jammu & Kashmir,21.0,9.5,7.14,2.43,1.0,4.8,100.0
+Bengali,BD-CG,Chattogram,18.0,0.0,7.83,2.78,0.0,0.0,0.0
+Hindi heartland,IN-JH,Jharkhand,18.0,22.2,7.5,2.67,2.0,11.1,0.0
+Marathi-Konkani,IN-GA,Goa,18.0,33.3,6.33,2.39,5.0,27.8,0.0
+Hindi heartland,IN-HP,Himachal Pradesh,17.0,23.5,7.47,2.59,1.0,5.9,0.0
+Sinhala,LK-S,"South, Central & other Sinhala",16.0,37.5,5.88,2.0,1.0,6.2,0.0
+Island,MV,Maldives,13.0,53.8,6.38,2.46,0.0,0.0,0.0
+Northeast,IN-NE,Other Northeast,12.0,25.0,6.17,2.58,5.0,41.7,0.0
+Hindi heartland,IN-CG,Chhattisgarh,12.0,8.3,7.08,2.25,0.0,0.0,0.0
+Tamil,LK-NE,Northern & Eastern (Tamil),11.0,18.2,7.45,2.64,1.0,9.1,0.0
+Sindhi-Baloch-Pashtun,PK-BA,Balochistan,9.0,11.1,6.11,2.0,1.0,11.1,100.0
+Gujarati,IN-DD,"Dadra, Daman & Diu",9.0,22.2,6.33,2.67,2.0,22.2,0.0
+Tamil,IN-PY,Puducherry,6.0,0.0,5.67,2.17,2.0,33.3,100.0
+Nepali Himalaya,BT,Bhutan,6.0,16.7,6.5,2.17,3.0,50.0,0.0
+Bengali,IN-TR,Tripura,5.0,40.0,5.4,1.8,1.0,20.0,100.0
+Kashmir & Ladakh,PK-JK,Kashmir & Gilgit-Baltistan (PK),2.0,0.0,9.5,2.5,0.0,0.0,0.0
+Northeast,IN-SK,Sikkim,2.0,0.0,8.0,3.0,0.0,0.0,0.0
+Kashmir & Ladakh,IN-LA,Ladakh,1.0,0.0,6.0,2.0,1.0,100.0,0.0

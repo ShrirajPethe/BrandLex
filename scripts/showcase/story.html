@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BrandLex: the story</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("bl-theme")||"midnight"}catch(e){}</script>
+<style>
+:root{--display:"Bricolage Grotesque",Bahnschrift,system-ui,sans-serif}
+:root{--bg:#0b1020;--ink:#eef1fa;--muted:#a3adc9;--line:#26304d;--soft:#151d36;--field:#121a31;--brand:#ffb23e;--word:#7f93c4;--link:#ffc366;--s1:#3f8cf0;--s2:#e8722c;--accent:#ffb23e;--on-accent:#0b1020;color-scheme:dark}
+:root[data-theme=paper]{--bg:#ffffff;--ink:#14171f;--muted:#545d70;--line:#d9dde6;--soft:#eef1f8;--field:#ffffff;--brand:#b93c0a;--word:#52648c;--link:#a8380a;--s1:#257de0;--s2:#d95f17;--accent:#b93c0a;--on-accent:#ffffff;color-scheme:light}
+:root[data-theme=forest]{--bg:#0c1a14;--ink:#edf5ee;--muted:#9fb8a8;--line:#27402f;--soft:#14281e;--field:#10211a;--brand:#ecc15f;--word:#6fa88c;--link:#f0d184;--s1:#2f9e6e;--s2:#d9822b;--accent:#ecc15f;--on-accent:#0c1a14;color-scheme:dark}
+:root[data-theme=lagoon]{--bg:#06181f;--ink:#e8f6f8;--muted:#93b4bd;--line:#1b3f4a;--soft:#0d2630;--field:#0a2029;--brand:#5eead4;--word:#7296bd;--link:#7ef0dd;--s1:#1f9e96;--s2:#d97b3f;--accent:#5eead4;--on-accent:#06181f;color-scheme:dark}
+:root[data-theme=plum]{--bg:#1a0f24;--ink:#f6eefb;--muted:#bca9cc;--line:#3d2b4f;--soft:#28183a;--field:#201330;--brand:#ff8fa3;--word:#9d8dcc;--link:#ffabba;--s1:#7577e6;--s2:#d6557a;--accent:#ff8fa3;--on-accent:#1a0f24;color-scheme:dark}
+:root[data-theme=clay]{--bg:#2a130e;--ink:#fbefe8;--muted:#d0aea2;--line:#55302a;--soft:#3a1d16;--field:#321812;--brand:#ffc078;--word:#c59689;--link:#ffd09a;--s1:#4a8fd9;--s2:#d9822b;--accent:#ffc078;--on-accent:#2a130e;color-scheme:dark}
+:root[data-theme=marigold]{--bg:#f7f6f2;--ink:#1c1d21;--muted:#585a61;--line:#dddbd3;--soft:#efede6;--field:#fffefb;--brand:#d66a00;--word:#0b6b2b;--link:#000080;--s1:#d66a00;--s2:#0b6b2b;--accent:#d66a00;--on-accent:#ffffff;color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--display);scrollbar-color:var(--line) var(--bg)}
+nav{position:fixed;inset:0 0 auto;z-index:5;display:flex;gap:18px;overflow-x:auto;padding:14px 24px;background:linear-gradient(var(--bg) 55%,transparent);white-space:nowrap;font-size:14.5px;scrollbar-width:none}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--ink)}nav b{margin-right:auto}
+#film{position:relative;height:1000vh}#stage{position:sticky;top:0;height:100svh;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.line{position:absolute;left:6vw;right:6vw;bottom:8vh;max-width:640px;opacity:0;will-change:transform,opacity;text-shadow:0 0 18px var(--bg),0 0 8px var(--bg)}
+.line h1,.line h2{margin:0 0 10px;font-size:clamp(34px,6vw,76px);letter-spacing:-.03em;line-height:1.02}
+.line p{margin:0;font-size:clamp(16px,1.6vw,20px);color:var(--ink);max-width:48ch}
+main{max-width:1060px;margin:0 auto;padding:0 24px 140px}main>section{padding-top:64px}main>section>h2{font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;margin:0 0 18px}
+#themes{position:fixed;right:12px;bottom:12px;z-index:6;display:flex;gap:2px;align-items:center;padding:4px 6px;border:1px solid var(--line);border-radius:99px;background:var(--field)}
+#themes span{font-size:13px;color:var(--muted);padding:0 8px;min-width:6.4em}
+#themes button{width:32px;height:32px;min-height:0;padding:0;border:2px solid transparent;border-radius:50%;background:none;display:grid;place-items:center}
+#themes i{width:20px;height:20px;border-radius:50%;border:1px solid #8888}
+#themes button[aria-pressed=true]{border-color:var(--ink)}
+@media (max-width:720px){#themes span{display:none}#themes button{width:40px;height:40px}.line{bottom:12vh}}
+@media (prefers-reduced-motion:reduce){.line{will-change:auto}}
+</style></head><body>
+<nav><b>BrandLex</b><a href="#answer">Answer</a><a href="#findings">Findings</a><a href="#rules">Rules</a><a href="#examples">Examples</a><a href="#reports">Reports</a><a href="#candidates">Names</a><a href="#sources">Sources</a><a href="atlas.html">Atlas view</a></nav>
+<div id="themes" role="group" aria-label="Colour combination"><span></span><button type="button" data-t="midnight" title="Midnight" aria-label="Midnight colours"><i style="background:linear-gradient(135deg,#0b1020 50%,#ffb23e 50%)"></i></button><button type="button" data-t="paper" title="Paper" aria-label="Paper colours"><i style="background:linear-gradient(135deg,#ffffff 50%,#b93c0a 50%)"></i></button><button type="button" data-t="forest" title="Forest" aria-label="Forest colours"><i style="background:linear-gradient(135deg,#0c1a14 50%,#ecc15f 50%)"></i></button><button type="button" data-t="lagoon" title="Lagoon" aria-label="Lagoon colours"><i style="background:linear-gradient(135deg,#06181f 50%,#5eead4 50%)"></i></button><button type="button" data-t="plum" title="Plum" aria-label="Plum colours"><i style="background:linear-gradient(135deg,#1a0f24 50%,#ff8fa3 50%)"></i></button><button type="button" data-t="clay" title="Clay" aria-label="Clay colours"><i style="background:linear-gradient(135deg,#2a130e 50%,#ffc078 50%)"></i></button><button type="button" data-t="marigold" title="Marigold" aria-label="Marigold colours"><i style="background:linear-gradient(135deg,#ff9933 50%,#0b6b2b 50%)"></i></button></div>
+<div id="film"><div id="stage"><canvas aria-hidden="true"></canvas>
+  <div class="line"><h1>When does a word become a brand?</h1><p>Scroll. The words on screen are the material: listed brand names in bold, everyday words in a quieter colour.</p></div>
+  <div class="line"><h2>Brands spell differently.</h2><p>From letter sequences alone, a held-out brand name can be told from an ordinary word with AUC <b class="n-auc"></b>. 0.50 would be guessing.</p></div>
+  <div class="line"><h2>Watch the endings.</h2><p>Brand names end in a, o, i, x and k far more often than everyday words do.</p></div>
+  <div class="line"><h2>Kind of name, small gap.</h2><p>US renewal: one dictionary word <b class="n-r0"></b>, one invented word <b class="n-r1"></b>. After adjustment the gaps are small.</p></div>
+  <div class="line"><h2>Owners pick pleasant words.</h2><p>One step up in rated pleasantness goes with 53% more trademark owners. An association, not proof of cause.</p></div>
+  <div class="line"><h2>Which name is better? Nobody has said.</h2><p>No human ratings have been collected. Preference, memory and trust are still unknown.</p></div>
+  <div class="line"><h2>So screen, then ask people.</h2><p><b class="n-c"></b> candidates scored. The full record follows: every finding, rule, example and source.</p></div>
+</div></div>
+<main>
+  <section id="answer"><h2>The answer so far</h2><div data-r="charts"></div><div data-r="answer"></div></section>
+  <section id="findings"><h2>Findings and analysis</h2><p class="caution">Fourteen studies with objective, method, results, limits and follow-up.</p><div data-r="findings"></div><div data-r="synthesis"></div></section>
+  <section id="rules"><h2>Every rule</h2><div data-r="rules"></div><div data-r="tests"></div></section>
+  <section id="examples"><h2>Examples</h2><h3>Given in the two reports</h3><div data-r="given"></div><h3>Index of every example name</h3><div data-r="names"></div></section>
+  <section id="reports"><h2>The reports in full</h2><div data-r="reports"></div></section>
+  <section id="candidates"><h2>Candidate names</h2><div data-r="candidates"></div></section>
+  <section id="sources"><h2>Sources</h2><div data-r="sources"></div></section>
+</main>
+<script src="data.js"></script><script src="charts.js"></script><script src="shared.js"></script>
+<script>
+const D=BL,R=BLR,$$=s=>[...document.querySelectorAll(s)];
+$$('[data-r]').forEach(e=>e.innerHTML=R[e.dataset.r]());
+R.wire(document.body,(view,id,name)=>name?R.find(name):R.reveal(id));
+document.querySelector('.n-auc').textContent=D.nums.auc;
+document.querySelector('.n-r0').textContent=D.nums.renewal[0][1]+'%';
+document.querySelector('.n-r1').textContent=D.nums.renewal[1][1]+'%';
+document.querySelector('.n-c').textContent=D.cands.length.toLocaleString('en-US');
+
+/* the film: the same words take a new shape in each scene */
+const cv=document.querySelector('canvas'),ctx=cv.getContext('2d'),film=document.getElementById('film'),lines=$$('.line');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const brands='nike sony ikea zara oppo vivo aviva otto audi kia tata lego visa uber hulu roku asda puma fila etsy yahoo zomato ola nykaa flipkart amul tesla nokia canon xerox kodak pepsi fanta lux axe dove volvo ferrari gucci prada lenovo asus acer ducati subaru honda mazda casio seiko bosch ebay zoom slack figma vimeo lyft bolt nova arla barilla nutella kinder mango cola celio tanishq titan bata'.split(' ');
+const words='time people year water house school family music garden window paper river mountain friend letter story table light morning evening market street village forest animal doctor winter summer number system problem question answer reason moment country city power money change order price point result study work room door book food road tree stone glass bread milk salt rain cloud wind fire earth field hand head heart voice word name line side part place case week month night day'.split(' ');
+const top100=D.cands.slice(0,28).map(c=>c[0]);
+let W,H,h,P=[],shapes=[];
+const rnd=(i,k)=>{const x=Math.sin(i*127.1+k*311.7)*43758.5453;return x-Math.floor(x)};
+function build(){
+  const dpr=Math.min(devicePixelRatio,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  const small=W<720, B=small?brands.slice(0,56):brands, V=small?words.slice(0,56):words;
+  P=[...B.map(t=>({t,b:1})),...V.map(t=>({t,b:0}))];
+  h=Math.max(200,Math.min(...lines.map(l=>l.offsetTop))-70-48);
+  const top=70, at=(x,y,a=1,s=1)=>({x:x*W,y:top+y*h,a,s});
+  const column=(list,x,w,cols)=>(p,i)=>{const k=list.indexOf(p);const rows=Math.ceil(list.length/cols);return at(x+(k%cols+.5)*w/cols,(Math.floor(k/cols)+.5)/rows)};
+  const bs=P.filter(p=>p.b), ws=P.filter(p=>!p.b);
+  shapes=[];
+  shapes.push(P.map((p,i)=>at(.04+rnd(i,1)*.92,rnd(i,2),.35+rnd(i,3)*.6,.8+rnd(i,4)*.7)));
+  const L=column(ws,.03,.44,small?3:5), Rg=column(bs,.53,.44,small?3:5);
+  shapes.push(P.map((p,i)=>p.b?Rg(p,i):L(p,i)));
+  const ends=['a','o','i','x','k'], seen={};
+  const rows=Math.max(8,Math.floor(h/21)), total=e=>bs.filter(p=>p.t.endsWith(e)).length;
+  shapes.push(P.map((p,i)=>{const e=ends.indexOf(p.t.slice(-1));if(e<0||!p.b)return at(rnd(i,5),rnd(i,6),.07,.8);const n=seen[e]=(seen[e]||0)+1;const cols=Math.ceil(total(ends[e])/rows), k=n-1;return at(.1+e*.2+(Math.floor(k/rows)-(cols-1)/2)*.085,1-(k%rows+1)/rows,1,1.05)}));
+  const ren=D.nums.renewal.map(r=>r[1]), fill=[0,0,0,0];
+  shapes.push(P.map((p,i)=>{const r=i%4;const per=Math.round(ren[r]/(small?5:3));const n=fill[r]++;if(n>=per)return at(rnd(i,7),rnd(i,8),.06,.8);const cols=small?5:13;return at(.04+(n%cols)*(.92/cols)+.02,.1+r*.24+Math.floor(n/cols)*.07,1,.95)}));
+  const sweet='garden music friend family light water house morning summer story heart book'.split(' ');
+  shapes.push(P.map((p,i)=>{const k=sweet.indexOf(p.t);return k<0?at(.04+rnd(i,9)*.92,rnd(i,10),.1,.8):at(.2+(k%3)*.3,.12+Math.floor(k/3)*.24,1,small?1.4:2)}));
+  const q=document.createElement('canvas');q.width=200;q.height=200;const g=q.getContext('2d');g.font='700 190px sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('?',100,105);
+  const px=g.getImageData(0,0,200,200).data, pts=[];for(let y=0;y<200;y+=9)for(let x=0;x<200;x+=9)if(px[(y*200+x)*4+3]>128)pts.push([x,y]);
+  const size=Math.min(W*.7,h*1.15);
+  shapes.push(P.map((p,i)=>{if(i>=pts.length*1)return at(rnd(i,11),rnd(i,12),.06,.8);const [x,y]=pts[Math.floor(i*pts.length/Math.min(P.length,pts.length))%pts.length];return{x:W/2+(x-100)/200*size,y:top+h/2+(y-100)/200*size,a:.9,s:.75}}));
+  const cols=small?3:4;
+  shapes.push(P.map((p,i)=>i<top100.length?Object.assign(at((i%cols+.5)/cols,(Math.floor(i/cols)+.5)/Math.ceil(top100.length/cols),1,1.25),{t:top100[i]}):at(rnd(i,13),rnd(i,14),0,.8)));
+  draw();
+}
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2, clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+let s=0,goal=0,last=0,C={};
+function paint(){const c=getComputedStyle(document.documentElement);C={brand:c.getPropertyValue('--brand'),word:c.getPropertyValue('--word'),ink:c.getPropertyValue('--ink'),link:c.getPropertyValue('--link'),font:getComputedStyle(document.body).fontFamily}}
+function draw(time=0){
+  if(!shapes.length)return;
+  const n=shapes.length-1, i=Math.min(n-1,Math.floor(s)), f=s-i, t=ease(clamp((f-.35)/.5));
+  ctx.clearRect(0,0,W,H);ctx.textAlign='center';ctx.textBaseline='middle';
+  const base=W<720?11.5:15;
+  P.forEach((p,k)=>{const a=shapes[i][k],b=shapes[i+1][k],swirl=Math.sin(t*Math.PI)*40*(rnd(k,15)-.5);
+    const drift=still?0:Math.sin(time/1400+k)*3;
+    const x=a.x+(b.x-a.x)*t+swirl, y=a.y+(b.y-a.y)*t+drift+swirl*.6, alpha=a.a+(b.a-a.a)*t;
+    if(alpha<.02)return;
+    ctx.globalAlpha=alpha;ctx.font=`${p.b?700:400} ${base*(a.s+(b.s-a.s)*t)}px ${C.font}`;
+    const label=(t>.5?b.t:a.t)||p.t; ctx.fillStyle=(a.t||b.t)?C.link:p.b?C.brand:C.word;ctx.fillText(label,x,y);});
+  ctx.globalAlpha=1;
+  if(i===2&&t<.5||i===1&&t>=.5){ctx.fillStyle=C.ink;ctx.font=`700 ${W<720?18:28}px sans-serif`;['a','o','i','x','k'].forEach((e,j)=>ctx.fillText('-'+e,(.1+j*.2)*W,70+h+24));}
+  if(i===3&&t<.5||i===2&&t>=.5){ctx.textAlign='left';ctx.fillStyle=C.ink;ctx.font=`700 ${W<720?11:14}px sans-serif`;D.nums.renewal.forEach((r,j)=>ctx.fillText(`${r[0]}  ${r[1]}%`,.04*W,70+h*(.045+j*.24)));}
+  lines.forEach((el,j)=>{const d=s-j, o=j===0?clamp(1-(d-.3)/.25):j===lines.length-1?clamp((d+.3)/.25):clamp(1-(Math.abs(d)-.3)/.2);el.style.opacity=o;el.style.transform=`translateY(${-d*40}px)`;el.style.visibility=o?'visible':'hidden'});
+}
+function read(){const r=film.getBoundingClientRect();goal=clamp(-r.top/(r.height-innerHeight))*(shapes.length-1)}
+function loop(now){const dt=Math.min(64,now-last||16);last=now;read();s=still?goal:goal+(s-goal)*Math.exp(-dt/140);if(film.getBoundingClientRect().bottom>0)draw(now);requestAnimationFrame(loop)}
+const dots=$$('#themes button'),label=document.querySelector('#themes span');
+function theme(n){if(!dots.some(b=>b.dataset.t===n))n='midnight';document.documentElement.dataset.theme=n;dots.forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===n));label.textContent=dots.find(b=>b.dataset.t===n).title;try{localStorage.setItem('bl-theme',n)}catch(e){}paint();draw()}
+dots.forEach(b=>b.addEventListener('click',()=>theme(b.dataset.t)));theme(document.documentElement.dataset.theme);
+addEventListener('resize',build);document.fonts.ready.then(build);build();read();s=goal;draw();requestAnimationFrame(loop);
+window.bltest=v=>{scrollTo(0,v/(shapes.length-1)*(film.offsetHeight-innerHeight));read();s=goal;draw()};
+if(location.hash)setTimeout(()=>R.reveal(location.hash.slice(1)),100);
+</script></body></html>

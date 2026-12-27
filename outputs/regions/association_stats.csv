@@ -1,0 +1,5 @@
+stat,value,dof,p,n_cells,cramers_v
+chi-square culture_group x matched language,1086.1,322.0,1.6e-83,4829.0,0.127
+share of matched names whose matched language(s) include a language of their own region (observed),0.454,,,,
+same share when region labels are shuffled among matched names (mean of 1000),0.359,,,,
+permutation p (share >= observed),0.0,,,,

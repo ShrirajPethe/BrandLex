@@ -1,0 +1,49 @@
+tier,family,n
+A_brand_list,(none),852
+A_brand_list,Latin,617
+A_brand_list,Proto-Indo-European,375
+A_brand_list,Greek,199
+A_brand_list,French,125
+A_brand_list,Germanic,124
+A_brand_list,Middle English,103
+A_brand_list,Old English,93
+A_brand_list,German,82
+A_brand_list,Norse,40
+A_brand_list,Italian,36
+A_brand_list,Dutch,27
+B_trademark_or_product,(none),8739
+B_trademark_or_product,Latin,3050
+B_trademark_or_product,Proto-Indo-European,1281
+B_trademark_or_product,Middle English,887
+B_trademark_or_product,Greek,880
+B_trademark_or_product,French,798
+B_trademark_or_product,Germanic,583
+B_trademark_or_product,Old English,505
+B_trademark_or_product,German,240
+B_trademark_or_product,Norse,155
+B_trademark_or_product,Italian,146
+B_trademark_or_product,Dutch,129
+C_domain_only,(none),986
+C_domain_only,Latin,227
+C_domain_only,Greek,107
+C_domain_only,Middle English,72
+C_domain_only,Proto-Indo-European,64
+C_domain_only,French,61
+C_domain_only,Germanic,33
+C_domain_only,Old English,24
+C_domain_only,German,17
+C_domain_only,Norse,10
+C_domain_only,Italian,7
+C_domain_only,Arabic,5
+D_legal_only,(none),2726
+D_legal_only,Latin,607
+D_legal_only,French,192
+D_legal_only,Middle English,187
+D_legal_only,Greek,178
+D_legal_only,Proto-Indo-European,161
+D_legal_only,Germanic,83
+D_legal_only,Old English,80
+D_legal_only,German,30
+D_legal_only,Norse,22
+D_legal_only,Dutch,21
+D_legal_only,Celtic,16

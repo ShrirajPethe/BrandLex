@@ -1,0 +1,17 @@
+tier,pos,n
+A_brand_list,n,2139
+A_brand_list,v,430
+A_brand_list,a,417
+A_brand_list,r,52
+B_trademark_or_product,n,12517
+B_trademark_or_product,a,3597
+B_trademark_or_product,v,2250
+B_trademark_or_product,r,400
+C_domain_only,n,1139
+C_domain_only,a,341
+C_domain_only,v,162
+C_domain_only,r,38
+D_legal_only,n,2717
+D_legal_only,a,1157
+D_legal_only,v,430
+D_legal_only,r,181

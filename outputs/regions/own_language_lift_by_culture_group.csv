@@ -1,0 +1,16 @@
+culture_group,n_matched,own_observed,own_expected_by_shuffle,lift
+Hindi heartland,335,0.681,0.342,1.99
+Marathi-Konkani,270,0.215,0.328,0.66
+Kannada,88,0.17,0.287,0.59
+Tamil,81,0.37,0.394,0.94
+Punjabi,70,0.514,0.392,1.31
+Gujarati,69,0.275,0.301,0.91
+Telugu,66,0.667,0.436,1.53
+Sindhi-Baloch-Pashtun,57,0.614,0.419,1.47
+Bengali,54,0.463,0.342,1.35
+Malayali,39,0.667,0.392,1.7
+Nepali Himalaya,30,0.5,0.577,0.87
+Sinhala,17,0.471,0.583,0.81
+Northeast,8,0.0,0.32,0.0
+Odia,3,0.0,0.365,0.0
+Kashmir & Ladakh,2,0.5,0.297,1.68

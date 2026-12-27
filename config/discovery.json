@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "min_letters": 4,
+  "max_letters": 10,
+  "min_syllables": 1,
+  "max_syllables": 3,
+  "shortlist_size": 1000,
+  "per_family_fraction": {"dictionary": 0.35, "affix": 0.22, "coined": 0.25, "blend": 0.09, "compound": 0.09},
+  "exclude_known_dictionary_brand": true,
+  "max_nearest_brand_similarity": 88,
+  "tlds": ["com", "ai", "in", "io"],
+  "domain_lookup_limit": 100,
+  "domain_delay_seconds": 2,
+  "full_generation": {"seeds_per_brief": 3, "coined_per_brief": 25000, "initial_attempt_target": 1000000},
+  "briefs": {
+    "general": ["orbit", "spark", "forge"],
+    "AI_and_software": ["signal", "think", "flow"],
+    "geo_space_climate": ["terra", "atlas", "orbit"],
+    "finance_and_business": ["value", "trust", "ledger"],
+    "consumer_lifestyle": ["bloom", "glow", "nest"],
+    "health_and_wellness": ["calm", "vital", "balance"],
+    "education_and_creativity": ["learn", "craft", "spark"],
+    "industrial_and_logistics": ["forge", "swift", "cargo"]
+  }
+}

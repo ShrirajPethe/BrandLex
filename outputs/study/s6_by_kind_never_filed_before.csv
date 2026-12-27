@@ -1,0 +1,5 @@
+kind,size,mean
+one dictionary word,3102,0.4574468085106383
+one invented word,42581,0.4494962541978817
+phrase of dictionary words,44703,0.40493926582108586
+phrase with an invented word,32814,0.4061985737794844

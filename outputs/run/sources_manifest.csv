@@ -1,0 +1,77 @@
+source,url,path,size_bytes,sha256,license_note,retrieval_status
+CMUdict,https://github.com/cmusphinx/cmudict,,,,check license,registry_entry_only; no local copy verified; registry status: legacy used
+WordNet,https://wordnet.princeton.edu/,,,,check attribution,registry_entry_only; no local copy verified; registry status: legacy used
+wordfreq,https://github.com/rspeer/wordfreq,,,,check data licenses,registry_entry_only; no local copy verified; registry status: legacy used
+Warriner VAD,https://github.com/JULIELab/XANEW,,,,check original norms licensing,registry_entry_only; no local copy verified; registry status: legacy used
+Brysbaert norms,https://github.com/bodowinter/iconicity_ratings,,,,check individual sources,registry_entry_only; no local copy verified; registry status: legacy used
+YC OSS,https://github.com/yc-oss/api,,,,check terms and provenance,registry_entry_only; no local copy verified; registry status: legacy used; GitHub repo verified
+Simple Icons,https://github.com/simple-icons/simple-icons,,,,check license; not logo use,registry_entry_only; no local copy verified; registry status: legacy used
+S&P/Fortune/US listings,https://github.com/datasets/s-and-p-500-companies,,,,legacy fetch_data.py contains exact sources,registry_entry_only; no local copy verified; registry status: legacy used
+Brand Pitt,https://aclanthology.org/L12-1395/,,,,verify corpus availability/license,registry_entry_only; no local copy verified; registry status: planned
+IPhOD,https://www.iphod.com/download/,,,,review commercial reuse constraints,registry_entry_only; no local copy verified; registry status: planned
+SUBTLEX,https://github.com/words/subtlex-word-frequencies,,,,verify source terms,registry_entry_only; no local copy verified; registry status: planned
+English Sublexical Toolkit,https://doi.org/10.3758/s13428-024-02395-3,,,,verify implementation/license,registry_entry_only; no local copy verified; registry status: planned
+Wiktionary,https://dumps.wikimedia.org/,,,,attribution/share-alike review,registry_entry_only; no local copy verified; registry status: planned
+Wikidata,https://www.wikidata.org/wiki/Wikidata:Database_download,,,,use structured dump/query limits,registry_entry_only; no local copy verified; registry status: planned
+USPTO Trademark Case Files,https://www.uspto.gov/ip-policy/economic-research/research-datasets/trademark-case-files-dataset,,,,bulk data; verify schema/version,registry_entry_only; no local copy verified; registry status: planned
+Open Food Facts,https://world.openfoodfacts.org/data,,,,database license,registry_entry_only; no local copy verified; registry status: planned
+Tranco,https://tranco-list.eu/,,,,not sales; check terms,registry_entry_only; no local copy verified; registry status: planned
+NameBio,https://api.namebio.com/docs/,,,,authorized API only; sales-only bias,registry_entry_only; no local copy verified; registry status: planned
+Atom,https://www.atom.com/,,,,permission/authorized access; asks not sales,registry_entry_only; no local copy verified; registry status: planned
+BrandBucket,https://www.brandbucket.com/,,,,permission/authorized access,registry_entry_only; no local copy verified; registry status: planned
+ICANN CZDS,https://czds.icann.org/,,,,approval; absence != availability,registry_entry_only; no local copy verified; registry status: planned
+IANA RDAP bootstrap,https://data.iana.org/rdap/dns.json,,,,respect rate limits,registry_entry_only; no local copy verified; registry status: script supplied; not live tested
+WIPO Brand Database,https://branddb.wipo.int/,,,,no unauthorized automated querying,registry_entry_only; no local copy verified; registry status: manual only
+IP India,https://ipindia.gov.in/,,,,respect access rules,registry_entry_only; no local copy verified; registry status: manual only
+Human preference data,local study,,,,consent and privacy,registry_entry_only; no local copy verified; registry status: planned
+local_file,,inputs/chatgpt_baseline_candidates.csv,11294,49ace81bad37d7b28ec0fe7ec27d343e797b9b90fc7d3b36dc1ebf2280c5ab6d,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,research/CONSOLIDATED_RESEARCH.md,8330,c37e8bc0916d0135343ed9c95bbcbcc37e1c255481398f97329ad564f78169b2,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,research/DATASET_REGISTRY.csv,2793,f95ef5266e45e36f753c8c3a7c869aa212344fea4641ea0842ab0f7182b121f3,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,research/originals/Brandable names research.html,127434,010f2940137647bc0436550cdd4708b807648ac1a72e48d3a61eea187a0258a2,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,research/originals/Brandable names research.md,23982,14fb7f35c53b381b4c81a5738e8119d258af9f592d25a1197597b1dfb48b115b,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,research/originals/Brandable.md,7142,660e9489de8c78e34a8310b3ebb8397b96b9e02a832d3b50dfb1b0a5e4fca9e7,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,research/originals/Gemini-Programmatic Brand Naming-20261218-1222.md,17112,83df74a6d7df6587b7b3f2fc19e63545a0039e414a951355cb8debd968c2fa02,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,config/discovery.json,980,2fad0b87252ce61f03ee9728f02ce46521084b013dafba4d05785b64814efce7,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,scripts/domains.py,3414,0d6500a5f278c346434b84bd43aab9607181d80edbc20cb08c1ba5f3bd4b769e,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,scripts/expand.py,2035,c7160db7ccfa402f1628e00b5e9f267ec4795e04a6c2658570c70fed1ff3fad2,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,scripts/generate.py,19222,039dcf48f1b6f4f1a0a971027b00dcbd9384f2ed2ea3128ac64c42fc69c57d4c,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,scripts/make_colab_zip.py,1863,0698fcc87ec33f9c604d6dea36d2a5e32dd6e21a0bfd6418ead9fdc5e03673b7,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,scripts/manifest.py,6422,08bc4bd8f35f5b8d7b7a020400fc58016ca0f557df0d1ee7f25c51ad738a4dca,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,scripts/rank.py,21355,e52c3f07c34310e7df697ccccb49de5993fa2096fef8ea596ea2e94e22a24d30,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,scripts/report.py,10150,d5eae39f87673e0a90e72deaeacd0abb114f7cdc28eec130dd7284fcaeacc444,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,scripts/shortlist.py,6339,a46a289ff9c5057231b253ad884fd9ad85b2fbfc936a093679d6238df1e66c61,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/chatgpt/brandability_baseline.py,4429,f50d8bc229d101f06a3767d1ff7f1957c4077a15354c0bd179733c2dbc249883,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/out/brandable_coined.csv,1937738,6f186df74779aa818a4e040fc9b1d75924dd51048891f95099f223729c5d36ad,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/out/brandable_words.csv,3582134,04c1a1cd641ef81517ce4bf597f4105b444237f315ab74954283588a6a038a0c,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/models/model_a.json,33268,d337b9ec7d71f08aee56e4f0913c89d1224ef4f634c0a34c690fdd308813b244,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/models/model_b.json,3398,4d10967107df3f5ab2959d693ca371c85b9e7475115b6948b46df0b422d8fc45,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/brand_vs_word_logit.csv,1399,84b7898ea9444973ac90a2cf087a83f2b8de28f0fc68ea20d73a0c0cb90bc3f8,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/compare_features.csv,15943,59ac82133754fde3ca4691ac5cec8ffb316a7ae07f4f12c2e7318c47fd08166c,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/composition_counts.csv,313,b8483a15fc28a4c26d0f2c0fe34da7b8eef9262cc00c5cef940961acf9b1260d,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/composition_pct.csv,356,48dc1aa915a682b535c2c2cd5cd6781dd7ee6e843106af7a4f6a1139799b71c2,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/dictword_concreteness_quintiles.csv,336,9697dfb5f99c63cf7c386e404ec7a5642f33bd6899e8397d34f4fbf7cf4f76d5,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/dictword_frequency_bands.csv,448,286a0313198f8638b831985ff34628e7f125248d9e6e2c6784e921a36a8803b1,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/dictword_logit.csv,1155,407c83a9f6c015faa1092ae216f57b7471eb64e446cad1f8b72714361b54423a,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/dictword_pos_lift.csv,223,6fbdc6b842b9c8e9eedd37614eb123238da8c0c1ff46bd7cdff2b613f40adc0b,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/dictword_semantic_lift.csv,3108,3853aeba9fb6658308b6aa56109b6725d6248c1a0c612831427855914f57ab60,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/dictword_valence_quintiles.csv,332,9aa415444b03ccbdcd60b3ba5201d504ff3e1d7ad58e15a2eea1c164a62bbd66,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/letter_lifts.csv,19635,a12d683ca237d50b9a21be121c45bd45ddfc8ae79e9bd7f785b1abb72baea3de,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/model_a_coefficients.csv,841,b2f5926d9df6106ccc6819106b0b81b69ea8226bc5e613e1d1a3c7e6e55f8f45,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/model_b_coefficients.csv,587,e5744f65d07adda1853e9231e5fbd2e437b571ebf7d124378647c264a1342e45,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/renames_transitions.csv,312,0d0f5942902327af1dd5ecfa596efca5e0c1accacd8268d2d23af8c1cf66901b,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/yc_by_type.csv,391,726b5786fd433b21daf8284c3ffca16a7bc26da77478134e3424225976414e8d,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/yc_outcomes.csv,4337,abc26129b3491ae87551cca8522d850892b3ab4f8cd539ee4a178fb75bfb0915,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/dictionary_build.json,316,08bd636aead97265b0d23a6e04788f1a29a320dd120a1325bde516fc4f694b32,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/renames_summary.json,1646,8eeb3663398c1840aa1cbe6946907d7a1bf862355b4df19faf7ba181e1c6021e,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/summary.json,747,6f922323400aad19fb32b21c42549576a7fa30a952514f5bdb794ba9886d7c56,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,legacy/brandkit/results/validation.json,676,8a2d1be2e6a95f61a4d86fde047dcf5dade5ed848948dd2e8515203e7d362317,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/ranked_pool.csv,5612194,91ace3bc48192ae9c49dc358b3531ad1683804b36eb4753ca2d60d06e90acc8b,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/shortlist.csv,221653,7901812a88f06bc1090088b87a37f8012faabfb5500fa157ed1a27b95eea0511,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/top_100.csv,22280,173d99886fa383713ec2cf782d1d2ed306443f3fa83ba59bbb2049cf08017c80,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/top_30.csv,6850,cf24d4b0a9d2398059b81c43d0ca59dc822965d90004fa568d8ccaf31b80495d,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/top_affix.csv,142409,60c839070c2f25eb0ce8d0bef0d051fe3e0b3f62b8d98adc32de17481fc5cff5,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/top_blend.csv,2,7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/top_coined.csv,152694,b4b18da200a35540b4c8e4ecbdc49c2c1b1dd63a369e0735f7473369d797b3e2,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/top_compound.csv,2,7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/top_dictionary.csv,132650,10705cde0698b992707041f9bef9865ac879ae8c35da0ec3c4018e7bab230bcd,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local
+local_file,,outputs/run_summary.json,2043,ace5f8f1c581f87b212b6eafaeae8023b1cc8405e6ae6ad8eeb17a08670c5651,project file; upstream terms per DATASET_REGISTRY.csv where derived,present_local

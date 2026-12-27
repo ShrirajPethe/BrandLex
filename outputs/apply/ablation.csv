@@ -1,0 +1,5 @@
+dimension,weight,rank_correlation_without_it,top100_kept_without_it
+brandlike,0.3,0.6144597719009817,15
+uncrowded,0.3,0.6263174034471587,28
+ease,0.25,0.8044229305858164,17
+travel,0.15,0.9142029380131296,47

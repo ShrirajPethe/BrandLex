@@ -1,0 +1,2 @@
+candidates,old_shortlist,excluded_exact_rude,flagged_for_review,flagged_in_top100,excluded_listed_brand,pareto,robust_top100,train_brands,train_words,median_model_sd,filed_in_us,listed_name_any_tier,no_exact_use,top100_no_exact_use
+19857,1000,0,2880,7,760,176,24,24468,23397,0.09857169989774307,12194,9700,7278,97

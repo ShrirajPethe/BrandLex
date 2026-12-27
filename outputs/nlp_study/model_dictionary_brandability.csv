@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,base_rate,n,n_pos,cv
+hand_features,0.76,0.646,0.366,8292,3038,GroupKFold5 by first-3-letter group
+char_ngrams,0.752,0.61,0.366,8292,3038,GroupKFold5 by first-3-letter group
+hand+char,0.81,0.695,0.366,8292,3038,GroupKFold5 by first-3-letter group

@@ -1,0 +1,12 @@
+{
+  "brand_dict_n": 2259,
+  "nonbrand_dict_n": 55648,
+  "coined_compound_brands_n": 7494,
+  "membership_roc_auc_group_cv": 0.8612401076163049,
+  "membership_pr_auc_group_cv": 0.17407994576842004,
+  "prevalence": 0.039010827706494895,
+  "eligible_unique": 9326,
+  "etymology_loaded": true,
+  "etym_coverage_brand_dict": 0.9991146525011066,
+  "etym_coverage_nonbrand": 0.9822814836112709
+}

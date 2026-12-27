@@ -1,0 +1,15 @@
+cluster,n,pct_tierA,pct_dict,mean_len,top_ngrams,top_country_lift,examples
+0,8365,0.174,0.042,8.15,le s  es le  e  es  ss  le,IE:2.4;AU:2.0;NZ:2.0;MX:1.9,hrkyle brightsales iclear adlegg lossless noodleswap labsbears donable
+1,6129,0.2,0.068,8.24,r  er  er ter te ter  der de,AT:4.0;NZ:2.8;TW:2.2;DK:2.1,flexnumber railrider busybutter niera topster vmreader hakmar neefeaer
+2,9422,0.186,0.034,7.87,in k  n  in  ra  i  in tr,BR:3.0;NO:2.6;TW:2.2;DK:1.9,padblock inventoria avatek transporeon grandedrama ufind trusnack dapin
+3,4756,0.204,0.034,8.09,ne ne  e  one ine  ne on  n,FR:1.9;ES:1.9;IT:1.8;NL:1.8,venuetune chungjungone integrastone nemixa benefinol dronneke penned scoutline
+4,9506,0.176,0.024,7.07,o  io on on  n  ion io  to,FX:9.5;BR:3.1;MX:2.8;IT:2.5,meddo ourashero erento obalo ovanviso ivanbenno jukuko tormento
+5,9082,0.193,0.038,7.64, s  sa  so sa  su  se so su,FX:13.4;NO:2.6;IN:2.3;FI:2.2,sooyos sunflow superformance safavieh sirctom szyckjyxgs sects slonpol
+6,8052,0.192,0.038,7.83,ro  r pr re  re pro  pr  ro,RU:6.6;PL:4.5;DK:2.2;ES:2.1,chromoptix reichel ragupel reusch davitronix gxcror radiocuba capmetro
+7,57129,0.166,0.03,7.18,a  e   a t  s  an l   b,FX:7.4;RS:5.0;SA:4.5;PH:4.1,quarq andrews buzzantium appalcart canatite qade larabee witful
+8,6864,0.165,0.012,7.0,i  mi  m  mi ni ni  ai ai ,IT:4.3;IN:2.5;SG:2.0;JP:1.7,elamish beleki hzgekai noomi mizalsa odesfuzi ancqmi ouchiii
+9,6015,0.188,0.037,8.64,st sta  st st  ta est t  ast,AT:2.5;NL:2.3;DK:2.1;SE:2.1,ultherapist starlackc pvstar scratchstakes autostep carbalyst psssssst fanstreet
+10,7420,0.116,0.047,7.45,y  ay  ly  ty  ay ly ty ry ,HK:1.2;CN:1.2;AU:1.1;GB:1.0,zoxkoy alertify createbay bihensay bavy tenacity howhy tinderdry
+11,2595,0.127,0.04,8.72,ng ng  g  ing in ing  ang ang ,KR:1.8;CN:1.2;HK:1.2;UNK:1.2,wning song linzong jiesening auraliving cocarting billingsgate fiahng
+12,4703,0.179,0.009,6.88, k ka  ka ki  ki ko  ko  ke,PL:7.8;ES:2.0;JP:1.9;UNK:1.6,kur kbtpmtl kedlibedi kamarg keepcake kisspapa ezysnacka kimoku
+13,5190,0.211,0.039,8.03,co  co  c con com cor eco ec,BR:5.1;BE:2.7;MX:2.6;IT:2.2,nopoco conray commerzbank yibaocom argancoco beconta colgate ciolcce

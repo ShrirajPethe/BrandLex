@@ -1,0 +1,12 @@
+model,roc_auc,pr_auc,base_rate,n,task
+hand,0.76,0.646,0.366,8292,dictionary words: curated brand vs matched non-brand
+hand+char,0.81,0.695,0.366,8292,dictionary words: curated brand vs matched non-brand
+phon_morph_numeric_only,0.73,0.582,0.366,8292,dictionary words: curated brand vs matched non-brand
+hand+phon_morph_numeric,0.784,0.669,0.366,8292,dictionary words: curated brand vs matched non-brand
+hand+char+phon_ngrams+morphs+numeric,0.816,0.7,0.366,8292,dictionary words: curated brand vs matched non-brand
+length_only,0.683,0.666,0.506,16000,coined curated brands vs char-trigram pseudo-words (50:50)
+char_ngrams,0.901,0.903,0.506,16000,coined curated brands vs char-trigram pseudo-words (50:50)
+phon_morph_numeric,0.754,0.739,0.506,16000,coined curated brands vs char-trigram pseudo-words (50:50)
+phone_ngrams,0.761,0.759,0.506,16000,coined curated brands vs char-trigram pseudo-words (50:50)
+morph_tokens,0.814,0.806,0.506,16000,coined curated brands vs char-trigram pseudo-words (50:50)
+all,0.907,0.906,0.506,16000,coined curated brands vs char-trigram pseudo-words (50:50)

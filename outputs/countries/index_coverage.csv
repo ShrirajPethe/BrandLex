@@ -1,0 +1,44 @@
+country,index,found,kept,target,note
+United States,S&P 500,503,50,50,OK
+India,NIFTY 50,50,50,50,OK
+United Kingdom,FTSE 100,100,50,50,OK
+Germany,DAX,40,40,40,OK
+France,CAC 40,40,40,40,OK
+Japan,Nikkei 225,0,0,50,fewer than target
+China,SSE 50,50,50,50,OK
+Hong Kong,Hang Seng,85,50,50,OK
+South Korea,KOSPI 200,10,10,50,fewer than target
+Australia,S&P/ASX 50,49,49,50,fewer than target
+Canada,S&P/TSX 60,60,50,50,OK
+Switzerland,SMI,20,20,20,OK
+Spain,IBEX 35,35,35,35,OK
+Italy,FTSE MIB,40,40,40,OK
+Netherlands,AEX,25,25,25,OK
+Sweden,OMXS30,30,30,30,OK
+Norway,OBX,25,25,25,OK
+Denmark,OMXC25,25,25,25,OK
+Finland,OMXH25,25,25,25,OK
+Belgium,BEL 20,40,20,20,OK
+Austria,ATX,20,20,20,OK
+Poland,WIG20,0,0,20,fewer than target
+Brazil,Ibovespa,0,0,50,fewer than target
+Mexico,S&P/BMV IPC,0,0,35,HTTPError
+Singapore,STI,30,30,30,OK
+South Africa,FTSE/JSE Top 40,40,40,40,OK
+Turkey,BIST 30,0,0,30,fewer than target
+Israel,TA-35,0,0,35,fewer than target
+Taiwan,TAIEX,0,0,50,fewer than target
+Thailand,SET50,0,0,50,fewer than target
+Malaysia,FBM KLCI,30,30,30,OK
+Indonesia,IDX30,0,0,30,HTTPError
+Philippines,PSEi,0,0,30,ValueError
+Egypt,EGX 30,0,0,30,fewer than target
+Saudi Arabia,TASI,0,0,50,HTTPError
+New Zealand,NZX 50,50,50,50,OK
+Ireland,ISEQ 20,20,20,20,OK
+Portugal,PSI,16,16,20,fewer than target
+Greece,FTSE/ATHEX Large Cap,25,25,25,OK
+Russia,MOEX,0,0,50,fewer than target
+Argentina,S&P Merval,0,0,20,fewer than target
+Chile,IPSA,0,0,30,HTTPError
+UAE,ADX/DFM,0,0,20,HTTPError

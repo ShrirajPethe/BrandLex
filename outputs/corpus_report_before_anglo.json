@@ -1,0 +1,20 @@
+{
+ "union_rows": 12492984,
+ "clean_unique_keys": 8716191,
+ "by_source": {
+  "companies_house_uk": 5693357,
+  "uspto": 4875525,
+  "tranco_top1m": 1000000,
+  "cipo_canada": 428007,
+  "open_food_facts": 410764,
+  "usda_branded_foods": 35744,
+  "wikipedia": 19116,
+  "kit_brand_names": 16354,
+  "wikidata_brands": 7880,
+  "wikidata_south_asia_orgs": 5322,
+  "stock_index": 915
+ },
+ "multi_source_keys": 374408,
+ "in_trademark_and_brand_list": 14279,
+ "single_word_keys": 2608909
+}

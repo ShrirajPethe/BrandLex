@@ -1,0 +1,4 @@
+metric,value
+15-way accuracy (en + 13 langs... on random 80/20 split),0.545
+Indic-vs-(English+foreign+pinyin) ROC AUC,0.96
+Indo-Aryan vs Dravidian accuracy (Indic words only),0.8

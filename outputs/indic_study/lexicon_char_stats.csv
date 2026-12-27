@@ -1,0 +1,14 @@
+lang,family,n,asp_per_char,retro_per_char,long_v_per_char
+bn,Indo-Aryan,5000,0.0391,0.0203,0.0254
+gu,Indo-Aryan,5000,0.0426,0.0619,0.1384
+hi,Indo-Aryan,5000,0.0308,0.0349,0.1549
+kn,Dravidian,2331,0.0164,0.0718,0.0755
+ml,Dravidian,5000,0.0166,0.0583,0.0762
+mr,Indo-Aryan,5000,0.0387,0.0798,0.1422
+ne,Indo-Aryan,1984,0.0398,0.036,0.1293
+pa,Indo-Aryan,5000,0.0376,0.0588,0.1656
+sa,Indo-Aryan,5000,0.0354,0.0454,0.0795
+si,Indo-Aryan,1101,0.0059,0.0424,0.0772
+ta,Dravidian,5000,0.0,0.0678,0.0712
+te,Dravidian,5000,0.017,0.0547,0.0816
+ur,Indo-Aryan,5000,0.0149,0.0139,0.1551

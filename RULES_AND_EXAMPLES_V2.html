@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>BrandLex: RULES AND EXAMPLES V2</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>body{max-width:60rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1c1d21;background:#f7f6f2}a{color:#000080}table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #dddbd3;padding:.35rem .6rem;text-align:left;vertical-align:top}pre,code{background:#efede6}pre{padding:.7rem;overflow-x:auto}img{max-width:100%}header{display:none}</style>
+</head>
+<body>
+<p><a href="index.html">BrandLex home</a></p>
+<h1 id="rules-and-examples-version-2">Rules and examples, version 2</h1>
+<p>38 rules, each with its sources and names from the stored data. <a
+href="RULES_AND_EXAMPLES.html">Version 1</a> is unchanged.</p>
+<p><strong>An example shows that a name has the feature, not that the
+feature made it succeed.</strong> A source supports the rule, not the
+examples chosen for it.</p>
+<p><strong>How far the sources were checked:</strong> papers found by
+this project were mostly read as abstracts or summaries. Sources that
+came with Source 1 were not opened or re-read. Source 1's in-text
+markers could not be tied to its numbered list, so its sources are
+attached to rules by topic.</p>
+<h2 id="a-test-order-for-one-name">A test order for one name</h2>
+<p>Taken from Source 1's pre-brand test and mapped to the rules
+here.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Question</th>
+<th>Rules</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Do competitors need this word to say what the product is?</td>
+<td>L1</td>
+<td>Stop</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Does it describe quality, purpose, ingredient or place?</td>
+<td>L2</td>
+<td>Stop or weak</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Can it come to mean "which company", not "what thing"?</td>
+<td>L1, L7</td>
+<td>Stop</td>
+</tr>
+<tr>
+<td>4</td>
+<td>How far is the dictionary meaning from the category?</td>
+<td>L3, M1</td>
+<td>Strategy</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Is there room to build your own associations?</td>
+<td>M2, M3, L4</td>
+<td>Strategy</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Can people hear, say, spell and recall it?</td>
+<td>F1 to F9, S1 to S10</td>
+<td>Advantage</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Will it still fit new products and places?</td>
+<td>M2, M5</td>
+<td>Strategy</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Is it free to use in your class and country?</td>
+<td>L4, L5, L6</td>
+<td>Stop</td>
+</tr>
+</tbody>
+</table>
+<h2 id="found-in-this-study">Found in this study</h2>
+<h3
+id="b1-brand-names-use-less-ordinary-letter-sequences-than-english-words-auc-078-050-is-guessing">B1.
+Brand names use less ordinary letter sequences than English words (AUC
+0.78; 0.50 is guessing)</h3>
+<p><em>Evidence: Tested in this study</em><br />
+<strong>Sources:</strong> <a href="#src1">[1]</a></p>
+<ul>
+<li><strong>Candidates scoring most brand-like:</strong> finumet,
+sonetil, cervix, palabus, stredigi, bulantab</li>
+<li><strong>Candidates scoring most word-like:</strong> hissing,
+ranting, gassing, surging, hitting, beating</li>
+</ul>
+<h3
+id="b2-us-brand-names-end-in-a-o-or-i-d036-and-use-rare-letters-d041-more-than-english-words">B2.
+US brand names end in a, o or i (d=0.36) and use rare letters (d=0.41)
+more than English words</h3>
+<p><em>Evidence: Tested; differs by language</em><br />
+<strong>Sources:</strong> <a href="#src2">[2]</a></p>
+<ul>
+<li><strong>Ends a, o, i: listed US brands:</strong> davita, crayola,
+funko, pepsi, aquafina, chata</li>
+<li><strong>Rare letters: listed US brands:</strong> clorox, qualcomm,
+davita, sandisk, zoetis, ametek</li>
+</ul>
+<h3 id="b3-some-letter-pairs-are-much-more-common-in-brand-names">B3.
+Some letter pairs are much more common in brand names</h3>
+<p><em>Evidence: Tested in this study (^ is the start, $ the
+end)</em><br />
+<strong>Sources:</strong> <a href="#src3">[3]</a></p>
+<ul>
+<li><strong>a$: 12.0% of brands, 4.8% of words:</strong> cipla, agora,
+nova, puma, aqua</li>
+<li><strong>o$: 7.9% of brands, 2.6% of words:</strong> isro, lenovo,
+wipro, argo, bento</li>
+<li><strong>x$: 3.1% of brands, 0.5% of words:</strong> amartex,
+phoenix, netflix, alex, clorox</li>
+<li><strong>i$: 4.8% of brands, 1.7% of words:</strong> bisleri, maxi,
+audi, bianchi, mitsubishi</li>
+<li><strong>k$: 3.4% of brands, 1.5% of words:</strong> zoracook, blink,
+block, autodesk, brunswick</li>
+<li><strong>ko: 1.5% of brands, 0.3% of words:</strong> celkon, dakota,
+koala, kodak, nikon</li>
+</ul>
+<h3
+id="b4-thing-words-become-brands-more-often-142x-adjectives-less-065x">B4.
+Thing words become brands more often (1.42x); adjectives less
+(0.65x)</h3>
+<p><em>Evidence: Tested in this study</em><br />
+<strong>Sources:</strong> <a href="#src4">[4]</a></p>
+<ul>
+<li><strong>Object words used by companies:</strong> china, box, mine,
+station, trump, block</li>
+<li><strong>Adjectives used by companies:</strong> open, general,
+united, black</li>
+</ul>
+<h3
+id="b5-pleasant-words-are-chosen-by-more-trademark-owners-53-per-step-of-one-standard-deviation">B5.
+Pleasant words are chosen by more trademark owners (+53% per step of one
+standard deviation)</h3>
+<p><em>Evidence: Tested in this study; association only</em><br />
+<strong>Sources:</strong> <a href="#src5">[5]</a></p>
+<ul>
+<li><strong>Most chosen words (US):</strong> sidewinder, sentinel,
+eclipse, millennium, titan, guardian, revolution, pinnacle</li>
+</ul>
+<h3
+id="b6-us-renewal-differs-a-little-by-name-type-one-dictionary-word-39-one-invented-word-34-phrases-29">B6.
+US renewal differs a little by name type: one dictionary word 39%, one
+invented word 34%, phrases 29%</h3>
+<p><em>Evidence: Tested; after adjustment the gaps are small</em><br />
+<strong>Sources:</strong> <a href="#src6">[6]</a></p>
+<ul>
+<li><strong>One dictionary word: listed brands:</strong> lotus,
+marathon, max, nova</li>
+<li><strong>One invented word: listed brands:</strong> havells, itc,
+ktm, starbucks</li>
+</ul>
+<p>These are examples of each type, not marks known to have been
+renewed. After adjustment, one invented word renews slightly more often
+than one dictionary word.</p>
+<h3 id="b7-text-that-is-filed-or-listed-less-often-is-less-crowded">B7.
+Text that is filed or listed less often is less crowded</h3>
+<p><em>Evidence: Tested (renewal effect small)</em><br />
+<strong>Sources:</strong> <a href="#src7">[7]</a> <a
+href="#src6">[6]</a> <a href="#src8">[8]</a></p>
+<ul>
+<li><strong>No identical US or Canada filing: candidates:</strong>
+sealant, videlit, omprode, sonetil, flanta, stimet</li>
+<li><strong>Filed many times: candidates:</strong> fusion, genesis,
+apex, impact, halo, sentinel</li>
+</ul>
+<h2 id="sound">Sound</h2>
+<h3
+id="s1-front-vowels-suggest-small-light-fast-back-vowels-big-heavy-strong">S1.
+Front vowels suggest small, light, fast; back vowels big, heavy,
+strong</h3>
+<p><em>Evidence: Moderate</em><br />
+<strong>Sources:</strong> <a href="#src9">[9]</a> <a
+href="#src10">[10]</a> <a href="#src11">[11]</a> <a
+href="#src12">[12]</a> <a href="#src13">[13]</a></p>
+<ul>
+<li><strong>Front: listed brands:</strong> algorithms, intel,
+caterpillar, maxi, nvidia</li>
+<li><strong>Front: candidates:</strong> kradek, privis, fintenta,
+intecta</li>
+<li><strong>Back: listed brands:</strong> microsoft, walmart, vodafone,
+argo, concord</li>
+<li><strong>Back: candidates:</strong> postro, cogrol, carmare,
+cortisone</li>
+</ul>
+<h3
+id="s2-voiced-consonants-sound-strong-or-harsh-voiceless-sound-mild">S2.
+Voiced consonants sound strong or harsh; voiceless sound mild</h3>
+<p><em>Evidence: Moderate</em><br />
+<strong>Sources:</strong> <a href="#src14">[14]</a></p>
+<ul>
+<li><strong>Voiced: listed brands:</strong> godrej, indigo, jumbo,
+nvidia, vivo</li>
+<li><strong>Voiced: candidates:</strong> vermend, bromide, drivel,
+boredom</li>
+<li><strong>Voiceless: listed brands:</strong> tesla, microsoft, smart,
+titan, cactus</li>
+<li><strong>Voiceless: candidates:</strong> clanta, sustel, prelark,
+finumet</li>
+</ul>
+<h3 id="s3-fricatives-sound-smaller-faster-and-softer-than-stops">S3.
+Fricatives sound smaller, faster and softer than stops</h3>
+<p><em>Evidence: Weak</em><br />
+<strong>Sources:</strong> <a href="#src15">[15]</a></p>
+<ul>
+<li><strong>Fricative: listed brands:</strong> hermes, samsung, siemens,
+southern, sunrise</li>
+<li><strong>Fricative: candidates:</strong> finsang, fiviver, finsen,
+vivelven</li>
+<li><strong>Stop: listed brands:</strong> target, caterpillar,
+continental, concord, patagonia</li>
+<li><strong>Stop: candidates:</strong> tectre, kradek, intecta,
+coterd</li>
+</ul>
+<h3 id="s4-round-or-spiky-sound-should-match-the-product-shape">S4.
+Round or spiky sound should match the product shape</h3>
+<p><em>Evidence: Moderate as perception, weak for brands</em><br />
+<strong>Sources:</strong> <a href="#src16">[16]</a> <a
+href="#src17">[17]</a></p>
+<ul>
+<li><strong>Round: listed brands:</strong> jumbo, rainbow, vodafone,
+admiral, ball</li>
+<li><strong>Round: candidates:</strong> vermend, mensema, soluble,
+bromide</li>
+<li><strong>Spiky: listed brands:</strong> cactus, cartier, capri, epic,
+express</li>
+<li><strong>Spiky: candidates:</strong> tectre, privis, stitra,
+ticti</li>
+</ul>
+<h3 id="s5-a-consonant-or-rhyme-repeated-aloud-raises-liking">S5. A
+consonant or rhyme repeated aloud raises liking</h3>
+<p><em>Evidence: Moderate</em><br />
+<strong>Sources:</strong> <a href="#src18">[18]</a> <a
+href="#src19">[19]</a></p>
+<ul>
+<li><strong>Repeated onset: listed brands:</strong> titan, continental,
+samsung, vivo, adidas</li>
+<li><strong>Repeated onset: candidates:</strong> stanta, stinta,
+mensema, fintenta</li>
+</ul>
+<p>Only repeated syllable onsets are checked here, not rhyme.</p>
+<h3
+id="s6-feminine-form-2-syllables-later-stress-vowel-ending-raises-warmth">S6.
+Feminine form (2+ syllables, later stress, vowel ending) raises
+warmth</h3>
+<p><em>Evidence: Moderate</em><br />
+<strong>Sources:</strong> <a href="#src20">[20]</a></p>
+<ul>
+<li><strong>Matches all three: listed brands:</strong> ferrari, diana,
+accenture, adobe, apache</li>
+<li><strong>Matches all three: candidates:</strong> femanta, retrara,
+calastra, fiviver</li>
+</ul>
+<p>Weaker for practical or male-targeted products. Conflicts with F2
+(short).</p>
+<h3 id="s7-consonant-onset-and-vowel-ending-raise-liking">S7. Consonant
+onset and vowel ending raise liking</h3>
+<p><em>Evidence: Weak (pseudowords)</em><br />
+<strong>Sources:</strong> <a href="#src21">[21]</a></p>
+<ul>
+<li><strong>Both: listed brands:</strong> godrej, metro, delta, nike,
+tesla</li>
+<li><strong>Both: candidates:</strong> clanta, postro, bantro,
+stanta</li>
+</ul>
+<h3 id="s8-a-nasal-ending-sounds-masculine-and-less-warm">S8. A nasal
+ending sounds masculine and less warm</h3>
+<p><em>Evidence: Weak</em><br />
+<strong>Sources:</strong> <a href="#src22">[22]</a></p>
+<ul>
+<li><strong>Ends in M, N or NG: listed brands:</strong> orion, amazon,
+blackstone, elan, marathon</li>
+<li><strong>Ends in M, N or NG: candidates:</strong> bitumen, frion,
+flogeon, kualken</li>
+</ul>
+<h3 id="s9-an-initial-plosive-helps-memory-of-unfamiliar-brands">S9. An
+initial plosive helps memory of unfamiliar brands</h3>
+<p><em>Evidence: Weak, small</em><br />
+<strong>Sources:</strong> <a href="#src23">[23]</a> <a
+href="#src24">[24]</a> <a href="#src25">[25]</a></p>
+<ul>
+<li><strong>Starts with a stop: listed brands:</strong> delta, target,
+blackstone, bosch, diana</li>
+<li><strong>Starts with a stop: candidates:</strong> prelark, bantro,
+testro, cogrol</li>
+</ul>
+<p>A study of 480 brands found no overall effect.</p>
+<h3
+id="s10-a-sound-cluster-that-already-carries-a-meaning-can-lend-it-to-an-invented-name-if-it-suits-the-product">S10.
+A sound cluster that already carries a meaning can lend it to an
+invented name, if it suits the product</h3>
+<p><em>Evidence: Moderate (experiments on invented names)</em><br />
+<strong>Sources:</strong> <a href="#src26">[26]</a> <a
+href="#src13">[13]</a></p>
+<ul>
+<li><strong>gl- (light): listed brands:</strong> globe, glencore,
+globus, glade</li>
+<li><strong>gl- (light): candidates:</strong> gliont, globular, glib,
+glycol</li>
+<li><strong>fl- (movement): listed brands:</strong> flex, flow, flower,
+flux</li>
+<li><strong>fl- (movement): candidates:</strong> flanta, flogeon,
+flione, flowchart</li>
+<li><strong>sn- (nose and mouth): listed brands:</strong> snap,
+snickers, snowflake, snam</li>
+<li><strong>sn- (nose and mouth): candidates:</strong> snobby, snotty,
+snowmobile, sneeze</li>
+<li><strong>sw- (sweeping movement): listed brands:</strong> swarovski,
+swerve, swift, swiss</li>
+<li><strong>sw- (sweeping movement): candidates:</strong> swadind,
+swinta, swini, swiri</li>
+</ul>
+<p>The meanings given for each cluster are the usual linguistics
+description. Matching is by spelling only.</p>
+<h2 id="spelling-and-fluency">Spelling and fluency</h2>
+<h3 id="f1-easy-to-pronounce-more-liking-and-trust">F1. Easy to
+pronounce: more liking and trust</h3>
+<p><em>Evidence: Strong in lab</em><br />
+<strong>Sources:</strong> <a href="#src27">[27]</a> <a
+href="#src28">[28]</a> <a href="#src29">[29]</a> <a
+href="#src30">[30]</a></p>
+<ul>
+<li><strong>Familiar sound pattern, rated easy: candidates:</strong>
+sustel, sealant, stinta, omprode, testro</li>
+<li><strong>Unusual start or end cluster (check aloud):
+candidates:</strong> none: no stored name has this</li>
+</ul>
+<p>A proxy. Confirm with three or more readers.</p>
+<h3
+id="f2-short-at-most-7-letters-and-3-syllables-more-warmth-and-trust-not-memory">F2.
+Short (at most 7 letters and 3 syllables): more warmth and trust, not
+memory</h3>
+<p><em>Evidence: Moderate</em><br />
+<strong>Sources:</strong> <a href="#src31">[31]</a> <a
+href="#src32">[32]</a> <a href="#src28">[28]</a></p>
+<ul>
+<li><strong>Short: listed brands:</strong> arvind, metro, apple, nike,
+everest</li>
+<li><strong>Long: listed brands:</strong> blackberrys, arcelormittal,
+progressive, blockbuster, astrazeneca</li>
+</ul>
+<h3
+id="f3-familiar-words-are-liked-more-the-memory-effect-depends-on-the-task">F3.
+Familiar words are liked more; the memory effect depends on the
+task</h3>
+<p><em>Evidence: Weak</em><br />
+<strong>Sources:</strong> <a href="#src33">[33]</a> <a
+href="#src34">[34]</a> <a href="#src35">[35]</a></p>
+<ul>
+<li><strong>Common word (Zipf above 4.5): listed brands:</strong> apple,
+smart, amazon, man, max</li>
+<li><strong>Invented or unseen (Zipf 0): listed brands:</strong> cyient,
+unipro, yesway, aptiv, arcor</li>
+</ul>
+<h3 id="f4-respelled-words-reduce-support-for-unfamiliar-brands">F4.
+Respelled words reduce support for unfamiliar brands</h3>
+<p><em>Evidence: Moderate</em><br />
+<strong>Sources:</strong> <a href="#src36">[36]</a> <a
+href="#src37">[37]</a></p>
+<ul>
+<li><strong>Respelled: listed brands (nearest word):</strong> klass
+(class), dealz (deals), kastle (castle), kross (cross), krystal
+(crystal), lynk (link)</li>
+</ul>
+<p>Found by one spelling change, so some are coincidences or other
+languages.</p>
+<h3 id="f5-unusual-spelling-helps-memory">F5. Unusual spelling helps
+memory</h3>
+<p><em>Evidence: Weak</em><br />
+<strong>Sources:</strong> <a href="#src23">[23]</a> <a
+href="#src24">[24]</a> <a href="#src37">[37]</a></p>
+<ul>
+<li><strong>Respelled: listed brands (nearest word):</strong> quik
+(quick), ryde (ride), tryp (trip), clik (click), fokus (focus)</li>
+</ul>
+<p>Trade-off with F4: the same feature can cost liking and add
+memory.</p>
+<h3 id="f6-blended-names-are-remembered-less-well">F6. Blended names are
+remembered less well</h3>
+<p><em>Evidence: Weak</em><br />
+<strong>Sources:</strong> <a href="#src23">[23]</a> <a
+href="#src24">[24]</a></p>
+<ul>
+<li><strong>Blends among listed brands (tagged by hand):</strong>
+groupon (group + coupon), pinterest (pin + interest), microsoft
+(microcomputer + software), intel (integrated + electronics), netflix
+(internet + flicks), fedex (federal + express)</li>
+</ul>
+<p>The stored data has no blend tag, so these origins are hand-written
+from general knowledge. Famous blends show the effect is small or can be
+overcome.</p>
+<h3
+id="f7-distinctive-form-few-look-alikes-rare-letters-helps-recognition">F7.
+Distinctive form (few look-alikes, rare letters) helps recognition</h3>
+<p><em>Evidence: Weak</em><br />
+<strong>Sources:</strong> <a href="#src38">[38]</a> <a
+href="#src39">[39]</a> <a href="#src40">[40]</a></p>
+<ul>
+<li><strong>Rare letters j q x z k v: listed brands:</strong> kirloskar,
+jazz, volkswagen, vox, aviva</li>
+<li><strong>Few look-alike words: candidates:</strong> videlit,
+stredigi, bulantab, clicopt, metikil</li>
+</ul>
+<h3 id="f8-concrete-imageable-words-aid-memory">F8. Concrete, imageable
+words aid memory</h3>
+<p><em>Evidence: Weak to moderate</em><br />
+<strong>Sources:</strong> <a href="#src41">[41]</a> <a
+href="#src33">[33]</a></p>
+<ul>
+<li><strong>Concreteness 4.5 or more: listed brands:</strong> man,
+penny, puma, rainbow, sunrise</li>
+<li><strong>Abstract (2 or less): listed brands:</strong> progressive,
+pure, true, aspire, best</li>
+</ul>
+<p>Invented names have no rating.</p>
+<h3 id="f9-wordplay-or-a-pun-helps-memory-of-less-familiar-brands">F9.
+Wordplay or a pun helps memory of less familiar brands</h3>
+<p><em>Evidence: Weak (one study)</em><br />
+<strong>Sources:</strong> <a href="#src23">[23]</a> <a
+href="#src24">[24]</a> <a href="#src13">[13]</a></p>
+<ul>
+<li><strong>Puns among listed brands (tagged by hand):</strong> sunkist
+(sun-kissed), kleenex (clean + -ex)</li>
+</ul>
+<p>Hand-tagged from general knowledge; the stored data has no wordplay
+tag.</p>
+<h2 id="meaning">Meaning</h2>
+<h3
+id="m1-a-name-that-suggests-a-benefit-is-recalled-and-liked-early-on">M1.
+A name that suggests a benefit is recalled and liked early on</h3>
+<p><em>Evidence: Moderate</em><br />
+<strong>Sources:</strong> <a href="#src42">[42]</a> <a
+href="#src43">[43]</a> <a href="#src44">[44]</a> <a
+href="#src45">[45]</a></p>
+<ul>
+<li><strong>Suggestive, my judgement: listed brands:</strong> paytm
+(pay), spicejet (flying), easemytrip (easy travel), lenskart (lens
+shopping), razorpay (payments), netflix (films online), facebook (faces,
+directory)</li>
+</ul>
+<p>Two limits added in V2: the advantage over meaningless names shrinks
+with repeated exposure, and WIPO's India guide warns that a suggestive
+mark may be treated as descriptive there.</p>
+<h3 id="m2-do-not-tie-the-name-to-one-narrow-benefit">M2. Do not tie the
+name to one narrow benefit</h3>
+<p><em>Evidence: Weak</em><br />
+<strong>Sources:</strong> <a href="#src42">[42]</a> <a
+href="#src46">[46]</a> <a href="#src13">[13]</a></p>
+<ul>
+<li><strong>Open meaning, my judgement:</strong> apple (not about
+computers), amazon (not about books), titan (not about watches), orion
+(open)</li>
+<li><strong>Narrow, my judgement:</strong> lenskart (lenses), spicejet
+(flights), toolsvilla (tools), autozone (car parts)</li>
+</ul>
+<p>Added in V2: a benefit-suggesting name helped recall of matching
+claims and hurt recall of later, unrelated ones.</p>
+<h3 id="m3-neutral-to-positive-words">M3. Neutral-to-positive words</h3>
+<p><em>Evidence: Weak (imitation data)</em><br />
+<strong>Sources:</strong> <a href="#src47">[47]</a> <a
+href="#src48">[48]</a></p>
+<ul>
+<li><strong>Rated 7 or more of 9: dictionary words used by
+companies:</strong> party, hope, million, couple, star, wish</li>
+<li><strong>Rated 4 or less: dictionary words used by
+companies:</strong> bill, attack, battle, surgery</li>
+</ul>
+<h3 id="m4-name-type-does-not-predict-survival">M4. Name type does not
+predict survival</h3>
+<p><em>Evidence: Moderate null</em><br />
+<strong>Sources:</strong> <a href="#src49">[49]</a> <a
+href="#src50">[50]</a> <a href="#src51">[51]</a></p>
+<ul>
+<li><strong>Invented: listed brands:</strong> cipla, intel, walmart,
+lenovo</li>
+<li><strong>Dictionary: listed brands:</strong> agora, elan, indigo,
+lotus</li>
+<li><strong>Compound: listed brands:</strong> razorpay, everest,
+allstate, autozone</li>
+<li><strong>Person name: listed brands:</strong> emami, ferrari, merck,
+orion</li>
+</ul>
+<h3 id="m5-check-the-meaning-in-every-target-language">M5. Check the
+meaning in every target language</h3>
+<p><em>Evidence: Weak (advice)</em><br />
+<strong>Sources:</strong> <a href="#src52">[52]</a> <a
+href="#src53">[53]</a> <a href="#src54">[54]</a></p>
+<ul>
+<li><strong>Flagged by the stored screen: candidates:</strong> cervix
+(rated below neutral in pleasantness | body, state or feeling word),
+stupor (body, state or feeling word), bromide (rated below neutral in
+pleasantness), venter (body, state or feeling word), chattel (contains
+the string "chatte" (check))</li>
+</ul>
+<p>A flag means look it up. It is not a verdict.</p>
+<h2 id="legal-screens">Legal screens</h2>
+<h3 id="l1-a-generic-word-for-the-goods-cannot-be-registered">L1. A
+generic word for the goods cannot be registered</h3>
+<p><em>Evidence: Strong</em><br />
+<strong>Sources:</strong> <a href="#src52">[52]</a> <a
+href="#src55">[55]</a> <a href="#src56">[56]</a> <a
+href="#src57">[57]</a> <a href="#src13">[13]</a></p>
+<ul>
+<li><strong>Would fail IF sold as that thing:</strong> coffee, bank,
+foods, software</li>
+</ul>
+<p>Depends on the product.</p>
+<p>Added in V2: a generic word plus ".com" is not automatically generic
+in the US; the test is what consumers understand (Booking.com).</p>
+<h3 id="l2-descriptive-place-and-praising-words-are-weak">L2.
+Descriptive, place and praising words are weak</h3>
+<p><em>Evidence: Strong</em><br />
+<strong>Sources:</strong> <a href="#src56">[56]</a> <a
+href="#src58">[58]</a> <a href="#src52">[52]</a> <a
+href="#src59">[59]</a></p>
+<ul>
+<li><strong>Praise or description: listed brands:</strong> best, ultra,
+super, smart, premier, royal</li>
+<li><strong>Place names: listed brands:</strong> india, bombay, canada,
+pacific, everest</li>
+</ul>
+<h3 id="l3-invented-or-unrelated-words-are-strongest">L3. Invented or
+unrelated words are strongest</h3>
+<p><em>Evidence: Strong</em><br />
+<strong>Sources:</strong> <a href="#src52">[52]</a> <a
+href="#src55">[55]</a> <a href="#src45">[45]</a> <a
+href="#src60">[60]</a></p>
+<ul>
+<li><strong>Invented: listed brands:</strong> kodak, xerox, wipro, sony,
+exxon, accenture</li>
+<li><strong>Real word unrelated to the goods: listed brands:</strong>
+apple, puma, orion, indigo, lotus</li>
+</ul>
+<p>Added in V2: a real word unrelated to the goods (apple for computers)
+is legally strong; a coined word is strong too but may cost more to
+explain.</p>
+<h3 id="l4-avoid-crowded-words-and-surnames">L4. Avoid crowded words and
+surnames</h3>
+<p><em>Evidence: Strong</em><br />
+<strong>Sources:</strong> <a href="#src8">[8]</a> <a
+href="#src58">[58]</a></p>
+<ul>
+<li><strong>Very common words: listed brands:</strong> post, ball, club,
+level, match</li>
+<li><strong>Surnames or person names: listed brands:</strong> emami,
+apa, merck, abb, bosch</li>
+</ul>
+<h3 id="l5-no-confusing-look-alike-or-sound-alike">L5. No confusing
+look-alike or sound-alike</h3>
+<p><em>Evidence: Strong</em><br />
+<strong>Sources:</strong> <a href="#src61">[61]</a> <a
+href="#src56">[56]</a> <a href="#src60">[60]</a></p>
+<ul>
+<li><strong>Too close: candidate (nearest listed name):</strong> clanta
+(anta), sustel (suse), postro (aposto), stanta (astana), stinta
+(stilta), testro (tesoro), flanta (anta), stimet (sitime)</li>
+</ul>
+<p>Also search the official registers.</p>
+<h3 id="l6-no-deity-religious-emblem-or-official-names-india">L6. No
+deity, religious, emblem or official names (India)</h3>
+<p><em>Evidence: Strong</em><br />
+<strong>Sources:</strong> <a href="#src58">[58]</a> <a
+href="#src56">[56]</a></p>
+<ul>
+<li><strong>Would need review: listed brands:</strong> shiva</li>
+</ul>
+<p>A short hand-made list; a real check needs the official one.</p>
+<h3
+id="l7-keep-the-name-from-becoming-the-word-for-the-product-itself-genericide">L7.
+Keep the name from becoming the word for the product itself
+(genericide)</h3>
+<p><em>Evidence: Strong (law)</em><br />
+<strong>Sources:</strong> <a href="#src62">[62]</a> <a
+href="#src63">[63]</a> <a href="#src64">[64]</a> <a
+href="#src13">[13]</a></p>
+<ul>
+<li><strong>Former marks the sources describe as becoming
+generic:</strong> aspirin, escalator, cellophane, thermos (also in
+stored names), trampoline</li>
+<li><strong>Brand names now used as verbs, still brands: a warning sign,
+not a loss (examples from the project owner):</strong> google ("let's
+google this"), whatsapp ("WhatsApp that")</li>
+</ul>
+<p>A launch check cannot predict this. It is about use after launch:
+write the brand as a name beside a product noun. People using a name as
+a verb does not by itself make it generic.</p>
+<h2 id="principles-that-cannot-be-checked-from-a-name-alone">Principles
+that cannot be checked from a name alone</h2>
+<ul>
+<li><strong>A brand word tells people "whose", not only "what".</strong>
+The same word can be generic for one product and strong for another. <a
+href="#src55">[55]</a> <a href="#src52">[52]</a> <a
+href="#src13">[13]</a></li>
+<li><strong>Brandability is potential; brand equity is what the market
+has learned.</strong> A weak name can earn strong equity, and the
+reverse. <a href="#src46">[46]</a> <a href="#src48">[48]</a> <a
+href="#src13">[13]</a></li>
+<li><strong>People must treat it as the same name each time.</strong>
+Consistent form and design help. <a href="#src65">[65]</a> <a
+href="#src13">[13]</a></li>
+<li><strong>What people like and what they remember can differ.</strong>
+Shown for slogans. <a href="#src33">[33]</a></li>
+</ul>
+<h2 id="not-established">Not established</h2>
+<p>This study did not establish Indian regional patterns, religion,
+accent, or which names people prefer or remember.</p>
+<h2 id="sources">Sources</h2>
+<p><a id="src1"></a>1. <a
+href="outputs/study/s10_names_models.csv">Study S10, held-out model
+comparison</a> (own data)</p>
+<p><a id="src2"></a>2. <a href="outputs/study/s1_features.csv">Study S1,
+brand and word features by language</a> (own data)</p>
+<p><a id="src3"></a>3. <a href="outputs/study/s9_ngram_top.csv">Study
+S9, letter sequences</a> (own data)</p>
+<p><a id="src4"></a>4. <a
+href="outputs/study/s9_word_categories.csv">Study S9, word
+categories</a> (own data)</p>
+<p><a id="src5"></a>5. <a href="outputs/study/s8_effects.csv">Study S8,
+preference proxies</a> (own data)</p>
+<p><a id="src6"></a>6. <a href="outputs/study/s7_by_kind.csv">Study S7,
+US renewal</a> (own data)</p>
+<p><a id="src7"></a>7. <a href="outputs/study/s6_crowding.csv">Study S6,
+crowding</a> (own data)</p>
+<p><a id="src8"></a>8. <a
+href="https://law.nyu.edu/news/ideas/Barton-Beebe-Jeanne-Fromer-running-out-of-trademarks">Beebe
+&amp; Fromer, running out of trademarks</a> (research pass)</p>
+<p><a id="src9"></a>9. <a
+href="https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20Shrum%202007%20JCR%20Phonetic.pdf?id=101104">Lowrey
+&amp; Shrum 2007, phonetic symbolism and brand preference</a> (research
+pass)</p>
+<p><a id="src10"></a>10. <a
+href="https://consensus.app/papers/details/w:5df68826-9763-4cfd-9353-99ec8517da7e/?utm_source=claude_code">Shrum
+et al. 2012, replication with bilinguals</a> (research pass)</p>
+<p><a id="src11"></a>11. <a
+href="https://academic.oup.com/jcr/article-abstract/31/1/43/1812051">Yorkston
+&amp; Menon 2004, A Sound Idea</a> (Source 1)</p>
+<p><a id="src12"></a>12. <a
+href="https://consensus.app/papers/details/w:ba1427e6-b89c-4faf-9d6f-482891c371b8/?utm_source=claude_code">Doyle
+et al. 2011, letter shape as a rival explanation</a> (research pass)</p>
+<p><a id="src13"></a>13. <a
+href="research/originals/Source1_Rules_of_Brand.md">Source 1: "Rules of
+Brand" (research report supplied by the project owner)</a> (Source
+1)</p>
+<p><a id="src14"></a>14. <a
+href="https://consensus.app/papers/details/w:8537f123-dd9d-4ef9-9ef2-039aaeef1f05/?utm_source=claude_code">Pathak
+et al. 2020, voiced and voiceless consonants</a> (research pass)</p>
+<p><a id="src15"></a>15. <a
+href="https://ora.ox.ac.uk/objects/uuid:39ccf1b1-1b79-497f-944c-a7e3f815ecbc/files/rpn89d721s">Oxford
+review summarising Klink 2000</a> (research pass)</p>
+<p><a id="src16"></a>16. <a
+href="https://consensus.app/papers/details/w:16b79b5c-349d-41d9-8f79-905551b2a929/?utm_source=claude_code">Cwiek
+et al. 2021, round and spiky across 25 languages</a> (research pass)</p>
+<p><a id="src17"></a>17. <a
+href="https://consensus.app/papers/details/w:6af7e1cc-e88a-4b49-a92f-1d0d975c1ed9/?utm_source=claude_code">Letter
+curvature as the dominant cue for literate readers</a> (research
+pass)</p>
+<p><a id="src18"></a>18. <a
+href="https://consensus.app/papers/details/w:2d572807-7769-46c1-aaf8-691eebe9d9a7/?utm_source=claude_code">Argo
+et al. 2010, repeated sounds spoken aloud</a> (research pass)</p>
+<p><a id="src19"></a>19. <a
+href="https://consensus.app/papers/details/w:db9861d4-61b9-499b-bcfb-01cf5dc36867/?utm_source=claude_code">Reduplication
+and expectations</a> (research pass)</p>
+<p><a id="src20"></a>20. <a
+href="https://consensus.app/papers/details/w:81343b86-553e-4555-89c3-6c2e4a71bfca/?utm_source=claude_code">Pogacar
+et al. 2021, feminine-form names</a> (research pass)</p>
+<p><a id="src21"></a>21. <a
+href="https://consensus.app/papers/details/w:fddddcd5-c021-4b1d-af00-6d085802ab91/?utm_source=claude_code">Maschmann
+et al. 2024, consonant onsets</a> (research pass)</p>
+<p><a id="src22"></a>22. <a
+href="https://www.emerald.com/jpbm/article-abstract/doi/10.1108/JPBM-12-2024-5637/1361512/Nasal-codas-reduce-brand-warmth-and-preference-a?redirectedFrom=fulltext">Nasal
+codas and brand warmth, J. Product &amp; Brand Management</a> (research
+pass)</p>
+<p><a id="src23"></a>23. <a
+href="https://uploads.strikinglycdn.com/files/55a920cc-934e-4933-b75f-2fa2386a1fb6/Lowrey%20et%20al%202003%20JA%20Phonetic.pdf?id=101109">Lowrey,
+Shrum &amp; Dubitsky 2003, 480 brands (copy of the paper)</a> (research
+pass)</p>
+<p><a id="src24"></a>24. <a
+href="https://www.tandfonline.com/doi/abs/10.1080/00913367.2003.10639137">Relation
+between brand-name linguistics and memory (journal page of the 2003
+study)</a> (Source 1)</p>
+<p><a id="src25"></a>25. <a
+href="https://consensus.app/papers/details/w:89e1f330-914e-4bde-9d76-277c9f0dedc9/?utm_source=claude_code">Re-analysis
+of the initial-K claim</a> (research pass)</p>
+<p><a id="src26"></a>26. <a
+href="https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1396">Phonesthemes
+give non-words meaning, J. Consumer Psychology</a> (Source 1)</p>
+<p><a id="src27"></a>27. <a
+href="https://consensus.app/papers/details/w:2f4ceac5-f80e-46d1-bc8a-ef0b9b90529b/?utm_source=claude_code">Loeffler
+et al. 2024, pronounceability, 1,183 people</a> (research pass)</p>
+<p><a id="src28"></a>28. <a
+href="https://consensus.app/papers/details/w:5b9d5107-658c-4bd9-9e1f-9585ed9ba27c/?utm_source=claude_code">Silva
+et al. 2017, eBay usernames and trust</a> (research pass)</p>
+<p><a id="src29"></a>29. <a
+href="https://www.tandfonline.com/doi/abs/10.1080/10496491.2014.946203">Meaning
+or sound? Fluency, recall and willingness to buy</a> (Source 1)</p>
+<p><a id="src30"></a>30. <a
+href="https://www.psychologicalscience.org/journals/psychological-science/0956797616685770/">Bahnik
+&amp; Vranka 2017, failed generalisation of fluency and risk</a>
+(research pass)</p>
+<p><a id="src31"></a>31. <a
+href="https://consensus.app/papers/details/w:fced7bfb-2f0a-4904-83ee-31490e270c74/?utm_source=claude_code">Mahmood
+et al. 2026, name length, 7,775 brands</a> (research pass)</p>
+<p><a id="src32"></a>32. <a
+href="https://smit.research.vub.be/en/policy-brief-94-rightsizing-brand-names-the-effects-of-brand-name-length-on-brand-name-attitude-and">Zee
+et al. 2026, policy brief on name length</a> (research pass)</p>
+<p><a id="src33"></a>33. <a
+href="https://academic.oup.com/jcr/article-abstract/50/5/865/7162691">Intel
+Inside: linguistic properties of slogans (slogans, not names)</a>
+(Source 1)</p>
+<p><a id="src34"></a>34. <a
+href="https://consensus.app/papers/details/w:011d58ef-8fe2-40f0-969e-8098ba570597/?utm_source=claude_code">Word
+frequency helps or harms memory by task</a> (research pass)</p>
+<p><a id="src35"></a>35. <a
+href="https://consensus.app/papers/details/w:9ed4a6b5-75dc-46b1-a73f-efcd75cb1a0f/?utm_source=claude_code">No
+frequency effect with tightly controlled words</a> (research pass)</p>
+<p><a id="src36"></a>36. <a
+href="https://journals.sagepub.com/doi/10.1177/00222429231162367">Costello
+et al., "Choozing" the best spelling</a> (Source 1)</p>
+<p><a id="src37"></a>37. <a
+href="https://consensus.app/papers/details/w:186513ec-88e9-46ea-be86-b043c199df27/?utm_source=claude_code">Smith
+et al. 2025, minor misspellings</a> (research pass)</p>
+<p><a id="src38"></a>38. <a
+href="https://consensus.app/papers/details/w:1fedcb3b-2ff4-432e-b600-9a83d90fb192/?utm_source=claude_code">Malmberg
+et al. 2002, rare letters and recognition</a> (research pass)</p>
+<p><a id="src39"></a>39. <a
+href="https://consensus.app/papers/details/w:74320c3e-a423-41ca-9194-8a3ada2d5cf7/?utm_source=claude_code">Justi
+et al. 2017, fewer word neighbours</a> (research pass)</p>
+<p><a id="src40"></a>40. <a
+href="https://consensus.app/papers/details/w:f4827c69-39c8-48fe-8ea4-ef1665f2abe4/?utm_source=claude_code">Coane
+et al. 2015, non-word and word brands in recall</a> (research pass)</p>
+<p><a id="src41"></a>41. <a
+href="https://zendy.io/title/10.1002/mar.4220040103">Robertson 1987,
+imagery and brand memory</a> (research pass)</p>
+<p><a id="src42"></a>42. <a
+href="https://journals.sagepub.com/doi/abs/10.1177/002224299806200105">Keller
+et al. 1998, suggestive names and recall</a> (Source 1)</p>
+<p><a id="src43"></a>43. <a
+href="https://consensus.app/papers/details/w:723f2c82-9739-4467-a64f-4a7f00c98e7b/?utm_source=claude_code">Kohli
+et al. 2000, meaningful names</a> (research pass)</p>
+<p><a id="src44"></a>44. <a
+href="https://www.sciencedirect.com/science/article/pii/S0148296304001602">Creating
+brand identity: meaningful names over repeated exposure</a> (Source
+1)</p>
+<p><a id="src45"></a>45. <a
+href="https://www.wipo.int/documents/d/business/docs-en-guides-customization-making_a_mark_in.pdf#page=21">WIPO,
+Making a Mark (India guide)</a> (Source 1)</p>
+<p><a id="src46"></a>46. <a
+href="https://journals.sagepub.com/doi/abs/10.1177/002224299305700101?journalCode=jmxa&amp;source=post_page---------------------------">Keller
+1993, customer-based brand equity</a> (Source 1)</p>
+<p><a id="src47"></a>47. <a
+href="legacy/brandkit/results/dictword_logit.csv">Earlier kit, which
+dictionary words became names</a> (own data)</p>
+<p><a id="src48"></a>48. <a
+href="https://www.sciencedirect.com/science/article/pii/S0167811696000213">Characteristics
+of memory associations and brand equity (1996)</a> (Source 1)</p>
+<p><a id="src49"></a>49. <a
+href="legacy/brandkit/results/yc_outcomes.csv">Earlier kit, Y Combinator
+outcomes</a> (own data)</p>
+<p><a id="src50"></a>50. <a
+href="https://www.nber.org/papers/w20954">Guzman &amp; Stern, NBER
+w20954, eponymous startups</a> (research pass)</p>
+<p><a id="src51"></a>51. <a
+href="https://www.fuqua.duke.edu/duke-fuqua-insights/chatterji-eponymy">Belenzon
+et al. summary, eponymous small firms</a> (research pass)</p>
+<p><a id="src52"></a>52. <a
+href="https://www.uspto.gov/trademarks/basics/strong-trademarks">USPTO,
+strong trademarks</a> (Source 1)</p>
+<p><a id="src53"></a>53. <a
+href="https://www.bitlaw.com/source/tmep/1207-01-b-vi-B.html">TMEP
+1207.01(b)(vi), foreign equivalents</a> (research pass)</p>
+<p><a id="src54"></a>54. <a href="scripts/study/s12_candidates.py">Study
+S12, scoring and meaning screen</a> (own data)</p>
+<p><a id="src55"></a>55. <a
+href="https://tmep.uspto.gov/RDMS/TMEP/print?href=TMEP-1200d1e6993.html&amp;version=current">USPTO
+TMEP 1200, distinctiveness</a> (Source 1)</p>
+<p><a id="src56"></a>56. <a
+href="https://upload.indiacode.nic.in/showfile?actid=AC_CEN_11_60_00004_199947_1517807323972&amp;filename=a1999-47.pdf&amp;type=actfile#page=13">India,
+Trade Marks Act 1999</a> (Source 1)</p>
+<p><a id="src57"></a>57. <a
+href="https://www.law.cornell.edu/supremecourt/text/19-46">USPTO v.
+Booking.com, US Supreme Court 2020</a> (Source 1)</p>
+<p><a id="src58"></a>58. <a
+href="https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/manual_of_trade_marks_201503_en.pdf">IP
+India draft Manual of Trade Marks, 2015 copy</a> (research pass)</p>
+<p><a id="src59"></a>59. <a
+href="https://tmrsearch.ipindia.gov.in/eregister/ShowCorrespondence/ShowCorrespondence.aspx?CRS_NO=WFlaW1xdKC4pLCsqLC51S0k9WFlaW1xd">IP
+India examination record (Source 1: Bombay Food Company refusal)</a>
+(Source 1)</p>
+<p><a id="src60"></a>60. <a
+href="https://www.uspto.gov/sites/default/files/documents/Basic-Facts-Booklet.pdf#page=11">USPTO,
+Basic Facts About Trademarks</a> (Source 1)</p>
+<p><a id="src61"></a>61. <a
+href="https://www.mondaq.com/india/trademark/1113710/how-much-do-phonetic-similarities-matter-in-trademark-disputes">Commentary
+on phonetic similarity in Indian courts (Cadila)</a> (research pass)</p>
+<p><a id="src62"></a>62. <a
+href="https://law.justia.com/cases/federal/appellate-courts/ca9/15-15809/15-15809-2017-06-14.html">Elliott
+v. Google, 9th Cir. 2017</a> (Source 1)</p>
+<p><a id="src63"></a>63. <a
+href="https://digitalcommons.law.byu.edu/lawreview/vol50/iss1/8/">Going
+Generic, BYU Law Review 50(1)</a> (Source 1)</p>
+<p><a id="src64"></a>64. <a
+href="https://law.justia.com/cases/federal/appellate-courts/ca4/23-1634/23-1634-2025-01-15.html">Moke
+America v. Moke International, 4th Cir. 2025</a> (Source 1)</p>
+<p><a id="src65"></a>65. <a
+href="https://www.degruyterbrill.com/document/doi/10.1515/lingvan-2020-0058/html">Brand
+names as multimodal constructions</a> (Source 1)</p>
+</body>
+</html>

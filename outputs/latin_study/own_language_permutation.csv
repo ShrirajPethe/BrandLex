@@ -1,0 +1,4 @@
+stat,value,n
+observed share matching own-country language,0.3157,624
+shuffled-country mean (1000),0.0719,624
+permutation p,0.0,624

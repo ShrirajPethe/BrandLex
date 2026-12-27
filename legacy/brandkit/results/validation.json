@@ -1,0 +1,29 @@
+{
+ "coined_vs_control": {
+  "brand_fit": 0.7682843680892066,
+  "pronounce": 0.3632502232205704,
+  "spell": 0.4892992969165306,
+  "length": 0.5255730097788311,
+  "distinct": 0.4823524144176024,
+  "devices": 0.5413955702324778,
+  "score": 0.6703970318349374
+ },
+ "coined_vs_control_n": [
+  7499,
+  12068
+ ],
+ "coined_top10pct_share_real": 0.7142126789366053,
+ "coined_base_share_real": 0.3832473041345122,
+ "dictionary_brand_vs_other": {
+  "brand_fit": 0.7473134562366499,
+  "spell": 0.49128794934843445,
+  "length": 0.6356876391924561,
+  "distinct": 0.34756539975659423,
+  "devices": 0.4419241468382097,
+  "score": 0.7204937347871443
+ },
+ "dictionary_n": [
+  1920,
+  22051
+ ]
+}

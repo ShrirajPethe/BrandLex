@@ -1,0 +1,51 @@
+group,unit,n,why
+NZ-en,brands,29,fewer than 80 brand names
+IE-en,brands,36,fewer than 80 brand names
+PK-en,brands,31,fewer than 80 brand names
+ZA-en,brands,52,fewer than 80 brand names
+PH-en,brands,45,fewer than 80 brand names
+MY-en,brands,28,fewer than 80 brand names
+SG-en,brands,39,fewer than 80 brand names
+HK-en,brands,25,fewer than 80 brand names
+AT-de,brands,70,fewer than 80 brand names
+MX-es,brands,76,fewer than 80 brand names
+AR-es,brands,43,fewer than 80 brand names
+PT-pt,brands,43,fewer than 80 brand names
+BE-nl,brands,66,fewer than 80 brand names
+DK-da,brands,68,fewer than 80 brand names
+CZ-cs,brands,48,fewer than 80 brand names
+RO-ro,brands,35,fewer than 80 brand names
+HU-hu,brands,44,fewer than 80 brand names
+ID-id,brands,30,fewer than 80 brand names
+VN-vi,brands,45,fewer than 80 brand names
+MY-ms,brands,28,fewer than 80 brand names
+PH-fil,brands,45,fewer than 80 brand names
+PK-ur,brands,31,fewer than 80 brand names
+BD-bn,brands,29,fewer than 80 brand names
+LK-si,brands,15,fewer than 80 brand names
+NP-ne,brands,4,fewer than 80 brand names
+KR-ko,brands,71,fewer than 80 brand names
+SA-ar,brands,17,fewer than 80 brand names
+AE-ar,brands,10,fewer than 80 brand names
+EG-ar,brands,5,fewer than 80 brand names
+AF Sindhi-Baloch-Pashtun-ur,brands,22,fewer than 80 brand names
+BT Nepali Himalaya-ne,brands,5,fewer than 80 brand names
+LK Tamil-ta,brands,11,fewer than 80 brand names
+NP Nepali Himalaya-ne,brands,62,fewer than 80 brand names
+zh,dictionary,378,fewer than 800 words
+Irish,accent dictionary,664,fewer than 800 words
+Philippine,accent dictionary,402,fewer than 800 words
+Singapore,accent dictionary,211,fewer than 800 words
+South African,accent dictionary,120,fewer than 800 words
+ar,combined,32,too few brands or words
+cs,combined,48,too few brands or words
+da,combined,68,too few brands or words
+fil,combined,45,too few brands or words
+hu,combined,44,too few brands or words
+id,combined,30,too few brands or words
+ko,combined,71,too few brands or words
+ms,combined,28,too few brands or words
+ne,combined,71,too few brands or words
+ro,combined,35,too few brands or words
+vi,combined,45,too few brands or words
+zh,combined,324,too few brands or words
